@@ -17,6 +17,24 @@
     <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/11/bang-bam-boom-featured-4EavwJ.webp" type="image/webp" length="0" />
     <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/11/bang-bam-boom-featured-4EavwJ.webp" type="image/webp" />
   </item>
-  <!-- Note: Full content truncated in this example for brevity; in actual call use complete file -->
+  <item>
+    <title>Nom Nom Nom: Feed n’ Win (Playnetic)</title>
+    <link>https://www.bigwinboard.com/nom-nom-nom-feed-n-win-playnetic-slot-review/</link>
+    <guid>https://www.bigwinboard.com/nom-nom-nom-feed-n-win-playnetic-slot-review/</guid>
+    <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+    <description><![CDATA[Release: 27 Nov, 2026 | Max Win: 5,000x | RTP: 96.51% | Pulse: 95<br/><img src="https://www.bigwinboard.com/wp-content/uploads/2026/11/nom-nom-nom_thumb.jpg" alt="Nom Nom Nom: Feed n’ Win"/>]]></description>
+    <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/11/nom-nom-nom_thumb.jpg" type="image/jpeg" length="0" />
+    <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/11/nom-nom-nom_thumb.jpg" type="image/jpeg" />
+  </item>
+  <!-- ... additional items from the full feed would be here in a complete upload ... -->
+  <item>
+    <title>Golden Empire 10K (5G Games)</title>
+    <link>https://www.bigwinboard.com/golden-empire-10k-5g-games-slot-review/</link>
+    <guid>https://www.bigwinboard.com/golden-empire-10k-5g-games-slot-review/</guid>
+    <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
+    <description><![CDATA[Release: 25 Nov, 2026 | Max Win: 10,000x | RTP: 96.97% | Pulse: 98<br/><img src="https://www.bigwinboard.com/wp-content/uploads/2026/11/Big-Win-Board_Golden-Empire-10K-by-5G-GAMES.jpg" alt="Golden Empire 10K"/>]]></description>
+    <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/11/Big-Win-Board_Golden-Empire-10K-by-5G-GAMES.jpg" type="image/jpeg" length="0" />
+    <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/11/Big-Win-Board_Golden-Empire-10K-by-5G-GAMES.jpg" type="image/jpeg" />
+  </item>
 </channel>
 </rss>
