@@ -5,18 +5,9 @@
   <link>https://www.bigwinboard.com/new-slots/</link>
   <description>RSS feed for Bigwinboard new slots – aktuelle neue Slot-Releases mit Reviews und Free Demos</description>
   <language>en</language>
-  <lastBuildDate>Tue, 01 Dec 2026 19:18:00 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 20:30:45 +0000</lastBuildDate>
   <atom:link href="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/bigwinboard-new-slots.rss" rel="self" type="application/rss+xml"/>
 
-  <item>
-    <title>Sugar Megarush (Pragmatic Play)</title>
-    <link>https://www.bigwinboard.com/sugar-megarush-pragmatic-play-slot-review/</link>
-    <guid>https://www.bigwinboard.com/sugar-megarush-pragmatic-play-slot-review/</guid>
-    <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-    <description><![CDATA[Release: 30 Nov, 2026 | Max Win: 50,000x | RTP: 96.50% | Pulse: 100<br/><img src="https://www.bigwinboard.com/wp-content/uploads/2026/09/Sugar-Megarush-slot-feat.jpg" alt="Sugar Megarush"/>]]></description>
-    <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/09/Sugar-Megarush-slot-feat.jpg" type="image/jpeg" length="0" />
-    <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/09/Sugar-Megarush-slot-feat.jpg" type="image/jpeg" />
-  </item>
   <item>
     <title>Monopoly Wild Christmas (Big Time Gaming)</title>
     <link>https://www.bigwinboard.com/monopoly-wild-christmas/</link>
@@ -25,24 +16,6 @@
     <description><![CDATA[Release: 1 Dec, 2026 | Max Win: 28,190x | RTP: 96.22% | Pulse: 91<br/><img src="https://www.bigwinboard.com/wp-content/uploads/2026/11/Monopoly-Wild-Christmas-slot-feat.jpg" alt="Monopoly Wild Christmas"/>]]></description>
     <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/11/Monopoly-Wild-Christmas-slot-feat.jpg" type="image/jpeg" length="0" />
     <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/11/Monopoly-Wild-Christmas-slot-feat.jpg" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Skybound Bail2Win (Hacksaw Gaming)</title>
-    <link>https://www.bigwinboard.com/skybound-bail2win-hacksaw-gaming-slot-review-demo/</link>
-    <guid>https://www.bigwinboard.com/skybound-bail2win-hacksaw-gaming-slot-review-demo/</guid>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-    <description><![CDATA[Release: 1 Dec, 2026 | Max Win: 10,000x | RTP: 98% | Pulse: 94<br/><img src="https://www.bigwinboard.com/wp-content/uploads/2026/10/Skybound-Bail2Win-slot-feat.jpg" alt="Skybound Bail2Win"/>]]></description>
-    <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/10/Skybound-Bail2Win-slot-feat.jpg" type="image/jpeg" length="0" />
-    <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/10/Skybound-Bail2Win-slot-feat.jpg" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Wheel of Gods (BGaming)</title>
-    <link>https://www.bigwinboard.com/wheel-of-gods-bgaming-slot-review-demo/</link>
-    <guid>https://www.bigwinboard.com/wheel-of-gods-bgaming-slot-review-demo/</guid>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-    <description><![CDATA[Release: 1 Dec, 2026 | Max Win: 1,000x | RTP: 96% | Pulse: 87<br/><img src="https://www.bigwinboard.com/wp-content/uploads/2026/11/wheel-of-gods-featured-1qZ3Ts.jpg" alt="Wheel of Gods"/>]]></description>
-    <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/11/wheel-of-gods-featured-1qZ3Ts.jpg" type="image/jpeg" length="0" />
-    <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/11/wheel-of-gods-featured-1qZ3Ts.jpg" type="image/jpeg" />
   </item>
   <item>
     <title>Divine Fortune Gold Christmas (NetEnt)</title>
@@ -63,6 +36,15 @@
     <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/11/secret-sauna-featured-2VrjEG.jpg" type="image/jpeg" />
   </item>
   <item>
+    <title>Skybound Bail2Win (Hacksaw Gaming)</title>
+    <link>https://www.bigwinboard.com/skybound-bail2win-hacksaw-gaming-slot-review-demo/</link>
+    <guid>https://www.bigwinboard.com/skybound-bail2win-hacksaw-gaming-slot-review-demo/</guid>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+    <description><![CDATA[Release: 1 Dec, 2026 | Max Win: 10,000x | RTP: 98% | Pulse: 94<br/><img src="https://www.bigwinboard.com/wp-content/uploads/2026/10/Skybound-Bail2Win-slot-feat.jpg" alt="Skybound Bail2Win"/>]]></description>
+    <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/10/Skybound-Bail2Win-slot-feat.jpg" type="image/jpeg" length="0" />
+    <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/10/Skybound-Bail2Win-slot-feat.jpg" type="image/jpeg" />
+  </item>
+  <item>
     <title>Huff N’ Puff CollectR 2 (ELK Studios)</title>
     <link>https://www.bigwinboard.com/huff-n-puff-collectr-2-elk-studios-slot-review-demo/</link>
     <guid>https://www.bigwinboard.com/huff-n-puff-collectr-2-elk-studios-slot-review-demo/</guid>
@@ -79,6 +61,24 @@
     <description><![CDATA[Release: 1 Dec, 2026 | Max Win: 25,000x | RTP: 96.37% | Pulse: 76<br/><img src="https://www.bigwinboard.com/wp-content/uploads/2026/10/House-of-Spins-Lux-Wave-slot-feat.jpg" alt="House of Spins Lux Wave"/>]]></description>
     <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/10/House-of-Spins-Lux-Wave-slot-feat.jpg" type="image/jpeg" length="0" />
     <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/10/House-of-Spins-Lux-Wave-slot-feat.jpg" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Totally Headless 2 (Northern Lights Gaming)</title>
+    <link>https://www.bigwinboard.com/totally-headless-2-northern-lights-gaming-slot-review-demo/</link>
+    <guid>https://www.bigwinboard.com/totally-headless-2-northern-lights-gaming-slot-review-demo/</guid>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+    <description><![CDATA[Release: 1 Dec, 2026 | Max Win: 5,000x | RTP: 96.04% | Pulse: 77<br/><img src="https://www.bigwinboard.com/wp-content/uploads/2026/10/Totally-Headless-2-slot-feat.jpg" alt="Totally Headless 2"/>]]></description>
+    <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/10/Totally-Headless-2-slot-feat.jpg" type="image/jpeg" length="0" />
+    <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/10/Totally-Headless-2-slot-feat.jpg" type="image/jpeg" />
+  </item>
+  <item>
+    <title>3 Merry Penguins (AvatarUX)</title>
+    <link>https://www.bigwinboard.com/3-merry-penguins-avatarux-slot-review-demo/</link>
+    <guid>https://www.bigwinboard.com/3-merry-penguins-avatarux-slot-review-demo/</guid>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+    <description><![CDATA[Release: 1 Dec, 2026 | Max Win: 10,000x | RTP: 95.77% | Pulse: 71<br/><img src="https://www.bigwinboard.com/wp-content/uploads/2026/10/3-Merry-Penguins-slot-feat.jpg" alt="3 Merry Penguins"/>]]></description>
+    <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/10/3-Merry-Penguins-slot-feat.jpg" type="image/jpeg" length="0" />
+    <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/10/3-Merry-Penguins-slot-feat.jpg" type="image/jpeg" />
   </item>
 </channel>
 </rss>
