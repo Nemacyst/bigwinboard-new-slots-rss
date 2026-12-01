@@ -1,5 +1,5 @@
 # RSS feed for Bigwinboard new slots
 
-Aktueller RSS-Feed mit neuen Slot-Releases von BigWinBoard.com.
+Current RSS feed with new slot releases from BigWinBoard.com.
 
-Feed-URL: https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/bigwinboard-new-slots.rss
+Feed URL: https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/bigwinboard-new-slots.rss
