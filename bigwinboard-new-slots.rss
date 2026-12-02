@@ -3,9 +3,9 @@
 <channel>
   <title>RSS feed for Bigwinboard new slots</title>
   <link>https://www.bigwinboard.com/new-slots/</link>
-  <description>RSS feed for Bigwinboard new slots</description>
+  <description>RSS feed for Bigwinboard new slots - always the newest slot only</description>
   <language>en</language>
-  <lastBuildDate>Wed, 02 Dec 2026 13:22:50 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 14:24:00 +0000</lastBuildDate>
   <atom:link href="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/bigwinboard-new-slots.rss" rel="self" type="application/rss+xml"/>
 
   <item>
@@ -13,7 +13,7 @@
     <link>https://www.bigwinboard.com/3-christmas-nuggets-popiplay-slot-review-demo/</link>
     <guid>https://www.bigwinboard.com/3-christmas-nuggets-popiplay-slot-review-demo/</guid>
     <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-    <description><![CDATA[Release: 2 Dec, 2026 | Max Win: 5,000x | RTP: 97% | Pulse: 97<br/><img src="https://www.bigwinboard.com/wp-content/uploads/2026/11/3-christmas-nuggets-featured-QaRF6g.webp" alt="3 Christmas Nuggets"/>]]></description>
+    <description><![CDATA[Release: 2 Dec, 2026 | Provider: Popiplay | Max Win: 5,000x | RTP: 97% | Pulse: 97<br/><img src="https://www.bigwinboard.com/wp-content/uploads/2026/11/3-christmas-nuggets-featured-QaRF6g.webp" alt="3 Christmas Nuggets"/>]]></description>
     <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/11/3-christmas-nuggets-featured-QaRF6g.webp" type="image/webp" length="0" />
     <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/11/3-christmas-nuggets-featured-QaRF6g.webp" type="image/webp" />
   </item>
