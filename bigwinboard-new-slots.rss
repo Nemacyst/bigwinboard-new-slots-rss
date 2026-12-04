@@ -5,17 +5,17 @@
   <link>https://www.bigwinboard.com/new-slots/</link>
   <description>RSS feed for Bigwinboard new slots - always the newest slot only</description>
   <language>en</language>
-  <lastBuildDate>Fri, 04 Dec 2026 07:12:00 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 08:14:01 +0000</lastBuildDate>
   <atom:link href="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/bigwinboard-new-slots.rss" rel="self" type="application/rss+xml"/>
 
   <item>
-    <title>Coin Shift (TaDa Gaming)</title>
-    <link>https://www.bigwinboard.com/coin-shift-tada-gaming-slot-review-demo/</link>
-    <guid>https://www.bigwinboard.com/coin-shift-tada-gaming-slot-review-demo/</guid>
-    <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    <description><![CDATA[Release: 3 Dec 2026 | Provider: TaDa Gaming | Max Win: 2,500x | RTP: N/A | Pulse: —<br/><img src="https://www.bigwinboard.com/wp-content/uploads/2026/12/coin-shift-featured-1XZ52X.webp" alt="Coin Shift" />]]></description>
-    <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/12/coin-shift-featured-1XZ52X.webp" type="image/webp" length="22252" />
-    <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/12/coin-shift-featured-1XZ52X.webp" type="image/webp" medium="image" />
+    <title>Hog & Win (Happy Duck)</title>
+    <link>https://www.bigwinboard.com/hog-win-happyduck-slot-review/</link>
+    <guid>https://www.bigwinboard.com/hog-win-happyduck-slot-review/</guid>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    <description><![CDATA[Release: 4 Dec 2026 | Provider: Happy Duck | Max Win: 15,000x | RTP: 96.09% | Pulse: 86<br/><img src="https://www.bigwinboard.com/wp-content/uploads/2026/11/Hog-and-Win.jpg" alt="Hog & Win" />]]></description>
+    <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/11/Hog-and-Win.jpg" type="image/jpeg" length="50000" />
+    <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/11/Hog-and-Win.jpg" type="image/jpeg" medium="image" />
   </item>
 </channel>
 </rss>
