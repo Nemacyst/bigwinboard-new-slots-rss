@@ -5,7 +5,7 @@
   <link>https://www.bigwinboard.com/new-slots/</link>
   <description>RSS feed for Bigwinboard new slots - always the newest 5 slots</description>
   <language>en</language>
-  <lastBuildDate>Mon, 07 Dec 2026 15:22:09 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 16:14:00 +0000</lastBuildDate>
   <atom:link href="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/bigwinboard-new-slots.rss" rel="self" type="application/rss+xml"/>
 
   <item>
@@ -39,6 +39,16 @@
   </item>
 
   <item>
+    <title>Slime Kingdom (PG Soft)</title>
+    <link>https://www.bigwinboard.com/slime-kingdom-pg-soft-slot-review-demo/</link>
+    <guid>https://www.bigwinboard.com/slime-kingdom-pg-soft-slot-review-demo/</guid>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+    <description><![CDATA[Release: 5 Dec 2026 | Provider: PG Soft | Max Win: 10,000x | RTP: 96.77% | Pulse: —<br/><img src="https://www.bigwinboard.com/wp-content/uploads/2026/12/Slime-Kingdom-slot-feat.jpg" alt="Slime Kingdom" />]]></description>
+    <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/12/Slime-Kingdom-slot-feat.jpg" type="image/jpeg" />
+    <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/12/Slime-Kingdom-slot-feat.jpg" type="image/jpeg" medium="image" />
+  </item>
+
+  <item>
     <title>Hog & Win (Happy Duck)</title>
     <link>https://www.bigwinboard.com/hog-win-happyduck-slot-review/</link>
     <guid>https://www.bigwinboard.com/hog-win-happyduck-slot-review/</guid>
@@ -46,16 +56,6 @@
     <description><![CDATA[Release: 4 Dec 2026 | Provider: Happy Duck | Max Win: 15,000x | RTP: 96.09% | Pulse: 80<br/><img src="https://www.bigwinboard.com/wp-content/uploads/2026/11/Hog-and-Win.jpg" alt="Hog & Win" />]]></description>
     <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/11/Hog-and-Win.jpg" type="image/jpeg" />
     <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/11/Hog-and-Win.jpg" type="image/jpeg" medium="image" />
-  </item>
-
-  <item>
-    <title>Jingle Finger (Shady Lady)</title>
-    <link>https://www.bigwinboard.com/jingle-finger-shady-lady-slot-review-demo/</link>
-    <guid>https://www.bigwinboard.com/jingle-finger-shady-lady-slot-review-demo/</guid>
-    <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-    <description><![CDATA[Release: 4 Dec 2026 | Provider: Shady Lady | Max Win: 20,000x | RTP: 96.5% | Pulse: 93<br/><img src="https://www.bigwinboard.com/wp-content/uploads/2026/11/jingle-finger-featured-EDji6D.webp" alt="Jingle Finger" />]]></description>
-    <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/11/jingle-finger-featured-EDji6D.webp" type="image/webp" />
-    <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/11/jingle-finger-featured-EDji6D.webp" type="image/webp" medium="image" />
   </item>
 </channel>
 </rss>
