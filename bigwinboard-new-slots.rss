@@ -3,9 +3,9 @@
 <channel>
   <title>RSS feed for Bigwinboard new slots</title>
   <link>https://www.bigwinboard.com/new-slots/</link>
-  <description>RSS feed for Bigwinboard new slots - always the newest slot only</description>
+  <description>RSS feed for Bigwinboard new slots - always the newest 5 slots</description>
   <language>en</language>
-  <lastBuildDate>Sun, 06 Dec 2026 21:19:47 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 08:17:00 +0000</lastBuildDate>
   <atom:link href="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/bigwinboard-new-slots.rss" rel="self" type="application/rss+xml"/>
 
   <item>
@@ -14,8 +14,48 @@
     <guid>https://www.bigwinboard.com/hog-win-happyduck-slot-review/</guid>
     <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     <description><![CDATA[Release: 4 Dec 2026 | Provider: Happy Duck | Max Win: 15,000x | RTP: 96.09% | Pulse: 80<br/><img src="https://www.bigwinboard.com/wp-content/uploads/2026/11/Hog-and-Win.jpg" alt="Hog & Win" />]]></description>
-    <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/11/Hog-and-Win.jpg" type="image/jpeg" length="38649" />
+    <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/11/Hog-and-Win.jpg" type="image/jpeg" />
     <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/11/Hog-and-Win.jpg" type="image/jpeg" medium="image" />
+  </item>
+
+  <item>
+    <title>Jingle Finger (Shady Lady)</title>
+    <link>https://www.bigwinboard.com/jingle-finger-shady-lady-slot-review-demo/</link>
+    <guid>https://www.bigwinboard.com/jingle-finger-shady-lady-slot-review-demo/</guid>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    <description><![CDATA[Release: 4 Dec 2026 | Provider: Shady Lady | Max Win: 20,000x | RTP: 96.5% | Pulse: 90<br/><img src="https://www.bigwinboard.com/wp-content/uploads/2026/11/jingle-finger-featured-EDji6D.webp" alt="Jingle Finger" />]]></description>
+    <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/11/jingle-finger-featured-EDji6D.webp" type="image/webp" />
+    <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/11/jingle-finger-featured-EDji6D.webp" type="image/webp" medium="image" />
+  </item>
+
+  <item>
+    <title>Krampus Does Xmas (Wicked Games)</title>
+    <link>https://www.bigwinboard.com/krampus-does-xmas-wicked-games-slot-review-demo/</link>
+    <guid>https://www.bigwinboard.com/krampus-does-xmas-wicked-games-slot-review-demo/</guid>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    <description><![CDATA[Release: 4 Dec 2026 | Provider: Wicked Games | Max Win: 10,000x | RTP: 96.1% | Pulse: 85<br/><img src="https://www.bigwinboard.com/wp-content/uploads/2026/10/Krampus-Does-Xmas-slot-feat.jpg" alt="Krampus Does Xmas" />]]></description>
+    <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/10/Krampus-Does-Xmas-slot-feat.jpg" type="image/jpeg" />
+    <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/10/Krampus-Does-Xmas-slot-feat.jpg" type="image/jpeg" medium="image" />
+  </item>
+
+  <item>
+    <title>Saint Nicked 4 (Blueprint Gaming)</title>
+    <link>https://www.bigwinboard.com/saint-nicked-4-blueprint-gaming-slot-review/</link>
+    <guid>https://www.bigwinboard.com/saint-nicked-4-blueprint-gaming-slot-review/</guid>
+    <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    <description><![CDATA[Release: 3 Dec 2026 | Provider: Blueprint Gaming | Max Win: N/A | RTP: 92% | Pulse: 88<br/><img src="https://www.bigwinboard.com/wp-content/uploads/2026/09/Saint-Nicked-4-slot-feat.jpg" alt="Saint Nicked 4" />]]></description>
+    <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/09/Saint-Nicked-4-slot-feat.jpg" type="image/jpeg" />
+    <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/09/Saint-Nicked-4-slot-feat.jpg" type="image/jpeg" medium="image" />
+  </item>
+
+  <item>
+    <title>Coin Shift (TaDa Gaming)</title>
+    <link>https://www.bigwinboard.com/coin-shift-tada-gaming-slot-review-demo/</link>
+    <guid>https://www.bigwinboard.com/coin-shift-tada-gaming-slot-review-demo/</guid>
+    <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    <description><![CDATA[Release: 3 Dec 2026 | Provider: TaDa Gaming | Max Win: 2,500x | RTP: N/A | Pulse: 85<br/><img src="https://www.bigwinboard.com/wp-content/uploads/2026/12/coin-shift-featured-1XZ52X.webp" alt="Coin Shift" />]]></description>
+    <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/12/coin-shift-featured-1XZ52X.webp" type="image/webp" />
+    <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/12/coin-shift-featured-1XZ52X.webp" type="image/webp" medium="image" />
   </item>
 </channel>
 </rss>
