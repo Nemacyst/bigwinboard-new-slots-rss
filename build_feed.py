@@ -4,6 +4,8 @@ import sys
 from urllib.parse import urlparse
 import xml.etree.ElementTree as ET
 import requests
+from io import BytesIO
+from PIL import Image
 
 SRC = "bigwinboard-new-slots-source.rss"
 OUT = "bigwinboard-new-slots.rss"
@@ -16,7 +18,6 @@ HEADERS = {
     "Accept": "image/avif,image/webp,image/*,*/*;q=0.8",
 }
 EXT = {"image/jpeg": "jpg", "image/png": "png", "image/webp": "webp", "image/gif": "gif"}
-MIME = {v: k for k, v in EXT.items()}
 MEDIA = "{http://search.yahoo.com/mrss/}"
 
 ET.register_namespace("atom", "http://www.w3.org/2005/Atom")
@@ -38,6 +39,19 @@ def fetch(url):
     except Exception as e:
         print("  Fehler:", e)
     return None
+
+
+def to_jpg(data):
+    try:
+        img = Image.open(BytesIO(data))
+        if img.mode in ("RGBA", "P"):
+            img = img.convert("RGB")
+        buf = BytesIO()
+        img.save(buf, format="JPEG", quality=85, optimize=True)
+        return buf.getvalue()
+    except Exception as e:
+        print("  JPG-Konvertierung fehlgeschlagen:", e)
+        return None
 
 
 def main():
@@ -73,41 +87,45 @@ def main():
             continue
 
         s = slug(item.findtext("link") or title)
-        name = None
-        for f in os.listdir(IMG_DIR):
-            p = os.path.join(IMG_DIR, f)
-            if f.rsplit(".", 1)[0] == s and os.path.getsize(p) > 1000:
-                name = f
-        if name is None:
+        name = f"{s}.jpg"
+        path = os.path.join(IMG_DIR, name)
+
+        # reuse existing JPG if large enough
+        if os.path.exists(path) and os.path.getsize(path) > 1000:
+            print("  bestehendes JPG wiederverwendet:", name)
+        else:
             got = fetch(src_url)
-            if got:
-                data, ctype = got
-                name = f"{s}.{EXT[ctype]}"
-                with open(os.path.join(IMG_DIR, name), "wb") as fh:
-                    fh.write(data)
-                print("  Bild gespeichert:", name)
-        if name is None:
-            print("  Fallback: Original-URL bleibt")
-            continue
+            if not got:
+                print("  Fallback: Original-URL bleibt")
+                continue
+            data, ctype = got
+            jpg = to_jpg(data)
+            if not jpg or len(jpg) < 1000:
+                print("  JPG-Konvertierung fehlgeschlagen, Fallback")
+                continue
+            with open(path, "wb") as fh:
+                fh.write(jpg)
+            print("  Bild als JPG gespeichert:", name, f"({len(jpg)} bytes)")
 
         used.add(name)
-        size = os.path.getsize(os.path.join(IMG_DIR, name))
-        mime = MIME.get(name.rsplit(".", 1)[1], "image/jpeg")
+        size = os.path.getsize(path)
         url = RAW + "images/" + name
         if enc is not None:
             enc.set("url", url)
-            enc.set("type", mime)
+            enc.set("type", "image/jpeg")
             enc.set("length", str(size))
         if media is not None:
             media.set("url", url)
-            media.set("type", mime)
+            media.set("type", "image/jpeg")
 
+    # cleanup unused images
     for f in os.listdir(IMG_DIR):
         if f not in used:
             os.remove(os.path.join(IMG_DIR, f))
             print("Entfernt:", f)
 
     tree.write(OUT, encoding="utf-8", xml_declaration=True)
+    print("Feed geschrieben:", OUT)
 
 
 if __name__ == "__main__":
