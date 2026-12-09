@@ -5,7 +5,7 @@
     <link>https://www.bigwinboard.com/new-slots/</link>
     <description>RSS feed for Bigwinboard new slots - always the newest 5 slots</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 02:49:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 03:08:00 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/bigwinboard-new-slots-source.rss" rel="self" type="application/rss+xml" />
     <item>
       <title>Radiant Eclipse (Croco Gaming)</title>
@@ -44,13 +44,13 @@
       <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/11/crush-the-crown-featured-6rlvSs.webp" type="image/webp" medium="image" />
     </item>
     <item>
-      <title>Game Night (Evolution Gaming)</title>
-      <link>https://www.bigwinboard.com/game-night-evolution-slot-review-demo/</link>
-      <guid>https://www.bigwinboard.com/game-night-evolution-slot-review-demo/</guid>
+      <title>Thunder Barbara (Thunderspin)</title>
+      <link>https://www.bigwinboard.com/thunder-barbara-thunderspin-slot-review-demo/</link>
+      <guid>https://www.bigwinboard.com/thunder-barbara-thunderspin-slot-review-demo/</guid>
       <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Release: 9 Dec 2026 | Provider: Evolution Gaming | Max Win: 10,000x | RTP: 97% | Pulse: 95</description>
-      <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/11/game-night-featured-PcySw2.webp" type="image/webp" />
-      <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/11/game-night-featured-PcySw2.webp" type="image/webp" medium="image" />
+      <description>Release: 9 Dec 2026 | Provider: Thunderspin | Max Win: 10,000x | RTP: 96% | Pulse: 58</description>
+      <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/11/thunder-barbara-featured-yHjIxh.webp" type="image/webp" />
+      <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/11/thunder-barbara-featured-yHjIxh.webp" type="image/webp" medium="image" />
     </item>
   </channel>
 </rss>
