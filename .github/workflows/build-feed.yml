@@ -19,8 +19,11 @@ jobs:
           python-version: "3.12"
       - run: pip install requests
       - name: Run build_feed.py
-        run: python build_feed.py
-        continue-on-error: true
+        run: |
+          set +e
+          python build_feed.py
+          echo "Python exit code: $?"
+          exit 0
       - run: |
           git config user.name "feed-bot"
           git config user.email "feed-bot@users.noreply.github.com"
