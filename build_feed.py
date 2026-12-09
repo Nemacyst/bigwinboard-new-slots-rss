@@ -10,7 +10,7 @@ from PIL import Image
 SRC = "bigwinboard-new-slots-source.rss"
 OUT = "bigwinboard-new-slots.rss"
 IMG_DIR = "images"
-RAW = "https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/"
+CDN = "https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/"
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
                   "(KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
@@ -90,7 +90,6 @@ def main():
         name = f"{s}.jpg"
         path = os.path.join(IMG_DIR, name)
 
-        # reuse existing JPG if large enough
         if os.path.exists(path) and os.path.getsize(path) > 1000:
             print("  bestehendes JPG wiederverwendet:", name)
         else:
@@ -109,7 +108,7 @@ def main():
 
         used.add(name)
         size = os.path.getsize(path)
-        url = RAW + "images/" + name
+        url = CDN + "images/" + name
         if enc is not None:
             enc.set("url", url)
             enc.set("type", "image/jpeg")
@@ -118,7 +117,6 @@ def main():
             media.set("url", url)
             media.set("type", "image/jpeg")
 
-    # cleanup unused images
     for f in os.listdir(IMG_DIR):
         if f not in used:
             os.remove(os.path.join(IMG_DIR, f))
