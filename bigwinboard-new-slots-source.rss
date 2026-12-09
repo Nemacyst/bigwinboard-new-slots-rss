@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+  <channel>
+    <title>RSS feed for Bigwinboard new slots</title>
+    <link>https://www.bigwinboard.com/new-slots/</link>
+    <description>RSS feed for Bigwinboard new slots - always the newest 5 slots</description>
+    <language>en</language>
+    <lastBuildDate>Wed, 09 Dec 2026 02:49:00 +0000</lastBuildDate>
+    <atom:link href="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/bigwinboard-new-slots-source.rss" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Radiant Eclipse (Croco Gaming)</title>
+      <link>https://www.bigwinboard.com/radiant-eclipse-croco-gaming-slot-review-demo-2/</link>
+      <guid>https://www.bigwinboard.com/radiant-eclipse-croco-gaming-slot-review-demo-2/</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Release: 9 Dec 2026 | Provider: Croco Gaming | Max Win: 20,000x | RTP: 96.04% | Pulse: 56</description>
+      <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/12/radiant-eclipse-featured-Q1816j.webp" type="image/webp" />
+      <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/12/radiant-eclipse-featured-Q1816j.webp" type="image/webp" medium="image" />
+    </item>
+    <item>
+      <title>Gold Mine Express 2 (TaDa Gaming)</title>
+      <link>https://www.bigwinboard.com/gold-mine-express-2-tada-gaming-slot-review-demo/</link>
+      <guid>https://www.bigwinboard.com/gold-mine-express-2-tada-gaming-slot-review-demo/</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Release: 9 Dec 2026 | Provider: TaDa Gaming | Max Win: 10,000x | RTP: N/A | Pulse: 92</description>
+      <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/12/gold-mine-express-2-featured-u7KJyr.webp" type="image/webp" />
+      <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/12/gold-mine-express-2-featured-u7KJyr.webp" type="image/webp" medium="image" />
+    </item>
+    <item>
+      <title>Shocked (Popiplay)</title>
+      <link>https://www.bigwinboard.com/shocked-popiplay-slot-review-demo/</link>
+      <guid>https://www.bigwinboard.com/shocked-popiplay-slot-review-demo/</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Release: 9 Dec 2026 | Provider: Popiplay | Max Win: 25,000x | RTP: 96.98% | Pulse: 71</description>
+      <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/11/shocked-featured-aCUKpL.webp" type="image/webp" />
+      <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/11/shocked-featured-aCUKpL.webp" type="image/webp" medium="image" />
+    </item>
+    <item>
+      <title>Crush the Crown (Thunderkick)</title>
+      <link>https://www.bigwinboard.com/crush-the-crown-thunderkick-slot-review-demo/</link>
+      <guid>https://www.bigwinboard.com/crush-the-crown-thunderkick-slot-review-demo/</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Release: 9 Dec 2026 | Provider: Thunderkick | Max Win: 5,000x | RTP: 94.20% | Pulse: 88</description>
+      <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/11/crush-the-crown-featured-6rlvSs.webp" type="image/webp" />
+      <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/11/crush-the-crown-featured-6rlvSs.webp" type="image/webp" medium="image" />
+    </item>
+    <item>
+      <title>Game Night (Evolution Gaming)</title>
+      <link>https://www.bigwinboard.com/game-night-evolution-slot-review-demo/</link>
+      <guid>https://www.bigwinboard.com/game-night-evolution-slot-review-demo/</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Release: 9 Dec 2026 | Provider: Evolution Gaming | Max Win: 10,000x | RTP: 97% | Pulse: 95</description>
+      <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/11/game-night-featured-PcySw2.webp" type="image/webp" />
+      <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/11/game-night-featured-PcySw2.webp" type="image/webp" medium="image" />
+    </item>
+  </channel>
+</rss>
