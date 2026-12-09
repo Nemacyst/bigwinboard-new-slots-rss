@@ -1,54 +1,56 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
   <channel>
     <title>RSS feed for Bigwinboard new slots</title>
     <link>https://www.bigwinboard.com/new-slots/</link>
     <description>RSS feed for Bigwinboard new slots - always the newest 5 slots</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 01:26:00 +0000</lastBuildDate>
-    <atom:link href="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/bigwinboard-new-slots.rss" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Wed, 09 Dec 2026 02:12:00 +0000</lastBuildDate>
+    <atom:link href="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/bigwinboard-new-slots.rss" rel="self" type="application/rss+xml" />
     <item>
-      <title>Mad Santa Triple Christmas (BGaming)</title>
-      <link>https://www.bigwinboard.com/mad-santa-triple-christmas-bgaming-slot-review-demo/</link>
-      <guid>https://www.bigwinboard.com/mad-santa-triple-christmas-bgaming-slot-review-demo/</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Release: 8 Dec 2026 | Provider: BGaming | Max Win: 5,000x | RTP: 96.67% | Pulse: 24</description>
-      <enclosure url="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/images/mad-santa-triple-christmas-bgaming-slot-review-demo.webp" type="image/webp" length="30920"/>
-      <media:content url="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/images/mad-santa-triple-christmas-bgaming-slot-review-demo.webp" type="image/webp" medium="image"/>
+      <title>Radiant Eclipse (Croco Gaming)</title>
+      <link>https://www.bigwinboard.com/radiant-eclipse-croco-gaming-slot-review-demo-2/</link>
+      <guid>https://www.bigwinboard.com/radiant-eclipse-croco-gaming-slot-review-demo-2/</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Release: 9 Dec 2026 | Provider: Croco Gaming | Max Win: 20,000x | RTP: 96.04% | Pulse: 56</description>
+      <enclosure url="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/images/radiant-eclipse-croco-gaming-slot-review-demo-2.webp" type="image/webp" length="36694" />
+      <media:content url="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/images/radiant-eclipse-croco-gaming-slot-review-demo-2.webp" type="image/webp" medium="image" />
     </item>
     <item>
-      <title>Le Santa Hold &amp; Win (Hacksaw Gaming)</title>
-      <link>https://www.bigwinboard.com/le-santa-hold-win-hacksaw-gaming-slot-review-demo/</link>
-      <guid>https://www.bigwinboard.com/le-santa-hold-win-hacksaw-gaming-slot-review-demo/</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Release: 8 Dec 2026 | Provider: Hacksaw Gaming | Max Win: 2,500x | RTP: 96.27% | Pulse: 96</description>
-      <enclosure url="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/images/le-santa-hold-win-hacksaw-gaming-slot-review-demo.jpg" type="image/jpeg" length="37600"/>
-      <media:content url="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/images/le-santa-hold-win-hacksaw-gaming-slot-review-demo.jpg" type="image/jpeg" medium="image"/>
+      <title>Gold Mine Express 2 (TaDa Gaming)</title>
+      <link>https://www.bigwinboard.com/gold-mine-express-2-tada-gaming-slot-review-demo/</link>
+      <guid>https://www.bigwinboard.com/gold-mine-express-2-tada-gaming-slot-review-demo/</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Release: 9 Dec 2026 | Provider: TaDa Gaming | Max Win: 10,000x | RTP: N/A | Pulse: 92</description>
+      <enclosure url="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/images/gold-mine-express-2-tada-gaming-slot-review-demo.webp" type="image/webp" length="24264" />
+      <media:content url="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/images/gold-mine-express-2-tada-gaming-slot-review-demo.webp" type="image/webp" medium="image" />
     </item>
     <item>
-      <title>Snowflake Fortune (Fantasma Games)</title>
-      <link>https://www.bigwinboard.com/snowflake-fortune-fantasma-games-slot-review-demo/</link>
-      <guid>https://www.bigwinboard.com/snowflake-fortune-fantasma-games-slot-review-demo/</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Release: 8 Dec 2026 | Provider: Fantasma Games | Max Win: 3,264x | RTP: 96% | Pulse: 65</description>
-      <enclosure url="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/images/snowflake-fortune-fantasma-games-slot-review-demo.jpg" type="image/jpeg" length="48591"/>
-      <media:content url="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/images/snowflake-fortune-fantasma-games-slot-review-demo.jpg" type="image/jpeg" medium="image"/>
+      <title>Shocked (Popiplay)</title>
+      <link>https://www.bigwinboard.com/shocked-popiplay-slot-review-demo/</link>
+      <guid>https://www.bigwinboard.com/shocked-popiplay-slot-review-demo/</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Release: 9 Dec 2026 | Provider: Popiplay | Max Win: 25,000x | RTP: 96.98% | Pulse: 71</description>
+      <enclosure url="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/images/shocked-popiplay-slot-review-demo.webp" type="image/webp" length="16708" />
+      <media:content url="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/images/shocked-popiplay-slot-review-demo.webp" type="image/webp" medium="image" />
     </item>
     <item>
-      <title>Round the Rainbow: HD Classics (Hip Durian Games)</title>
-      <link>https://www.bigwinboard.com/round-the-rainbow-hd-classics-hip-durian-games-slot-review/</link>
-      <guid>https://www.bigwinboard.com/round-the-rainbow-hd-classics-hip-durian-games-slot-review/</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Release: 7 Dec 2026 | Provider: Hip Durian Games | Max Win: 9,000x | RTP: 96.00% | Pulse: —</description>
+      <title>Crush the Crown (Thunderkick)</title>
+      <link>https://www.bigwinboard.com/crush-the-crown-thunderkick-slot-review-demo/</link>
+      <guid>https://www.bigwinboard.com/crush-the-crown-thunderkick-slot-review-demo/</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Release: 9 Dec 2026 | Provider: Thunderkick | Max Win: 5,000x | RTP: 94.20% | Pulse: 88</description>
+      <enclosure url="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/images/crush-the-crown-thunderkick-slot-review-demo.webp" type="image/webp" length="30316" />
+      <media:content url="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/images/crush-the-crown-thunderkick-slot-review-demo.webp" type="image/webp" medium="image" />
     </item>
     <item>
-      <title>Fury Origin Dragons Unleashed (Trusty Gaming)</title>
-      <link>https://www.bigwinboard.com/fury-origin-dragons-unleashed-trusty-gaming-slot-review/</link>
-      <guid>https://www.bigwinboard.com/fury-origin-dragons-unleashed-trusty-gaming-slot-review/</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Release: 7 Dec 2026 | Provider: Trusty Gaming | Max Win: 5,000x | RTP: 96.30% | Pulse: 95</description>
-      <enclosure url="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/images/fury-origin-dragons-unleashed-trusty-gaming-slot-review.jpg" type="image/jpeg" length="29667"/>
-      <media:content url="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/images/fury-origin-dragons-unleashed-trusty-gaming-slot-review.jpg" type="image/jpeg" medium="image"/>
+      <title>Game Night (Evolution Gaming)</title>
+      <link>https://www.bigwinboard.com/game-night-evolution-slot-review-demo/</link>
+      <guid>https://www.bigwinboard.com/game-night-evolution-slot-review-demo/</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Release: 9 Dec 2026 | Provider: Evolution Gaming | Max Win: 10,000x | RTP: 97% | Pulse: 95</description>
+      <enclosure url="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/images/game-night-evolution-slot-review-demo.webp" type="image/webp" length="36632" />
+      <media:content url="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/images/game-night-evolution-slot-review-demo.webp" type="image/webp" medium="image" />
     </item>
   </channel>
 </rss>
