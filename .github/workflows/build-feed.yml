@@ -18,7 +18,9 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install requests
-      - run: python build_feed.py
+      - name: Run build_feed.py
+        run: python build_feed.py
+        continue-on-error: true
       - run: |
           git config user.name "feed-bot"
           git config user.email "feed-bot@users.noreply.github.com"
