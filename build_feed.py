@@ -65,7 +65,6 @@ def main():
         print("Keine Items, nichts geändert.")
         sys.exit(0)
     os.makedirs(IMG_DIR, exist_ok=True)
-    used = set()
 
     for item in items:
         title = item.findtext("title") or "?"
@@ -106,7 +105,6 @@ def main():
                 fh.write(jpg)
             print("  Bild als JPG gespeichert:", name, f"({len(jpg)} bytes)")
 
-        used.add(name)
         size = os.path.getsize(path)
         url = CDN + "images/" + name
         if enc is not None:
@@ -117,11 +115,7 @@ def main():
             media.set("url", url)
             media.set("type", "image/jpeg")
 
-    for f in os.listdir(IMG_DIR):
-        if f not in used:
-            os.remove(os.path.join(IMG_DIR, f))
-            print("Entfernt:", f)
-
+    # Alte Bilder bleiben erhalten, damit frühere Discord-Posts nicht brechen.
     tree.write(OUT, encoding="utf-8", xml_declaration=True)
     print("Feed geschrieben:", OUT)
 
