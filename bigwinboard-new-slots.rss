@@ -5,14 +5,23 @@
     <link>https://www.bigwinboard.com/new-slots/</link>
     <description>RSS feed for Bigwinboard new slots - always the newest 5 slots</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 12:13:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 15:17:00 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/bigwinboard-new-slots-source.rss" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Royal Nutcracker (BGaming)</title>
+      <link>https://www.bigwinboard.com/royal-nutcracker-bgaming-slot-review-demo/</link>
+      <guid>https://www.bigwinboard.com/royal-nutcracker-bgaming-slot-review-demo/</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Release: 10 Dec 2026 | Provider: BGaming | Max Win: 15,000x | RTP: 96% | Pulse: —</description>
+      <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/royal-nutcracker-bgaming-slot-review-demo.jpg" type="image/jpeg" length="41356" />
+      <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/royal-nutcracker-bgaming-slot-review-demo.jpg" type="image/jpeg" medium="image" />
+    </item>
     <item>
       <title>3 Pots of Pharaoh (Riddec Games)</title>
       <link>https://www.bigwinboard.com/3-pots-of-pharaoh-riddec-games-slot-review/</link>
       <guid>https://www.bigwinboard.com/3-pots-of-pharaoh-riddec-games-slot-review/</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Release: 10 Dec 2026 | Provider: Riddec Games | Max Win: 10,000x | RTP: 95.02% | Pulse: 81</description>
+      <description>Release: 10 Dec 2026 | Provider: Riddec Games | Max Win: 10,000x | RTP: 95.02% | Pulse: 95</description>
       <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/3-pots-of-pharaoh-riddec-games-slot-review.jpg" type="image/jpeg" length="27610" />
       <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/3-pots-of-pharaoh-riddec-games-slot-review.jpg" type="image/jpeg" medium="image" />
     </item>
@@ -21,7 +30,7 @@
       <link>https://www.bigwinboard.com/gift-of-the-gods-yggdrasil-gaming-slot-review-demo/</link>
       <guid>https://www.bigwinboard.com/gift-of-the-gods-yggdrasil-gaming-slot-review-demo/</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Release: 10 Dec 2026 | Provider: Yggdrasil Gaming | Max Win: 10,295x | RTP: 96% | Pulse: 88</description>
+      <description>Release: 10 Dec 2026 | Provider: Yggdrasil Gaming | Max Win: 10,295x | RTP: 96% | Pulse: 84</description>
       <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/gift-of-the-gods-yggdrasil-gaming-slot-review-demo.jpg" type="image/jpeg" length="39535" />
       <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/gift-of-the-gods-yggdrasil-gaming-slot-review-demo.jpg" type="image/jpeg" medium="image" />
     </item>
@@ -39,18 +48,9 @@
       <link>https://www.bigwinboard.com/xmess-hold-n-win-playnetic-slot-review/</link>
       <guid>https://www.bigwinboard.com/xmess-hold-n-win-playnetic-slot-review/</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Release: 10 Dec 2026 | Provider: Playnetic | Max Win: 2,000x | RTP: 96.52% | Pulse: 60</description>
+      <description>Release: 10 Dec 2026 | Provider: Playnetic | Max Win: 2,000x | RTP: 96.52% | Pulse: 57</description>
       <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/xmess-hold-n-win-playnetic-slot-review.jpg" type="image/jpeg" length="22136" />
       <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/xmess-hold-n-win-playnetic-slot-review.jpg" type="image/jpeg" medium="image" />
-    </item>
-    <item>
-      <title>Game of Thrones The Houses of Power (Blueprint Gaming)</title>
-      <link>https://www.bigwinboard.com/game-of-thrones-the-houses-of-power-blueprint-gaming-slot-review-demo/</link>
-      <guid>https://www.bigwinboard.com/game-of-thrones-the-houses-of-power-blueprint-gaming-slot-review-demo/</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Release: 10 Dec 2026 | Provider: Blueprint Gaming | Max Win: N/A | RTP: 94% | Pulse: 84</description>
-      <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/game-of-thrones-the-houses-of-power-blueprint-gaming-slot-review-demo.jpg" type="image/jpeg" length="36247" />
-      <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/game-of-thrones-the-houses-of-power-blueprint-gaming-slot-review-demo.jpg" type="image/jpeg" medium="image" />
     </item>
   </channel>
 </rss>
