@@ -5,17 +5,8 @@
     <link>https://www.bigwinboard.com/new-slots/</link>
     <description>RSS feed for Bigwinboard new slots - always the newest 15 slots</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 01:13:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 03:08:00 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/bigwinboard-new-slots-source.rss" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Fish Tales Jingle Bass (Booming Games)</title>
-      <link>https://www.bigwinboard.com/fish-tales-jingle-bass-booming-games-slot-review-demo/</link>
-      <guid>https://www.bigwinboard.com/fish-tales-jingle-bass-booming-games-slot-review-demo/</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Release: 3 Dec 2026 | Provider: Booming Games | Max Win: 5,000x | RTP: 96.1% | Pulse: 100</description>
-      <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/11/fish-tales-jingle-bass-featured-e49ySn.webp" type="image/webp" />
-      <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/11/fish-tales-jingle-bass-featured-e49ySn.webp" type="image/webp" medium="image" />
-    </item>
     <item>
       <title>Go Viral! (Happy Duck)</title>
       <link>https://www.bigwinboard.com/go-viral-happyduck-slot-review/</link>
@@ -80,7 +71,7 @@
       <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/11/parthenon-2-feast-of-olympus-featured-pTKhw0.webp" type="image/webp" medium="image" />
     </item>
     <item>
-      <title>xMess: Hold n’ Win (Playnetic)</title>
+      <title>xMess: Hold n' Win (Playnetic)</title>
       <link>https://www.bigwinboard.com/xmess-hold-n-win-playnetic-slot-review/</link>
       <guid>https://www.bigwinboard.com/xmess-hold-n-win-playnetic-slot-review/</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
@@ -141,6 +132,15 @@
       <description>Release: 10 Dec 2026 | Provider: Pragmatic Play | Max Win: 10,000x | RTP: 96.51% | Pulse: 98</description>
       <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/10/Genie-Triple-Wish-slot-feat.jpg" type="image/jpeg" />
       <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/10/Genie-Triple-Wish-slot-feat.jpg" type="image/jpeg" medium="image" />
+    </item>
+    <item>
+      <title>Red Hot Chili Clovers (Hacksaw Gaming)</title>
+      <link>https://www.bigwinboard.com/red-hot-chili-clovers-hacksaw-gaming-slot-review-demo/</link>
+      <guid>https://www.bigwinboard.com/red-hot-chili-clovers-hacksaw-gaming-slot-review-demo/</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Release: 10 Dec 2026 | Provider: Hacksaw Gaming | Max Win: 5,000x | RTP: 96.32% | Pulse: 93</description>
+      <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/10/Red-Hot-Chili-Clovers-slot-feat-1.jpg" type="image/jpeg" />
+      <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/10/Red-Hot-Chili-Clovers-slot-feat-1.jpg" type="image/jpeg" medium="image" />
     </item>
   </channel>
 </rss>
