@@ -3,16 +3,70 @@
   <channel>
     <title>RSS feed for Bigwinboard new slots</title>
     <link>https://www.bigwinboard.com/new-slots/</link>
-    <description>RSS feed for Bigwinboard new slots - always the newest 5 slots</description>
+    <description>RSS feed for Bigwinboard new slots - always the newest 15 slots</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 21:10:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 03:08:00 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/bigwinboard-new-slots-source.rss" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Bone to Rock (Backseat Gaming)</title>
+      <link>https://www.bigwinboard.com/bone-to-rock-backseat-gaming-slot-review-demo/</link>
+      <guid>https://www.bigwinboard.com/bone-to-rock-backseat-gaming-slot-review-demo/</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Release: 12 Dec 2026 | Provider: Backseat Gaming | Max Win: 10,000x | RTP: N/A | Pulse: 89</description>
+      <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/bone-to-rock-backseat-gaming-slot-review-demo.jpg" type="image/jpeg" length="28472" />
+      <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/bone-to-rock-backseat-gaming-slot-review-demo.jpg" type="image/jpeg" medium="image" />
+    </item>
+    <item>
+      <title>Fish Tales Jingle Bass (Booming Games)</title>
+      <link>https://www.bigwinboard.com/fish-tales-jingle-bass-booming-games-slot-review-demo/</link>
+      <guid>https://www.bigwinboard.com/fish-tales-jingle-bass-booming-games-slot-review-demo/</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Release: 3 Dec 2026 | Provider: Booming Games | Max Win: 5,000x | RTP: 96.1% | Pulse: 100</description>
+      <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/fish-tales-jingle-bass-booming-games-slot-review-demo.jpg" type="image/jpeg" length="31285" />
+      <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/fish-tales-jingle-bass-booming-games-slot-review-demo.jpg" type="image/jpeg" medium="image" />
+    </item>
+    <item>
+      <title>3 Magic Pots Bigger Bonus (Push Gaming)</title>
+      <link>https://www.bigwinboard.com/3-magic-pots-bigger-bonus-push-gaming-slot-review-demo/</link>
+      <guid>https://www.bigwinboard.com/3-magic-pots-bigger-bonus-push-gaming-slot-review-demo/</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Release: 12 Dec 2026 | Provider: Push Gaming | Max Win: 20,167x | RTP: 96.35% | Pulse: 84</description>
+      <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/3-magic-pots-bigger-bonus-push-gaming-slot-review-demo.jpg" type="image/jpeg" length="28682" />
+      <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/3-magic-pots-bigger-bonus-push-gaming-slot-review-demo.jpg" type="image/jpeg" medium="image" />
+    </item>
+    <item>
+      <title>Go Viral! (Happy Duck)</title>
+      <link>https://www.bigwinboard.com/go-viral-happyduck-slot-review/</link>
+      <guid>https://www.bigwinboard.com/go-viral-happyduck-slot-review/</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Release: 11 Dec 2026 | Provider: Happy Duck | Max Win: 10,000x | RTP: 96.09% | Pulse: 95</description>
+      <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/go-viral-happyduck-slot-review.jpg" type="image/jpeg" length="34236" />
+      <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/go-viral-happyduck-slot-review.jpg" type="image/jpeg" medium="image" />
+    </item>
+    <item>
+      <title>Hacked Hand of Anubis (Hacksaw Gaming)</title>
+      <link>https://www.bigwinboard.com/hacked-hand-of-anubis-hacksaw-gaming-slot-review-demo/</link>
+      <guid>https://www.bigwinboard.com/hacked-hand-of-anubis-hacksaw-gaming-slot-review-demo/</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Release: 11 Dec 2026 | Provider: Hacksaw Gaming | Max Win: 10,000x | RTP: 96.24% | Pulse: 98</description>
+      <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/hacked-hand-of-anubis-hacksaw-gaming-slot-review-demo.jpg" type="image/jpeg" length="27241" />
+      <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/hacked-hand-of-anubis-hacksaw-gaming-slot-review-demo.jpg" type="image/jpeg" medium="image" />
+    </item>
+    <item>
+      <title>Valhalla Crazy Summer (Bullshark Games)</title>
+      <link>https://www.bigwinboard.com/valhalla-crazy-summer-bullshark-games-slot-review-demo/</link>
+      <guid>https://www.bigwinboard.com/valhalla-crazy-summer-bullshark-games-slot-review-demo/</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Release: 11 Dec 2026 | Provider: Bullshark Games | Max Win: 15,000x | RTP: 96.20% | Pulse: 76</description>
+      <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/valhalla-crazy-summer-bullshark-games-slot-review-demo.jpg" type="image/jpeg" length="46374" />
+      <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/valhalla-crazy-summer-bullshark-games-slot-review-demo.jpg" type="image/jpeg" medium="image" />
+    </item>
     <item>
       <title>Royal Nutcracker (BGaming)</title>
       <link>https://www.bigwinboard.com/royal-nutcracker-bgaming-slot-review-demo/</link>
       <guid>https://www.bigwinboard.com/royal-nutcracker-bgaming-slot-review-demo/</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Release: 10 Dec 2026 | Provider: BGaming | Max Win: 15,000x | RTP: 96% | Pulse: —</description>
+      <description>Release: 10 Dec 2026 | Provider: BGaming | Max Win: 15,000x | RTP: 96% | Pulse: 79</description>
       <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/royal-nutcracker-bgaming-slot-review-demo.jpg" type="image/jpeg" length="41356" />
       <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/royal-nutcracker-bgaming-slot-review-demo.jpg" type="image/jpeg" medium="image" />
     </item>
@@ -21,7 +75,7 @@
       <link>https://www.bigwinboard.com/3-pots-of-pharaoh-riddec-games-slot-review/</link>
       <guid>https://www.bigwinboard.com/3-pots-of-pharaoh-riddec-games-slot-review/</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Release: 10 Dec 2026 | Provider: Riddec Games | Max Win: 10,000x | RTP: 95.02% | Pulse: 95</description>
+      <description>Release: 10 Dec 2026 | Provider: Riddec Games | Max Win: 10,000x | RTP: 95.02% | Pulse: 96</description>
       <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/3-pots-of-pharaoh-riddec-games-slot-review.jpg" type="image/jpeg" length="27610" />
       <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/3-pots-of-pharaoh-riddec-games-slot-review.jpg" type="image/jpeg" medium="image" />
     </item>
@@ -30,7 +84,7 @@
       <link>https://www.bigwinboard.com/gift-of-the-gods-yggdrasil-gaming-slot-review-demo/</link>
       <guid>https://www.bigwinboard.com/gift-of-the-gods-yggdrasil-gaming-slot-review-demo/</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Release: 10 Dec 2026 | Provider: Yggdrasil Gaming | Max Win: 10,295x | RTP: 96% | Pulse: 84</description>
+      <description>Release: 10 Dec 2026 | Provider: Yggdrasil Gaming | Max Win: 10,295x | RTP: 96% | Pulse: 83</description>
       <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/gift-of-the-gods-yggdrasil-gaming-slot-review-demo.jpg" type="image/jpeg" length="39535" />
       <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/gift-of-the-gods-yggdrasil-gaming-slot-review-demo.jpg" type="image/jpeg" medium="image" />
     </item>
@@ -44,13 +98,49 @@
       <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/parthenon-2-netent-slot-review-demo.jpg" type="image/jpeg" medium="image" />
     </item>
     <item>
-      <title>xMess: Hold n’ Win (Playnetic)</title>
+      <title>xMess: Hold n' Win (Playnetic)</title>
       <link>https://www.bigwinboard.com/xmess-hold-n-win-playnetic-slot-review/</link>
       <guid>https://www.bigwinboard.com/xmess-hold-n-win-playnetic-slot-review/</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Release: 10 Dec 2026 | Provider: Playnetic | Max Win: 2,000x | RTP: 96.52% | Pulse: 57</description>
+      <description>Release: 10 Dec 2026 | Provider: Playnetic | Max Win: 2,000x | RTP: 96.52% | Pulse: 67</description>
       <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/xmess-hold-n-win-playnetic-slot-review.jpg" type="image/jpeg" length="22136" />
       <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/xmess-hold-n-win-playnetic-slot-review.jpg" type="image/jpeg" medium="image" />
+    </item>
+    <item>
+      <title>Game of Thrones The Houses of Power (Blueprint Gaming)</title>
+      <link>https://www.bigwinboard.com/game-of-thrones-the-houses-of-power-blueprint-gaming-slot-review-demo/</link>
+      <guid>https://www.bigwinboard.com/game-of-thrones-the-houses-of-power-blueprint-gaming-slot-review-demo/</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Release: 10 Dec 2026 | Provider: Blueprint Gaming | Max Win: N/A | RTP: 94% | Pulse: 89</description>
+      <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/game-of-thrones-the-houses-of-power-blueprint-gaming-slot-review-demo.jpg" type="image/jpeg" length="35649" />
+      <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/game-of-thrones-the-houses-of-power-blueprint-gaming-slot-review-demo.jpg" type="image/jpeg" medium="image" />
+    </item>
+    <item>
+      <title>Express Fortune Surge (Booming Games)</title>
+      <link>https://www.bigwinboard.com/express-fortune-surge-booming-games-slot-review-demo/</link>
+      <guid>https://www.bigwinboard.com/express-fortune-surge-booming-games-slot-review-demo/</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Release: 10 Dec 2026 | Provider: Booming Games | Max Win: 2,000x | RTP: N/A | Pulse: 76</description>
+      <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/express-fortune-surge-booming-games-slot-review-demo.jpg" type="image/jpeg" length="28369" />
+      <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/express-fortune-surge-booming-games-slot-review-demo.jpg" type="image/jpeg" medium="image" />
+    </item>
+    <item>
+      <title>Runefang (Just Slots)</title>
+      <link>https://www.bigwinboard.com/runefang-just-slots-slot-review-demo/</link>
+      <guid>https://www.bigwinboard.com/runefang-just-slots-slot-review-demo/</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Release: 10 Dec 2026 | Provider: Just Slots | Max Win: N/A | RTP: N/A | Pulse: 69</description>
+      <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/runefang-just-slots-slot-review-demo.jpg" type="image/jpeg" length="36196" />
+      <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/runefang-just-slots-slot-review-demo.jpg" type="image/jpeg" medium="image" />
+    </item>
+    <item>
+      <title>Diski Fever (Hacksaw Gaming)</title>
+      <link>https://www.bigwinboard.com/diski-fever-nownow-gaming-slot-review-demo/</link>
+      <guid>https://www.bigwinboard.com/diski-fever-nownow-gaming-slot-review-demo/</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Release: 10 Dec 2026 | Provider: Hacksaw Gaming | Max Win: 10,000x | RTP: 96.30% | Pulse: 94</description>
+      <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/diski-fever-nownow-gaming-slot-review-demo.jpg" type="image/jpeg" length="25647" />
+      <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/diski-fever-nownow-gaming-slot-review-demo.jpg" type="image/jpeg" medium="image" />
     </item>
   </channel>
 </rss>
