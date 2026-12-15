@@ -57,7 +57,7 @@ def fetch(url):
 # Uniform tile size for Discord embeds (added 15 Dec 2026): every image is
 # centre-cropped to the same aspect ratio and scaled to the same pixel size,
 # so MonitoRSS posts all render as equal-sized tiles.
-TARGET_SIZE = (1200, 694)
+TARGET_SIZE = (436, 252)
 
 
 def _normalize(img):
@@ -413,9 +413,11 @@ def discover_new_slots(queue):
             "title": f"{c['title']} ({c['provider']})",
             "link": c["link"],
             "image": c["image"],
+            # Provider steht schon im Titel; kurze Zeile, damit die
+            # Discord-Kachel schmal bleibt (wie Jingle King Jackpot).
             "description": (
-                f"Release: {_release_text(c['date_text'])} | "
-                f"Provider: {c['provider']} | Max Win: {c['max_win']} | "
+                f"{_release_text(c['date_text'])} | "
+                f"Max Win: {c['max_win']} | "
                 f"RTP: {c['rtp']} | Pulse: {c['pulse']}"),
         })
         seen.add(c["link"])
