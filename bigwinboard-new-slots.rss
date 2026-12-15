@@ -5,8 +5,17 @@
     <link>https://www.bigwinboard.com/new-slots/</link>
     <description>RSS feed for Bigwinboard new slots - always the newest 15 slots</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 05:25:42 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 05:50:42 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/bigwinboard-new-slots-source.rss" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Santa's Workhouse (Kitsune Studios)</title>
+      <link>https://www.bigwinboard.com/santas-workhouse-kitsune-studios-slot-review-demo/</link>
+      <guid>https://www.bigwinboard.com/santas-workhouse-kitsune-studios-slot-review-demo/</guid>
+      <pubDate>Tue, 15 Dec 2026 05:50:42 +0000</pubDate>
+      <description>Release: 14 Dec 2026 | Provider: Kitsune Studios | Max Win: 10,000x | RTP: 96.33% | Pulse: 94</description>
+      <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/santas-workhouse-kitsune-studios-slot-review-demo.jpg" type="image/jpeg" length="39194" />
+      <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/santas-workhouse-kitsune-studios-slot-review-demo.jpg" type="image/jpeg" medium="image" />
+    </item>
     <item>
       <title>HiLo+ (Pragmatic Play)</title>
       <link>https://www.bigwinboard.com/hilo-pragmatic-play-slot-review/</link>
@@ -132,15 +141,6 @@
       <description>Release: 10 Dec 2026 | Provider: Booming Games | Max Win: 2,000x | RTP: N/A | Pulse: 80</description>
       <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/express-fortune-surge-booming-games-slot-review-demo.jpg" type="image/jpeg" length="28369" />
       <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/express-fortune-surge-booming-games-slot-review-demo.jpg" type="image/jpeg" medium="image" />
-    </item>
-    <item>
-      <title>Runefang (Just Slots)</title>
-      <link>https://www.bigwinboard.com/runefang-just-slots-slot-review-demo/</link>
-      <guid>https://www.bigwinboard.com/runefang-just-slots-slot-review-demo/</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Release: 10 Dec 2026 | Provider: Just Slots | Max Win: N/A | RTP: N/A | Pulse: 78</description>
-      <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/runefang-just-slots-slot-review-demo.jpg" type="image/jpeg" length="36196" />
-      <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/runefang-just-slots-slot-review-demo.jpg" type="image/jpeg" medium="image" />
     </item>
   </channel>
 </rss>
