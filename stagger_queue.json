@@ -37,16 +37,17 @@
       "description": "Release: 14 Dec 2026 | Provider: Happy Duck | Max Win: 10,000x | RTP: 96.12% | Pulse: 85",
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/12/Hell-of-a-Deal.jpg",
       "committed_at_utc": "2026-12-15T07:05:42+00:00"
-    }
-  ],
-  "remaining": [
+    },
     {
       "title": "Royal Link (Tada Gaming)",
       "link": "https://www.bigwinboard.com/royal-link-tada-gaming-slot-review-demo/",
       "release_pubdate": "Mon, 14 Dec 2026 00:00:00 +0000",
       "description": "Release: 14 Dec 2026 | Provider: Tada Gaming | Max Win: 10,000x | RTP: N/A | Pulse: 92",
-      "image": "https://www.bigwinboard.com/wp-content/uploads/2026/12/royal-link-featured-Spvfot.webp"
-    },
+      "image": "https://www.bigwinboard.com/wp-content/uploads/2026/12/royal-link-featured-Spvfot.webp",
+      "committed_at_utc": "2026-12-15T07:30:42+00:00"
+    }
+  ],
+  "remaining": [
     {
       "title": "Rowdy Rabbits Collect & Win (Play'n GO)",
       "link": "https://www.bigwinboard.com/rowdy-rabbits-collect-win-play-n-go-slot-review/",
@@ -91,5 +92,5 @@
     }
   ],
   "interval_seconds": 1500,
-  "last_posted_at_utc": "2026-12-15T07:05:42+00:00"
+  "last_posted_at_utc": "2026-12-15T07:30:42+00:00"
 }
