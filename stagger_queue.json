@@ -77,16 +77,17 @@
       "description": "Release: 15 Dec 2026 | Provider: Relax Gaming | Max Win: 15,000x | RTP: 96.10% | Pulse: 80",
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/09/Fender-Bender-ClusterBreaker-slot-feat.jpg",
       "committed_at_utc": "2026-12-15T09:10:42+00:00"
-    }
-  ],
-  "remaining": [
+    },
     {
       "title": "Wasted Community Service (Nolimit City)",
       "link": "https://www.bigwinboard.com/wasted-community-service-nolimit-city-slot-review/",
       "release_pubdate": "Tue, 15 Dec 2026 00:00:00 +0000",
       "description": "Release: 15 Dec 2026 | Provider: Nolimit City | Max Win: 25,187x | RTP: 96.04% | Pulse: 100",
-      "image": "https://www.bigwinboard.com/wp-content/uploads/2026/12/wasted-community-service-featured-Gyj6Jc.webp"
-    },
+      "image": "https://www.bigwinboard.com/wp-content/uploads/2026/12/wasted-community-service-featured-Gyj6Jc.webp",
+      "committed_at_utc": "2026-12-15T09:35:42+00:00"
+    }
+  ],
+  "remaining": [
     {
       "title": "Big Bass Cluster Catch (Pragmatic Play)",
       "link": "https://www.bigwinboard.com/big-bass-cluster-catch-pragmatic-play-slot-review/",
@@ -96,5 +97,5 @@
     }
   ],
   "interval_seconds": 1500,
-  "last_posted_at_utc": "2026-12-15T09:10:42+00:00"
+  "last_posted_at_utc": "2026-12-15T09:35:42+00:00"
 }

@@ -5,8 +5,17 @@
     <link>https://www.bigwinboard.com/new-slots/</link>
     <description>RSS feed for Bigwinboard new slots - always the newest 15 slots</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 09:10:42 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 09:35:42 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/bigwinboard-new-slots-source.rss" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Wasted Community Service (Nolimit City)</title>
+      <link>https://www.bigwinboard.com/wasted-community-service-nolimit-city-slot-review/</link>
+      <guid>https://www.bigwinboard.com/wasted-community-service-nolimit-city-slot-review/</guid>
+      <pubDate>Tue, 15 Dec 2026 09:35:42 +0000</pubDate>
+      <description>Release: 15 Dec 2026 | Provider: Nolimit City | Max Win: 25,187x | RTP: 96.04% | Pulse: 100</description>
+      <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/12/wasted-community-service-featured-Gyj6Jc.webp" type="image/webp" />
+      <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/12/wasted-community-service-featured-Gyj6Jc.webp" type="image/webp" medium="image" />
+    </item>
     <item>
       <title>Fender &amp; Bender ClusterBreaker (Relax Gaming)</title>
       <link>https://www.bigwinboard.com/fender-bender-clusterbreaker-relax-gaming-slot-review-demo/</link>
@@ -132,15 +141,6 @@
       <description>Release: 11 Dec 2026 | Provider: Happy Duck | Max Win: 10,000x | RTP: 96.09% | Pulse: 94</description>
       <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/12/Go-Viral.jpg" type="image/jpeg" />
       <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/12/Go-Viral.jpg" type="image/jpeg" medium="image" />
-    </item>
-    <item>
-      <title>Hacked Hand of Anubis (Hacksaw Gaming)</title>
-      <link>https://www.bigwinboard.com/hacked-hand-of-anubis-hacksaw-gaming-slot-review-demo/</link>
-      <guid>https://www.bigwinboard.com/hacked-hand-of-anubis-hacksaw-gaming-slot-review-demo/</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Release: 11 Dec 2026 | Provider: Hacksaw Gaming | Max Win: 10,000x | RTP: 96.24% | Pulse: 98</description>
-      <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/11/hacked-hand-of-anubis-featured-JWvLsj.webp" type="image/webp" />
-      <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/11/hacked-hand-of-anubis-featured-JWvLsj.webp" type="image/webp" medium="image" />
     </item>
   </channel>
 </rss>
