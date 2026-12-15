@@ -21,16 +21,17 @@
       "description": "Release: 14 Dec 2026 | Provider: Hacksaw Gaming | Max Win: 2,500x | RTP: 96.28% | Pulse: N/A",
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/09/Marlin-Masters-3x3-slot-feat.jpg",
       "committed_at_utc": "2026-12-15T06:15:42+00:00"
-    }
-  ],
-  "remaining": [
+    },
     {
       "title": "Great Great Ghosts (Pragmatic Play)",
       "link": "https://www.bigwinboard.com/great-great-ghosts-pragmatic-play-slot-review/",
       "release_pubdate": "Mon, 14 Dec 2026 00:00:00 +0000",
       "description": "Release: 14 Dec 2026 | Provider: Pragmatic Play | Max Win: 40,000x | RTP: 96.50% | Pulse: 99",
-      "image": "https://www.bigwinboard.com/wp-content/uploads/2026/10/Great-Great-Ghosts-slot-feat.jpg"
-    },
+      "image": "https://www.bigwinboard.com/wp-content/uploads/2026/10/Great-Great-Ghosts-slot-feat.jpg",
+      "committed_at_utc": "2026-12-15T06:40:42+00:00"
+    }
+  ],
+  "remaining": [
     {
       "title": "Hell of a Deal (Happy Duck)",
       "link": "https://www.bigwinboard.com/hell-of-a-deal-happyduck-slot-review/",
@@ -89,5 +90,5 @@
     }
   ],
   "interval_seconds": 1500,
-  "last_posted_at_utc": "2026-12-15T06:15:42+00:00"
+  "last_posted_at_utc": "2026-12-15T06:40:42+00:00"
 }
