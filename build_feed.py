@@ -54,17 +54,46 @@ def fetch(url):
     return None
 
 
+# Uniform tile size for Discord embeds (added 15 Dec 2026): every image is
+# centre-cropped to the same aspect ratio and scaled to the same pixel size,
+# so MonitoRSS posts all render as equal-sized tiles.
+TARGET_SIZE = (1200, 694)
+
+
+def _normalize(img):
+    if img.mode in ("RGBA", "P"):
+        img = img.convert("RGB")
+    tw, th = TARGET_SIZE
+    scale = max(tw / img.width, th / img.height)
+    resized = img.resize((round(img.width * scale), round(img.height * scale)),
+                         Image.LANCZOS)
+    left = (resized.width - tw) // 2
+    top = (resized.height - th) // 2
+    return resized.crop((left, top, left + tw, top + th))
+
+
 def to_jpg(data):
     try:
-        img = Image.open(BytesIO(data))
-        if img.mode in ("RGBA", "P"):
-            img = img.convert("RGB")
+        img = _normalize(Image.open(BytesIO(data)))
         buf = BytesIO()
-        img.save(buf, format="JPEG", quality=85, optimize=True)
+        img.save(buf, format="JPEG", quality=88, optimize=True)
         return buf.getvalue()
     except Exception as e:
         print("  JPG-Konvertierung fehlgeschlagen:", e)
         return None
+
+
+def normalize_existing(path):
+    """Reprocess an already-hosted JPG to the uniform tile size."""
+    try:
+        with Image.open(path) as img:
+            if img.size == TARGET_SIZE:
+                return
+            out = _normalize(img.copy())
+        out.save(path, format="JPEG", quality=88, optimize=True)
+        print("  Bild auf einheitliche Kachelgrösse gebracht:", path)
+    except Exception as e:
+        print("  Normalisierung fehlgeschlagen:", e)
 
 
 def build_feed():
@@ -104,6 +133,7 @@ def build_feed():
 
         if os.path.exists(path) and os.path.getsize(path) > 1000:
             print("  bestehendes JPG wiederverwendet:", name)
+            normalize_existing(path)
         else:
             got = fetch(src_url)
             if not got:
