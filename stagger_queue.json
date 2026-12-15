@@ -108,17 +108,17 @@
       "description": "Release: 14 Dec 2026 | Provider: Tada Gaming | Max Win: 10,000x | RTP: N/A | Pulse: 92",
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/12/royal-link-featured-Spvfot.webp",
       "committed_at_utc": "2026-12-15T10:55:01+00:00"
-    }
-  ],
-  "remaining": [
+    },
     {
       "title": "Big Bass Cluster Catch (Pragmatic Play)",
       "link": "https://www.bigwinboard.com/big-bass-cluster-catch-pragmatic-play-slot-review/#repost-20261215",
       "release_pubdate": "Mon, 07 Dec 2026 00:00:00 +0000",
       "description": "Release: 7 Dec 2026 | Provider: Pragmatic Play | Max Win: 10,000x | RTP: 96.52% | Pulse: 100",
-      "image": "https://www.bigwinboard.com/wp-content/uploads/2026/12/big-bass-cluster-catch-featured-Wv3xQ0.webp"
+      "image": "https://www.bigwinboard.com/wp-content/uploads/2026/12/big-bass-cluster-catch-featured-Wv3xQ0.webp",
+      "committed_at_utc": "2026-12-15T11:20:01+00:00"
     }
   ],
+  "remaining": [],
   "interval_seconds": 1500,
-  "last_posted_at_utc": "2026-12-15T10:55:01+00:00"
+  "last_posted_at_utc": "2026-12-15T11:20:01+00:00"
 }
