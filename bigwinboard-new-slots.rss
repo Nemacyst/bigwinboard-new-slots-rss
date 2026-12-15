@@ -5,8 +5,17 @@
     <link>https://www.bigwinboard.com/new-slots/</link>
     <description>RSS feed for Bigwinboard new slots - always the newest 15 slots</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 07:55:42 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 08:20:42 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/bigwinboard-new-slots-source.rss" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Treasures of Kilauea 3 WildSurge (Pearfiction Studios)</title>
+      <link>https://www.bigwinboard.com/treasures-of-kilauea-3-wildsurge-pearfiction-studios-slot-review-demo/</link>
+      <guid>https://www.bigwinboard.com/treasures-of-kilauea-3-wildsurge-pearfiction-studios-slot-review-demo/</guid>
+      <pubDate>Tue, 15 Dec 2026 08:20:42 +0000</pubDate>
+      <description>Release: 15 Dec 2026 | Provider: Pearfiction Studios | Max Win: 25,000x | RTP: 96% | Pulse: 80</description>
+      <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/treasures-of-kilauea-3-wildsurge-pearfiction-studios-slot-review-demo.jpg" type="image/jpeg" length="40364" />
+      <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/treasures-of-kilauea-3-wildsurge-pearfiction-studios-slot-review-demo.jpg" type="image/jpeg" medium="image" />
+    </item>
     <item>
       <title>Rowdy Rabbits Collect &amp; Win (Play'n GO)</title>
       <link>https://www.bigwinboard.com/rowdy-rabbits-collect-win-play-n-go-slot-review/</link>
@@ -132,15 +141,6 @@
       <description>Release: 10 Dec 2026 | Provider: BGaming | Max Win: 15,000x | RTP: 96% | Pulse: 86</description>
       <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/royal-nutcracker-bgaming-slot-review-demo.jpg" type="image/jpeg" length="41356" />
       <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/royal-nutcracker-bgaming-slot-review-demo.jpg" type="image/jpeg" medium="image" />
-    </item>
-    <item>
-      <title>3 Pots of Pharaoh (Riddec Games)</title>
-      <link>https://www.bigwinboard.com/3-pots-of-pharaoh-riddec-games-slot-review/</link>
-      <guid>https://www.bigwinboard.com/3-pots-of-pharaoh-riddec-games-slot-review/</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Release: 10 Dec 2026 | Provider: Riddec Games | Max Win: 10,000x | RTP: 95.02% | Pulse: 98</description>
-      <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/3-pots-of-pharaoh-riddec-games-slot-review.jpg" type="image/jpeg" length="27610" />
-      <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/3-pots-of-pharaoh-riddec-games-slot-review.jpg" type="image/jpeg" medium="image" />
     </item>
   </channel>
 </rss>

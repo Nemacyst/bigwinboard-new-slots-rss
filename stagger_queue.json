@@ -53,16 +53,17 @@
       "description": "Release: 15 Dec 2026 | Provider: Play'n GO | Max Win: 20,000x | RTP: 96.2% | Pulse: 42",
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/09/Rowdy-Rabbits-Collect-Win-slot-feat.jpg",
       "committed_at_utc": "2026-12-15T07:55:42+00:00"
-    }
-  ],
-  "remaining": [
+    },
     {
       "title": "Treasures of Kilauea 3 WildSurge (Pearfiction Studios)",
       "link": "https://www.bigwinboard.com/treasures-of-kilauea-3-wildsurge-pearfiction-studios-slot-review-demo/",
       "release_pubdate": "Tue, 15 Dec 2026 00:00:00 +0000",
       "description": "Release: 15 Dec 2026 | Provider: Pearfiction Studios | Max Win: 25,000x | RTP: 96% | Pulse: 80",
-      "image": "https://www.bigwinboard.com/wp-content/uploads/2026/10/Treasures-of-Kilauea-3-WildSurge-slot-feat.jpg"
-    },
+      "image": "https://www.bigwinboard.com/wp-content/uploads/2026/10/Treasures-of-Kilauea-3-WildSurge-slot-feat.jpg",
+      "committed_at_utc": "2026-12-15T08:20:42+00:00"
+    }
+  ],
+  "remaining": [
     {
       "title": "Eclipse Princess (Hacksaw Gaming)",
       "link": "https://www.bigwinboard.com/eclipse-princess-hacksaw-gaming-slot-review-demo/",
@@ -93,5 +94,5 @@
     }
   ],
   "interval_seconds": 1500,
-  "last_posted_at_utc": "2026-12-15T07:55:42+00:00"
+  "last_posted_at_utc": "2026-12-15T08:20:42+00:00"
 }
