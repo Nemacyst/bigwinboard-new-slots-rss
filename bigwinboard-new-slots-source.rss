@@ -5,8 +5,17 @@
     <link>https://www.bigwinboard.com/new-slots/</link>
     <description>RSS feed for Bigwinboard new slots - always the newest 15 slots</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 10:43:28 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 10:55:01 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/bigwinboard-new-slots-source.rss" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Royal Link (Tada Gaming)</title>
+      <link>https://www.bigwinboard.com/royal-link-tada-gaming-slot-review-demo/#repost-20261215</link>
+      <guid>https://www.bigwinboard.com/royal-link-tada-gaming-slot-review-demo/#repost-20261215</guid>
+      <pubDate>Tue, 15 Dec 2026 10:55:01 +0000</pubDate>
+      <description>Release: 14 Dec 2026 | Provider: Tada Gaming | Max Win: 10,000x | RTP: N/A | Pulse: 92</description>
+      <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/12/royal-link-featured-Spvfot.webp" type="image/webp" />
+      <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/12/royal-link-featured-Spvfot.webp" type="image/webp" medium="image" />
+    </item>
     <item>
       <title>Jingle King Jackpot (TaDa Gaming)</title>
       <link>https://www.bigwinboard.com/jingle-king-jackpot-tada-gaming-slot-review-demo/</link>
@@ -132,15 +141,6 @@
       <description>Release: 12 Dec 2026 | Provider: Backseat Gaming | Max Win: 10,000x | RTP: N/A | Pulse: 92</description>
       <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/12/bone-to-rock-featured-ZbLGXC.webp" type="image/webp" />
       <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/12/bone-to-rock-featured-ZbLGXC.webp" type="image/webp" medium="image" />
-    </item>
-    <item>
-      <title>Mega Choco Blocko (AvatarUX)</title>
-      <link>https://www.bigwinboard.com/mega-choco-blocko-avatarux-slot-review-demo/</link>
-      <guid>https://www.bigwinboard.com/mega-choco-blocko-avatarux-slot-review-demo/</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Release: 12 Dec 2026 | Provider: AvatarUX | Max Win: 15,000x | RTP: 96.10% | Pulse: 61</description>
-      <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/11/mega-choco-blocko-featured-V4RdbV.webp" type="image/webp" />
-      <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/11/mega-choco-blocko-featured-V4RdbV.webp" type="image/webp" medium="image" />
     </item>
   </channel>
 </rss>
