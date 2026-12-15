@@ -102,7 +102,15 @@
       "committed_at_utc": "2026-12-15T10:30:01+00:00"
     }
   ],
-  "remaining": [],
+  "remaining": [
+    {
+      "title": "Royal Link (Tada Gaming)",
+      "link": "https://www.bigwinboard.com/royal-link-tada-gaming-slot-review-demo/#repost-20261215",
+      "release_pubdate": "Mon, 14 Dec 2026 00:00:00 +0000",
+      "description": "Release: 14 Dec 2026 | Provider: Tada Gaming | Max Win: 10,000x | RTP: N/A | Pulse: 92",
+      "image": "https://www.bigwinboard.com/wp-content/uploads/2026/12/royal-link-featured-Spvfot.webp"
+    }
+  ],
   "interval_seconds": 1500,
   "last_posted_at_utc": "2026-12-15T10:30:01+00:00"
 }
