@@ -5,16 +5,25 @@
     <link>https://www.bigwinboard.com/new-slots/</link>
     <description>RSS feed for Bigwinboard new slots - always the newest 15 slots</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 10:00:42 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 10:30:01 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/bigwinboard-new-slots-source.rss" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Jingle King Jackpot (TaDa Gaming)</title>
+      <link>https://www.bigwinboard.com/jingle-king-jackpot-tada-gaming-slot-review-demo/</link>
+      <guid>https://www.bigwinboard.com/jingle-king-jackpot-tada-gaming-slot-review-demo/</guid>
+      <pubDate>Tue, 15 Dec 2026 10:30:01 +0000</pubDate>
+      <description>Release: 15 Dec 2026 | Provider: TaDa Gaming | Max Win: 3,400x | RTP: N/A | Pulse: —</description>
+      <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/jingle-king-jackpot-tada-gaming-slot-review-demo.jpg" type="image/jpeg" length="31498" />
+      <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/jingle-king-jackpot-tada-gaming-slot-review-demo.jpg" type="image/jpeg" medium="image" />
+    </item>
     <item>
       <title>Big Bass Cluster Catch (Pragmatic Play)</title>
       <link>https://www.bigwinboard.com/big-bass-cluster-catch-pragmatic-play-slot-review/</link>
       <guid>https://www.bigwinboard.com/big-bass-cluster-catch-pragmatic-play-slot-review/</guid>
       <pubDate>Tue, 15 Dec 2026 10:00:42 +0000</pubDate>
       <description>Release: 7 Dec 2026 | Provider: Pragmatic Play | Max Win: 10,000x | RTP: 96.52% | Pulse: 100</description>
-      <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/12/big-bass-cluster-catch-featured-Wv3xQ0.webp" type="image/webp" />
-      <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/12/big-bass-cluster-catch-featured-Wv3xQ0.webp" type="image/webp" medium="image" />
+      <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/big-bass-cluster-catch-pragmatic-play-slot-review.jpg" type="image/jpeg" length="38178" />
+      <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/big-bass-cluster-catch-pragmatic-play-slot-review.jpg" type="image/jpeg" medium="image" />
     </item>
     <item>
       <title>Wasted Community Service (Nolimit City)</title>
@@ -67,8 +76,8 @@
       <guid>https://www.bigwinboard.com/royal-link-tada-gaming-slot-review-demo/</guid>
       <pubDate>Tue, 15 Dec 2026 07:30:42 +0000</pubDate>
       <description>Release: 14 Dec 2026 | Provider: Tada Gaming | Max Win: 10,000x | RTP: N/A | Pulse: 92</description>
-      <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/12/royal-link-featured-Spvfot.webp" type="image/webp" />
-      <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/12/royal-link-featured-Spvfot.webp" type="image/webp" medium="image" />
+      <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/royal-link-tada-gaming-slot-review-demo.jpg" type="image/jpeg" length="39064" />
+      <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/royal-link-tada-gaming-slot-review-demo.jpg" type="image/jpeg" medium="image" />
     </item>
     <item>
       <title>Hell of a Deal (Happy Duck)</title>
@@ -132,15 +141,6 @@
       <description>Release: 12 Dec 2026 | Provider: AvatarUX | Max Win: 15,000x | RTP: 96.10% | Pulse: 61</description>
       <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/mega-choco-blocko-avatarux-slot-review-demo.jpg" type="image/jpeg" length="28294" />
       <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/mega-choco-blocko-avatarux-slot-review-demo.jpg" type="image/jpeg" medium="image" />
-    </item>
-    <item>
-      <title>3 Magic Pots Bigger Bonus (Push Gaming)</title>
-      <link>https://www.bigwinboard.com/3-magic-pots-bigger-bonus-push-gaming-slot-review-demo/</link>
-      <guid>https://www.bigwinboard.com/3-magic-pots-bigger-bonus-push-gaming-slot-review-demo/</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Release: 12 Dec 2026 | Provider: Push Gaming | Max Win: 20,167x | RTP: 96.35% | Pulse: 84</description>
-      <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/3-magic-pots-bigger-bonus-push-gaming-slot-review-demo.jpg" type="image/jpeg" length="28682" />
-      <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/3-magic-pots-bigger-bonus-push-gaming-slot-review-demo.jpg" type="image/jpeg" medium="image" />
     </item>
   </channel>
 </rss>

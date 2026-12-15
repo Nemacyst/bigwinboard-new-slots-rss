@@ -5,8 +5,17 @@
     <link>https://www.bigwinboard.com/new-slots/</link>
     <description>RSS feed for Bigwinboard new slots - always the newest 15 slots</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 10:00:42 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 10:30:01 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/bigwinboard-new-slots-source.rss" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Jingle King Jackpot (TaDa Gaming)</title>
+      <link>https://www.bigwinboard.com/jingle-king-jackpot-tada-gaming-slot-review-demo/</link>
+      <guid>https://www.bigwinboard.com/jingle-king-jackpot-tada-gaming-slot-review-demo/</guid>
+      <pubDate>Tue, 15 Dec 2026 10:30:01 +0000</pubDate>
+      <description>Release: 15 Dec 2026 | Provider: TaDa Gaming | Max Win: 3,400x | RTP: N/A | Pulse: —</description>
+      <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/12/jingle-king-jackpot-featured-ZtqjVG.webp" type="image/webp" />
+      <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/12/jingle-king-jackpot-featured-ZtqjVG.webp" type="image/webp" medium="image" />
+    </item>
     <item>
       <title>Big Bass Cluster Catch (Pragmatic Play)</title>
       <link>https://www.bigwinboard.com/big-bass-cluster-catch-pragmatic-play-slot-review/</link>
@@ -132,15 +141,6 @@
       <description>Release: 12 Dec 2026 | Provider: AvatarUX | Max Win: 15,000x | RTP: 96.10% | Pulse: 61</description>
       <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/11/mega-choco-blocko-featured-V4RdbV.webp" type="image/webp" />
       <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/11/mega-choco-blocko-featured-V4RdbV.webp" type="image/webp" medium="image" />
-    </item>
-    <item>
-      <title>3 Magic Pots Bigger Bonus (Push Gaming)</title>
-      <link>https://www.bigwinboard.com/3-magic-pots-bigger-bonus-push-gaming-slot-review-demo/</link>
-      <guid>https://www.bigwinboard.com/3-magic-pots-bigger-bonus-push-gaming-slot-review-demo/</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Release: 12 Dec 2026 | Provider: Push Gaming | Max Win: 20,167x | RTP: 96.35% | Pulse: 84</description>
-      <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/10/3-Magic-Pots-Bigger-Bonus-slot-feat.jpg" type="image/jpeg" />
-      <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/10/3-Magic-Pots-Bigger-Bonus-slot-feat.jpg" type="image/jpeg" medium="image" />
     </item>
   </channel>
 </rss>
