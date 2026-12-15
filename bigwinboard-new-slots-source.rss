@@ -5,8 +5,17 @@
     <link>https://www.bigwinboard.com/new-slots/</link>
     <description>RSS feed for Bigwinboard new slots - always the newest 15 slots</description>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 23:12:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 05:25:42 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/bigwinboard-new-slots-source.rss" rel="self" type="application/rss+xml" />
+    <item>
+      <title>HiLo+ (Pragmatic Play)</title>
+      <link>https://www.bigwinboard.com/hilo-pragmatic-play-slot-review/</link>
+      <guid>https://www.bigwinboard.com/hilo-pragmatic-play-slot-review/</guid>
+      <pubDate>Tue, 15 Dec 2026 05:25:42 +0000</pubDate>
+      <description>Release: 14 Dec 2026 | Provider: Pragmatic Play | Max Win: N/A | RTP: N/A | Pulse: N/A</description>
+      <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/12/HiLo-slot-feat.jpg" type="image/jpeg" />
+      <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/12/HiLo-slot-feat.jpg" type="image/jpeg" medium="image" />
+    </item>
     <item>
       <title>Bone to Rock (Backseat Gaming)</title>
       <link>https://www.bigwinboard.com/bone-to-rock-backseat-gaming-slot-review-demo/</link>
@@ -132,15 +141,6 @@
       <description>Release: 10 Dec 2026 | Provider: Just Slots | Max Win: N/A | RTP: N/A | Pulse: 78</description>
       <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/11/runefang-featured-qsBevu.webp" type="image/webp" />
       <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/11/runefang-featured-qsBevu.webp" type="image/webp" medium="image" />
-    </item>
-    <item>
-      <title>Diski Fever (Hacksaw Gaming)</title>
-      <link>https://www.bigwinboard.com/diski-fever-nownow-gaming-slot-review-demo/</link>
-      <guid>https://www.bigwinboard.com/diski-fever-nownow-gaming-slot-review-demo/</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Release: 10 Dec 2026 | Provider: Hacksaw Gaming | Max Win: 10,000x | RTP: 96.30% | Pulse: 95</description>
-      <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/10/Diski-Fever-slot-feat.jpg" type="image/jpeg" />
-      <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/10/Diski-Fever-slot-feat.jpg" type="image/jpeg" medium="image" />
     </item>
   </channel>
 </rss>
