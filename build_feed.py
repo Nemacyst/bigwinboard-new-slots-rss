@@ -200,11 +200,23 @@ def _add_slot_to_source(slot, now):
     return True
 
 
-def process_queue():
-    if not os.path.exists(QUEUE_FILE):
-        return False
-    with open(QUEUE_FILE) as f:
-        queue = json.load(f)
+def _load_queue():
+    if os.path.exists(QUEUE_FILE):
+        with open(QUEUE_FILE) as f:
+            return json.load(f)
+    return {"posted": [], "remaining": [], "interval_seconds": 1500,
+            "last_posted_at_utc": None}
+
+
+def _save_queue(queue):
+    with open(QUEUE_FILE, "w") as f:
+        json.dump(queue, f, indent=2, ensure_ascii=False)
+        f.write("\n")
+
+
+def process_queue(queue=None):
+    if queue is None:
+        queue = _load_queue()
     if not queue.get("remaining"):
         return False
     interval = int(queue.get("interval_seconds", 1500))
@@ -225,9 +237,7 @@ def process_queue():
         slot["committed_at_utc"] = now.isoformat()
         queue["posted"].append(slot)
         queue["last_posted_at_utc"] = now.isoformat()
-        with open(QUEUE_FILE, "w") as f:
-            json.dump(queue, f, indent=2, ensure_ascii=False)
-            f.write("\n")
+        _save_queue(queue)
         total = len(queue["posted"]) + len(queue["remaining"])
         name = slot["title"].split(" (")[0]
         _commit_and_push(
@@ -237,9 +247,165 @@ def process_queue():
     return True
 
 
-if __name__ == "__main__":
+# ---------------------------------------------------------------------------
+# Future updater: discover new slots on BigWinBoard (added 15 Dec 2026).
+# The existing workflow schedule (cron :10/:40) runs this script; discovery
+# fetches the new-slots list, queues unseen slots, then the stagger queue
+# posts them one every 25 minutes. If BigWinBoard blocks the fetch
+# (Cloudflare), discovery logs and skips without breaking the feed build.
+# ---------------------------------------------------------------------------
+import html as _html
+import re as _re
+
+SEEN_FILE = "seen_slots.json"
+NEW_SLOTS_URLS = [
+    "https://www.bigwinboard.com/wp-json/wp/v2/pages?slug=new-slots&_fields=content",
+    "https://www.bigwinboard.com/new-slots/",
+]
+_BROWSER_HEADERS = {
+    "User-Agent": ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+                   "AppleWebKit/537.36 (KHTML, like Gecko) "
+                   "Chrome/131.0.0.0 Safari/537.36"),
+    "Accept": "text/html,application/json;q=0.9,*/*;q=0.8",
+    "Accept-Language": "en-US,en;q=0.9",
+}
+
+
+def _clean(text):
+    return _html.unescape(_re.sub(r"<[^>]+>", "", text or "")).strip()
+
+
+def _parse_cards(page_html):
+    cards = []
+    # Each card starts with a div whose class list contains ldx-card.
+    parts = _re.split(r'<div class="ldx-card[ "]', page_html)
+    for part in parts[1:]:
+        title_m = _re.search(
+            r'<a class="ldx-title" href="([^"]+)">(.*?)</a>', part, _re.S)
+        if not title_m:
+            continue
+        link, title = title_m.group(1), _clean(title_m.group(2))
+        prov_m = _re.search(
+            r'<span class="ldx-prov-name">(.*?)</span>', part, _re.S)
+        date_m = _re.search(r'<span class="ldx-date">(.*?)</span>', part, _re.S)
+        img_m = _re.search(r'<img src="([^"]+)"', part)
+        stats = {}
+        for k, v in _re.findall(
+                r'<span class="ldx-stat-k">(.*?)</span>\s*'
+                r'<span class="ldx-stat-v">(.*?)</span>', part, _re.S):
+            stats[_clean(k)] = _clean(v)
+        image = img_m.group(1) if img_m else ""
+        image = _re.sub(r"-300x173(\.\w+)$", r"\1", image)
+        cards.append({
+            "title": title,
+            "provider": _clean(prov_m.group(1)) if prov_m else "N/A",
+            "date_text": _clean(date_m.group(1)) if date_m else "",
+            "link": link,
+            "image": image,
+            "max_win": stats.get("Max win", "N/A"),
+            "rtp": stats.get("RTP", "N/A"),
+            "pulse": stats.get("Pulse", "N/A"),
+        })
+    return cards
+
+
+def _release_text(date_text):
+    """Card dates look like '7 Dec' (no year). Infer the year."""
+    m = _re.match(r"(\d{1,2})\s+([A-Za-z]{3})", date_text or "")
+    if not m:
+        return date_text or "N/A"
+    day, mon = int(m.group(1)), m.group(2).title()
+    today = datetime.now(timezone.utc).date()
     try:
-        handled = process_queue()
+        candidate = datetime.strptime(f"{day} {mon} {today.year}",
+                                      "%d %b %Y").date()
+    except ValueError:
+        return date_text
+    if (candidate - today).days > 31:
+        candidate = candidate.replace(year=today.year - 1)
+    return candidate.strftime("%d %b %Y").lstrip("0")
+
+
+def _fetch_new_slot_cards():
+    for url in NEW_SLOTS_URLS:
+        try:
+            resp = requests.get(url, headers=_BROWSER_HEADERS, timeout=30)
+            print(f"discovery fetch {url} -> {resp.status_code} "
+                  f"({len(resp.content)} bytes)", flush=True)
+            if resp.status_code != 200:
+                continue
+            text = resp.text
+            if "ldx-card" not in text:
+                print("discovery: no slot cards in response "
+                      "(possibly Cloudflare challenge)", flush=True)
+                continue
+            if url.endswith("_fields=content"):
+                try:
+                    text = resp.json()[0]["content"]["rendered"]
+                except Exception as e:
+                    print("discovery: pages JSON parse failed:", e, flush=True)
+                    continue
+            cards = _parse_cards(text)
+            print(f"discovery: parsed {len(cards)} cards", flush=True)
+            if cards:
+                return cards
+        except Exception as e:
+            print("discovery fetch error:", e, flush=True)
+    return []
+
+
+def discover_new_slots(queue):
+    """Queue unseen slots from the new-slots list. Returns count queued."""
+    cards = _fetch_new_slot_cards()
+    if not cards:
+        return 0
+    seen = set()
+    if os.path.exists(SEEN_FILE):
+        try:
+            with open(SEEN_FILE) as f:
+                seen.update(json.load(f).get("seen_links", []))
+        except Exception as e:
+            print("seen file unreadable:", e, flush=True)
+    for slot in queue.get("posted", []) + queue.get("remaining", []):
+        seen.add(slot["link"])
+    try:
+        src_items = ET.parse(SOURCE_FILE).getroot().find("channel").findall("item")
+        seen.update(it.findtext("link") for it in src_items)
+    except Exception:
+        pass
+    fresh = [c for c in cards if c["link"] not in seen]
+    if not fresh:
+        print("discovery: no new slots", flush=True)
+        return 0
+    fresh = list(reversed(fresh[:12]))  # oldest first
+    for c in fresh:
+        queue["remaining"].append({
+            "title": f"{c['title']} ({c['provider']})",
+            "link": c["link"],
+            "image": c["image"],
+            "description": (
+                f"Release: {_release_text(c['date_text'])} | "
+                f"Provider: {c['provider']} | Max Win: {c['max_win']} | "
+                f"RTP: {c['rtp']} | Pulse: {c['pulse']}"),
+        })
+        seen.add(c["link"])
+        print(f"discovery: queued {c['title']}", flush=True)
+    with open(SEEN_FILE, "w") as f:
+        json.dump({"seen_links": sorted(seen)}, f, indent=2)
+        f.write("\n")
+    return len(fresh)
+
+if __name__ == "__main__":
+    queue = _load_queue()
+    try:
+        queued = discover_new_slots(queue)
+        if queued:
+            _save_queue(queue)
+            _commit_and_push(f"Queue {queued} new Bigwinboard slot(s)")
+    except Exception as e:
+        print("discovery error:", e, flush=True)
+    try:
+        handled = process_queue(queue)
     except Exception as e:
         print("stagger queue error:", e, flush=True)
         handled = False
