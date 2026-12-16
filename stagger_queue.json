@@ -172,15 +172,16 @@
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/12/1920x1080-38.jpg",
       "description": "16 Dec 2026 | Max Win: 20,000x | RTP: 96.00% | Pulse: —",
       "committed_at_utc": "2026-12-16T17:56:27+00:00"
-    }
-  ],
-  "remaining": [
+    },
     {
       "title": "Piggy Heist 2 (Play'n GO)",
       "link": "https://www.bigwinboard.com/piggy-heist-2-play-n-go-slot-review/",
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/09/Piggy-Heist-2-slot-feat.jpg",
-      "description": "17 Dec 2026 | Max Win: 30,000x | RTP: 96.22% | Pulse: 56"
-    },
+      "description": "17 Dec 2026 | Max Win: 30,000x | RTP: 96.22% | Pulse: 56",
+      "committed_at_utc": "2026-12-16T23:31:35+00:00"
+    }
+  ],
+  "remaining": [
     {
       "title": "Lead For Lunch (Hacksaw Gaming)",
       "link": "https://www.bigwinboard.com/lead-for-lunch-hacksaw-gaming-slot-review-demo/",
@@ -231,5 +232,5 @@
     }
   ],
   "interval_seconds": 1500,
-  "last_posted_at_utc": "2026-12-16T17:56:27+00:00"
+  "last_posted_at_utc": "2026-12-16T23:31:35+00:00"
 }
