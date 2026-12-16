@@ -5,8 +5,17 @@
     <link>https://www.bigwinboard.com/new-slots/</link>
     <description>RSS feed for Bigwinboard new slots - always the newest 15 slots</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 08:32:52 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 17:31:27 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/bigwinboard-new-slots-source.rss" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Piñata 2000 Jackpot (5G Games)</title>
+      <link>https://www.bigwinboard.com/pinata-2000-jackpot-5g-games-slot-review/</link>
+      <guid>https://www.bigwinboard.com/pinata-2000-jackpot-5g-games-slot-review/</guid>
+      <pubDate>Wed, 16 Dec 2026 17:31:27 +0000</pubDate>
+      <description>16 Dec 2026 | Max Win: 10,000x | RTP: 96.93% | Pulse: —</description>
+      <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/12/5G-GAMES-BigWinBoard-Pinata-2000-Jackpot.jpg" type="image/jpeg" />
+      <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/12/5G-GAMES-BigWinBoard-Pinata-2000-Jackpot.jpg" type="image/jpeg" medium="image" />
+    </item>
     <item>
       <title>Trail of Death (Red Tiger)</title>
       <link>https://www.bigwinboard.com/trail-of-death-red-tiger-slot-review-demo/</link>
@@ -132,15 +141,6 @@
       <description>Release: 15 Dec 2026 | Provider: Pearfiction Studios | Max Win: 25,000x | RTP: 96% | Pulse: 80</description>
       <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/10/Treasures-of-Kilauea-3-WildSurge-slot-feat.jpg" type="image/jpeg" />
       <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/10/Treasures-of-Kilauea-3-WildSurge-slot-feat.jpg" type="image/jpeg" medium="image" />
-    </item>
-    <item>
-      <title>Rowdy Rabbits Collect &amp; Win (Play'n GO)</title>
-      <link>https://www.bigwinboard.com/rowdy-rabbits-collect-win-play-n-go-slot-review/</link>
-      <guid>https://www.bigwinboard.com/rowdy-rabbits-collect-win-play-n-go-slot-review/</guid>
-      <pubDate>Tue, 15 Dec 2026 07:55:42 +0000</pubDate>
-      <description>Release: 15 Dec 2026 | Provider: Play'n GO | Max Win: 20,000x | RTP: 96.2% | Pulse: 42</description>
-      <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/09/Rowdy-Rabbits-Collect-Win-slot-feat.jpg" type="image/jpeg" />
-      <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/09/Rowdy-Rabbits-Collect-Win-slot-feat.jpg" type="image/jpeg" medium="image" />
     </item>
   </channel>
 </rss>

@@ -158,15 +158,16 @@
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/11/trail-of-death-featured-av70Hz.webp",
       "description": "16 Dec 2026 | Max Win: 25,000x | RTP: 96.04% | Pulse: 99",
       "committed_at_utc": "2026-12-16T08:32:52+00:00"
-    }
-  ],
-  "remaining": [
+    },
     {
       "title": "Piñata 2000 Jackpot (5G Games)",
       "link": "https://www.bigwinboard.com/pinata-2000-jackpot-5g-games-slot-review/",
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/12/5G-GAMES-BigWinBoard-Pinata-2000-Jackpot.jpg",
-      "description": "16 Dec 2026 | Max Win: 10,000x | RTP: 96.93% | Pulse: —"
-    },
+      "description": "16 Dec 2026 | Max Win: 10,000x | RTP: 96.93% | Pulse: —",
+      "committed_at_utc": "2026-12-16T17:31:27+00:00"
+    }
+  ],
+  "remaining": [
     {
       "title": "Capy’s Christmas (Delulu Gaming)",
       "link": "https://www.bigwinboard.com/capys-christmas-delulu-gaming-slot-review/",
@@ -175,5 +176,5 @@
     }
   ],
   "interval_seconds": 1500,
-  "last_posted_at_utc": "2026-12-16T08:32:52+00:00"
+  "last_posted_at_utc": "2026-12-16T17:31:27+00:00"
 }
