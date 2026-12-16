@@ -5,8 +5,17 @@
     <link>https://www.bigwinboard.com/new-slots/</link>
     <description>RSS feed for Bigwinboard new slots - always the newest 15 slots</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 17:31:27 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 17:56:27 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/bigwinboard-new-slots-source.rss" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Capy’s Christmas (Delulu Gaming)</title>
+      <link>https://www.bigwinboard.com/capys-christmas-delulu-gaming-slot-review/</link>
+      <guid>https://www.bigwinboard.com/capys-christmas-delulu-gaming-slot-review/</guid>
+      <pubDate>Wed, 16 Dec 2026 17:56:27 +0000</pubDate>
+      <description>16 Dec 2026 | Max Win: 20,000x | RTP: 96.00% | Pulse: —</description>
+      <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/capys-christmas-delulu-gaming-slot-review.jpg" type="image/jpeg" length="40076" />
+      <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/capys-christmas-delulu-gaming-slot-review.jpg" type="image/jpeg" medium="image" />
+    </item>
     <item>
       <title>Piñata 2000 Jackpot (5G Games)</title>
       <link>https://www.bigwinboard.com/pinata-2000-jackpot-5g-games-slot-review/</link>
@@ -132,15 +141,6 @@
       <description>Release: 15 Dec 2026 | Provider: Hacksaw Gaming | Max Win: 5,000x | RTP: 96.30% | Pulse: 96</description>
       <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/eclipse-princess-hacksaw-gaming-slot-review-demo.jpg" type="image/jpeg" length="35702" />
       <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/eclipse-princess-hacksaw-gaming-slot-review-demo.jpg" type="image/jpeg" medium="image" />
-    </item>
-    <item>
-      <title>Treasures of Kilauea 3 WildSurge (Pearfiction Studios)</title>
-      <link>https://www.bigwinboard.com/treasures-of-kilauea-3-wildsurge-pearfiction-studios-slot-review-demo/</link>
-      <guid>https://www.bigwinboard.com/treasures-of-kilauea-3-wildsurge-pearfiction-studios-slot-review-demo/</guid>
-      <pubDate>Tue, 15 Dec 2026 08:20:42 +0000</pubDate>
-      <description>Release: 15 Dec 2026 | Provider: Pearfiction Studios | Max Win: 25,000x | RTP: 96% | Pulse: 80</description>
-      <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/treasures-of-kilauea-3-wildsurge-pearfiction-studios-slot-review-demo.jpg" type="image/jpeg" length="42556" />
-      <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/treasures-of-kilauea-3-wildsurge-pearfiction-studios-slot-review-demo.jpg" type="image/jpeg" medium="image" />
     </item>
   </channel>
 </rss>
