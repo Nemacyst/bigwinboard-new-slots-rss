@@ -118,7 +118,44 @@
       "committed_at_utc": "2026-12-15T11:20:01+00:00"
     }
   ],
-  "remaining": [],
+  "remaining": [
+    {
+      "title": "Big Steam Shanghai Station (Light & Wonder)",
+      "link": "https://www.bigwinboard.com/big-steam-shanghai-station-light-wonder-slot-review-demo/",
+      "image": "https://www.bigwinboard.com/wp-content/uploads/2026/12/big-steam-shanghai-station-featured-06jr2K.webp",
+      "description": "14 Dec 2026 | Max Win: N/A | RTP: 96.01% | Pulse: —"
+    },
+    {
+      "title": "Wolf It! Again Christmas (Inspired Gaming)",
+      "link": "https://www.bigwinboard.com/wolf-it-again-christmas-inspired-gaming-slot-review-demo/",
+      "image": "https://www.bigwinboard.com/wp-content/uploads/2026/10/Wolf-It-Again-Christmas-slot-feat.jpg",
+      "description": "16 Dec 2026 | Max Win: N/A | RTP: 94.5% | Pulse: 62"
+    },
+    {
+      "title": "Donny Dough OG (Hacksaw Gaming)",
+      "link": "https://www.bigwinboard.com/donny-dough-og-hacksaw-gaming-slot-review-demo/",
+      "image": "https://www.bigwinboard.com/wp-content/uploads/2026/10/Donny-Dough-OG-slot-feat-1.jpg",
+      "description": "16 Dec 2026 | Max Win: 5,000x | RTP: 96.24% | Pulse: 94"
+    },
+    {
+      "title": "Pigs on the Run (Popiplay)",
+      "link": "https://www.bigwinboard.com/pigs-on-the-run-popiplay-slot-review-demo/",
+      "image": "https://www.bigwinboard.com/wp-content/uploads/2026/11/pigs-on-the-run-featured-xmYNdA.webp",
+      "description": "16 Dec 2026 | Max Win: 30,000x | RTP: 97.03% | Pulse: 45"
+    },
+    {
+      "title": "Sleigh Showdown (Backseat Gaming)",
+      "link": "https://www.bigwinboard.com/sleigh-showdown-backseat-gaming-slot-review-demo/",
+      "image": "https://www.bigwinboard.com/wp-content/uploads/2026/12/sleigh-showdown-featured-dIeKu0.webp",
+      "description": "16 Dec 2026 | Max Win: 12,500x | RTP: 96.01% | Pulse: 93"
+    },
+    {
+      "title": "Trail of Death (Red Tiger)",
+      "link": "https://www.bigwinboard.com/trail-of-death-red-tiger-slot-review-demo/",
+      "image": "https://www.bigwinboard.com/wp-content/uploads/2026/11/trail-of-death-featured-av70Hz.webp",
+      "description": "16 Dec 2026 | Max Win: 25,000x | RTP: 96.04% | Pulse: 99"
+    }
+  ],
   "interval_seconds": 1500,
   "last_posted_at_utc": "2026-12-15T11:20:01+00:00"
 }
