@@ -5,8 +5,17 @@
     <link>https://www.bigwinboard.com/new-slots/</link>
     <description>RSS feed for Bigwinboard new slots - always the newest 15 slots</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 07:42:52 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 08:07:52 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/bigwinboard-new-slots-source.rss" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Sleigh Showdown (Backseat Gaming)</title>
+      <link>https://www.bigwinboard.com/sleigh-showdown-backseat-gaming-slot-review-demo/</link>
+      <guid>https://www.bigwinboard.com/sleigh-showdown-backseat-gaming-slot-review-demo/</guid>
+      <pubDate>Wed, 16 Dec 2026 08:07:52 +0000</pubDate>
+      <description>16 Dec 2026 | Max Win: 12,500x | RTP: 96.01% | Pulse: 93</description>
+      <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/12/sleigh-showdown-featured-dIeKu0.webp" type="image/webp" />
+      <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/12/sleigh-showdown-featured-dIeKu0.webp" type="image/webp" medium="image" />
+    </item>
     <item>
       <title>Pigs on the Run (Popiplay)</title>
       <link>https://www.bigwinboard.com/pigs-on-the-run-popiplay-slot-review-demo/</link>
@@ -132,15 +141,6 @@
       <description>Release: 14 Dec 2026 | Provider: Tada Gaming | Max Win: 10,000x | RTP: N/A | Pulse: 92</description>
       <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/12/royal-link-featured-Spvfot.webp" type="image/webp" />
       <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/12/royal-link-featured-Spvfot.webp" type="image/webp" medium="image" />
-    </item>
-    <item>
-      <title>Hell of a Deal (Happy Duck)</title>
-      <link>https://www.bigwinboard.com/hell-of-a-deal-happyduck-slot-review/</link>
-      <guid>https://www.bigwinboard.com/hell-of-a-deal-happyduck-slot-review/</guid>
-      <pubDate>Tue, 15 Dec 2026 07:05:42 +0000</pubDate>
-      <description>Release: 14 Dec 2026 | Provider: Happy Duck | Max Win: 10,000x | RTP: 96.12% | Pulse: 85</description>
-      <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/12/Hell-of-a-Deal.jpg" type="image/jpeg" />
-      <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/12/Hell-of-a-Deal.jpg" type="image/jpeg" medium="image" />
     </item>
   </channel>
 </rss>

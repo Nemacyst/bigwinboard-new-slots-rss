@@ -144,15 +144,16 @@
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/11/pigs-on-the-run-featured-xmYNdA.webp",
       "description": "16 Dec 2026 | Max Win: 30,000x | RTP: 97.03% | Pulse: 45",
       "committed_at_utc": "2026-12-16T07:42:52+00:00"
-    }
-  ],
-  "remaining": [
+    },
     {
       "title": "Sleigh Showdown (Backseat Gaming)",
       "link": "https://www.bigwinboard.com/sleigh-showdown-backseat-gaming-slot-review-demo/",
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/12/sleigh-showdown-featured-dIeKu0.webp",
-      "description": "16 Dec 2026 | Max Win: 12,500x | RTP: 96.01% | Pulse: 93"
-    },
+      "description": "16 Dec 2026 | Max Win: 12,500x | RTP: 96.01% | Pulse: 93",
+      "committed_at_utc": "2026-12-16T08:07:52+00:00"
+    }
+  ],
+  "remaining": [
     {
       "title": "Trail of Death (Red Tiger)",
       "link": "https://www.bigwinboard.com/trail-of-death-red-tiger-slot-review-demo/",
@@ -161,5 +162,5 @@
     }
   ],
   "interval_seconds": 1500,
-  "last_posted_at_utc": "2026-12-16T07:42:52+00:00"
+  "last_posted_at_utc": "2026-12-16T08:07:52+00:00"
 }
