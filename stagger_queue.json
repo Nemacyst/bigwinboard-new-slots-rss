@@ -130,15 +130,16 @@
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/10/Wolf-It-Again-Christmas-slot-feat.jpg",
       "description": "16 Dec 2026 | Max Win: N/A | RTP: 94.5% | Pulse: 62",
       "committed_at_utc": "2026-12-16T06:52:52+00:00"
-    }
-  ],
-  "remaining": [
+    },
     {
       "title": "Donny Dough OG (Hacksaw Gaming)",
       "link": "https://www.bigwinboard.com/donny-dough-og-hacksaw-gaming-slot-review-demo/",
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/10/Donny-Dough-OG-slot-feat-1.jpg",
-      "description": "16 Dec 2026 | Max Win: 5,000x | RTP: 96.24% | Pulse: 94"
-    },
+      "description": "16 Dec 2026 | Max Win: 5,000x | RTP: 96.24% | Pulse: 94",
+      "committed_at_utc": "2026-12-16T07:17:52+00:00"
+    }
+  ],
+  "remaining": [
     {
       "title": "Pigs on the Run (Popiplay)",
       "link": "https://www.bigwinboard.com/pigs-on-the-run-popiplay-slot-review-demo/",
@@ -159,5 +160,5 @@
     }
   ],
   "interval_seconds": 1500,
-  "last_posted_at_utc": "2026-12-16T06:52:52+00:00"
+  "last_posted_at_utc": "2026-12-16T07:17:52+00:00"
 }
