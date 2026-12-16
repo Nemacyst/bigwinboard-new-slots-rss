@@ -123,15 +123,16 @@
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/12/big-steam-shanghai-station-featured-06jr2K.webp",
       "description": "14 Dec 2026 | Max Win: N/A | RTP: 96.01% | Pulse: —",
       "committed_at_utc": "2026-12-16T06:27:52+00:00"
-    }
-  ],
-  "remaining": [
+    },
     {
       "title": "Wolf It! Again Christmas (Inspired Gaming)",
       "link": "https://www.bigwinboard.com/wolf-it-again-christmas-inspired-gaming-slot-review-demo/",
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/10/Wolf-It-Again-Christmas-slot-feat.jpg",
-      "description": "16 Dec 2026 | Max Win: N/A | RTP: 94.5% | Pulse: 62"
-    },
+      "description": "16 Dec 2026 | Max Win: N/A | RTP: 94.5% | Pulse: 62",
+      "committed_at_utc": "2026-12-16T06:52:52+00:00"
+    }
+  ],
+  "remaining": [
     {
       "title": "Donny Dough OG (Hacksaw Gaming)",
       "link": "https://www.bigwinboard.com/donny-dough-og-hacksaw-gaming-slot-review-demo/",
@@ -158,5 +159,5 @@
     }
   ],
   "interval_seconds": 1500,
-  "last_posted_at_utc": "2026-12-16T06:27:52+00:00"
+  "last_posted_at_utc": "2026-12-16T06:52:52+00:00"
 }

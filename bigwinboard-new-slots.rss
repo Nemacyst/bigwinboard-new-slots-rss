@@ -5,8 +5,17 @@
     <link>https://www.bigwinboard.com/new-slots/</link>
     <description>RSS feed for Bigwinboard new slots - always the newest 15 slots</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 06:27:52 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 06:52:52 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/bigwinboard-new-slots-source.rss" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Wolf It! Again Christmas (Inspired Gaming)</title>
+      <link>https://www.bigwinboard.com/wolf-it-again-christmas-inspired-gaming-slot-review-demo/</link>
+      <guid>https://www.bigwinboard.com/wolf-it-again-christmas-inspired-gaming-slot-review-demo/</guid>
+      <pubDate>Wed, 16 Dec 2026 06:52:52 +0000</pubDate>
+      <description>16 Dec 2026 | Max Win: N/A | RTP: 94.5% | Pulse: 62</description>
+      <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/wolf-it-again-christmas-inspired-gaming-slot-review-demo.jpg" type="image/jpeg" length="52293" />
+      <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/wolf-it-again-christmas-inspired-gaming-slot-review-demo.jpg" type="image/jpeg" medium="image" />
+    </item>
     <item>
       <title>Big Steam Shanghai Station (Light &amp; Wonder)</title>
       <link>https://www.bigwinboard.com/big-steam-shanghai-station-light-wonder-slot-review-demo/</link>
@@ -132,15 +141,6 @@
       <description>Release: 14 Dec 2026 | Provider: Hacksaw Gaming | Max Win: 2,500x | RTP: 96.28% | Pulse: N/A</description>
       <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/marlin-masters-3x3-hacksaw-gaming-slot-review.jpg" type="image/jpeg" length="26527" />
       <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/marlin-masters-3x3-hacksaw-gaming-slot-review.jpg" type="image/jpeg" medium="image" />
-    </item>
-    <item>
-      <title>Santa's Workhouse (Kitsune Studios)</title>
-      <link>https://www.bigwinboard.com/santas-workhouse-kitsune-studios-slot-review-demo/</link>
-      <guid>https://www.bigwinboard.com/santas-workhouse-kitsune-studios-slot-review-demo/</guid>
-      <pubDate>Tue, 15 Dec 2026 05:50:42 +0000</pubDate>
-      <description>Release: 14 Dec 2026 | Provider: Kitsune Studios | Max Win: 10,000x | RTP: 96.33% | Pulse: 94</description>
-      <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/santas-workhouse-kitsune-studios-slot-review-demo.jpg" type="image/jpeg" length="41356" />
-      <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/santas-workhouse-kitsune-studios-slot-review-demo.jpg" type="image/jpeg" medium="image" />
     </item>
   </channel>
 </rss>
