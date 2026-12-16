@@ -5,8 +5,17 @@
     <link>https://www.bigwinboard.com/new-slots/</link>
     <description>RSS feed for Bigwinboard new slots - always the newest 15 slots</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 08:07:52 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 08:32:52 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/bigwinboard-new-slots-source.rss" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Trail of Death (Red Tiger)</title>
+      <link>https://www.bigwinboard.com/trail-of-death-red-tiger-slot-review-demo/</link>
+      <guid>https://www.bigwinboard.com/trail-of-death-red-tiger-slot-review-demo/</guid>
+      <pubDate>Wed, 16 Dec 2026 08:32:52 +0000</pubDate>
+      <description>16 Dec 2026 | Max Win: 25,000x | RTP: 96.04% | Pulse: 99</description>
+      <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/trail-of-death-red-tiger-slot-review-demo.jpg" type="image/jpeg" length="35871" />
+      <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/trail-of-death-red-tiger-slot-review-demo.jpg" type="image/jpeg" medium="image" />
+    </item>
     <item>
       <title>Sleigh Showdown (Backseat Gaming)</title>
       <link>https://www.bigwinboard.com/sleigh-showdown-backseat-gaming-slot-review-demo/</link>
@@ -132,15 +141,6 @@
       <description>Release: 15 Dec 2026 | Provider: Play'n GO | Max Win: 20,000x | RTP: 96.2% | Pulse: 42</description>
       <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/rowdy-rabbits-collect-win-play-n-go-slot-review.jpg" type="image/jpeg" length="40111" />
       <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/rowdy-rabbits-collect-win-play-n-go-slot-review.jpg" type="image/jpeg" medium="image" />
-    </item>
-    <item>
-      <title>Royal Link (Tada Gaming)</title>
-      <link>https://www.bigwinboard.com/royal-link-tada-gaming-slot-review-demo/</link>
-      <guid>https://www.bigwinboard.com/royal-link-tada-gaming-slot-review-demo/</guid>
-      <pubDate>Tue, 15 Dec 2026 07:30:42 +0000</pubDate>
-      <description>Release: 14 Dec 2026 | Provider: Tada Gaming | Max Win: 10,000x | RTP: N/A | Pulse: 92</description>
-      <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/royal-link-tada-gaming-slot-review-demo.jpg" type="image/jpeg" length="40834" />
-      <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/royal-link-tada-gaming-slot-review-demo.jpg" type="image/jpeg" medium="image" />
     </item>
   </channel>
 </rss>
