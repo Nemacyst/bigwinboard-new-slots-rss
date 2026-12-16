@@ -116,15 +116,16 @@
       "description": "Release: 7 Dec 2026 | Provider: Pragmatic Play | Max Win: 10,000x | RTP: 96.52% | Pulse: 100",
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/12/big-bass-cluster-catch-featured-Wv3xQ0.webp",
       "committed_at_utc": "2026-12-15T11:20:01+00:00"
-    }
-  ],
-  "remaining": [
+    },
     {
       "title": "Big Steam Shanghai Station (Light & Wonder)",
       "link": "https://www.bigwinboard.com/big-steam-shanghai-station-light-wonder-slot-review-demo/",
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/12/big-steam-shanghai-station-featured-06jr2K.webp",
-      "description": "14 Dec 2026 | Max Win: N/A | RTP: 96.01% | Pulse: —"
-    },
+      "description": "14 Dec 2026 | Max Win: N/A | RTP: 96.01% | Pulse: —",
+      "committed_at_utc": "2026-12-16T06:27:52+00:00"
+    }
+  ],
+  "remaining": [
     {
       "title": "Wolf It! Again Christmas (Inspired Gaming)",
       "link": "https://www.bigwinboard.com/wolf-it-again-christmas-inspired-gaming-slot-review-demo/",
@@ -157,5 +158,5 @@
     }
   ],
   "interval_seconds": 1500,
-  "last_posted_at_utc": "2026-12-15T11:20:01+00:00"
+  "last_posted_at_utc": "2026-12-16T06:27:52+00:00"
 }
