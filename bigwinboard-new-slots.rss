@@ -5,8 +5,17 @@
     <link>https://www.bigwinboard.com/new-slots/</link>
     <description>RSS feed for Bigwinboard new slots - always the newest 15 slots</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 23:31:35 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 23:56:35 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/bigwinboard-new-slots-source.rss" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Lead For Lunch (Hacksaw Gaming)</title>
+      <link>https://www.bigwinboard.com/lead-for-lunch-hacksaw-gaming-slot-review-demo/</link>
+      <guid>https://www.bigwinboard.com/lead-for-lunch-hacksaw-gaming-slot-review-demo/</guid>
+      <pubDate>Wed, 16 Dec 2026 23:56:35 +0000</pubDate>
+      <description>17 Dec 2026 | Max Win: 10,000x | RTP: 96.27% | Pulse: 97</description>
+      <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/lead-for-lunch-hacksaw-gaming-slot-review-demo.jpg" type="image/jpeg" length="25390" />
+      <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/lead-for-lunch-hacksaw-gaming-slot-review-demo.jpg" type="image/jpeg" medium="image" />
+    </item>
     <item>
       <title>Piggy Heist 2 (Play'n GO)</title>
       <link>https://www.bigwinboard.com/piggy-heist-2-play-n-go-slot-review/</link>
@@ -132,15 +141,6 @@
       <description>Release: 15 Dec 2026 | Provider: Nolimit City | Max Win: 25,187x | RTP: 96.04% | Pulse: 100</description>
       <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/wasted-community-service-nolimit-city-slot-review.jpg" type="image/jpeg" length="33183" />
       <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/wasted-community-service-nolimit-city-slot-review.jpg" type="image/jpeg" medium="image" />
-    </item>
-    <item>
-      <title>Fender &amp; Bender ClusterBreaker (Relax Gaming)</title>
-      <link>https://www.bigwinboard.com/fender-bender-clusterbreaker-relax-gaming-slot-review-demo/</link>
-      <guid>https://www.bigwinboard.com/fender-bender-clusterbreaker-relax-gaming-slot-review-demo/</guid>
-      <pubDate>Tue, 15 Dec 2026 09:10:42 +0000</pubDate>
-      <description>Release: 15 Dec 2026 | Provider: Relax Gaming | Max Win: 15,000x | RTP: 96.10% | Pulse: 80</description>
-      <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/fender-bender-clusterbreaker-relax-gaming-slot-review-demo.jpg" type="image/jpeg" length="29487" />
-      <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/fender-bender-clusterbreaker-relax-gaming-slot-review-demo.jpg" type="image/jpeg" medium="image" />
     </item>
   </channel>
 </rss>

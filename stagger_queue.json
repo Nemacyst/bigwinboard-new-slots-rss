@@ -179,15 +179,16 @@
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/09/Piggy-Heist-2-slot-feat.jpg",
       "description": "17 Dec 2026 | Max Win: 30,000x | RTP: 96.22% | Pulse: 56",
       "committed_at_utc": "2026-12-16T23:31:35+00:00"
-    }
-  ],
-  "remaining": [
+    },
     {
       "title": "Lead For Lunch (Hacksaw Gaming)",
       "link": "https://www.bigwinboard.com/lead-for-lunch-hacksaw-gaming-slot-review-demo/",
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/10/lead-for-lunch-300x200.jpg",
-      "description": "17 Dec 2026 | Max Win: 10,000x | RTP: 96.27% | Pulse: 97"
-    },
+      "description": "17 Dec 2026 | Max Win: 10,000x | RTP: 96.27% | Pulse: 97",
+      "committed_at_utc": "2026-12-16T23:56:35+00:00"
+    }
+  ],
+  "remaining": [
     {
       "title": "Gold Blitz Infinite (Fortune Factory Studios)",
       "link": "https://www.bigwinboard.com/gold-blitz-infinite-fortune-factory-studios-slot-review-demo/",
@@ -232,5 +233,5 @@
     }
   ],
   "interval_seconds": 1500,
-  "last_posted_at_utc": "2026-12-16T23:31:35+00:00"
+  "last_posted_at_utc": "2026-12-16T23:56:35+00:00"
 }
