@@ -5,8 +5,17 @@
     <link>https://www.bigwinboard.com/new-slots/</link>
     <description>RSS feed for Bigwinboard new slots - always the newest 15 slots</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 23:56:35 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:21:35 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/bigwinboard-new-slots-source.rss" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Gold Blitz Infinite (Fortune Factory Studios)</title>
+      <link>https://www.bigwinboard.com/gold-blitz-infinite-fortune-factory-studios-slot-review-demo/</link>
+      <guid>https://www.bigwinboard.com/gold-blitz-infinite-fortune-factory-studios-slot-review-demo/</guid>
+      <pubDate>Thu, 17 Dec 2026 00:21:35 +0000</pubDate>
+      <description>17 Dec 2026 | Max Win: 5,000x | RTP: 96.19% | Pulse: 90</description>
+      <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/11/Gold-Blitz-Infinite-slot-feat.jpg" type="image/jpeg" />
+      <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/11/Gold-Blitz-Infinite-slot-feat.jpg" type="image/jpeg" medium="image" />
+    </item>
     <item>
       <title>Lead For Lunch (Hacksaw Gaming)</title>
       <link>https://www.bigwinboard.com/lead-for-lunch-hacksaw-gaming-slot-review-demo/</link>
@@ -132,15 +141,6 @@
       <description>Release: 7 Dec 2026 | Provider: Pragmatic Play | Max Win: 10,000x | RTP: 96.52% | Pulse: 100</description>
       <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/10/Big-Bass-Cluster-Catch-slot-feat.jpg" type="image/jpeg" />
       <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/10/Big-Bass-Cluster-Catch-slot-feat.jpg" type="image/jpeg" medium="image" />
-    </item>
-    <item>
-      <title>Wasted Community Service (Nolimit City)</title>
-      <link>https://www.bigwinboard.com/wasted-community-service-nolimit-city-slot-review/</link>
-      <guid>https://www.bigwinboard.com/wasted-community-service-nolimit-city-slot-review/</guid>
-      <pubDate>Tue, 15 Dec 2026 09:35:42 +0000</pubDate>
-      <description>Release: 15 Dec 2026 | Provider: Nolimit City | Max Win: 25,187x | RTP: 96.04% | Pulse: 100</description>
-      <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/12/wasted-community-service-featured-Gyj6Jc.webp" type="image/webp" />
-      <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/12/wasted-community-service-featured-Gyj6Jc.webp" type="image/webp" medium="image" />
     </item>
   </channel>
 </rss>
