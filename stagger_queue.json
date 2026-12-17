@@ -249,15 +249,16 @@
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/12/lokum-land.webp",
       "description": "16 Dec 2026 | Max Win: 5,000x | RTP: 96.00% | Pulse: —",
       "committed_at_utc": "2026-12-17T17:17:49+00:00"
-    }
-  ],
-  "remaining": [
+    },
     {
       "title": "Queen has Risen (Hacksaw Gaming)",
       "link": "https://www.bigwinboard.com/queen-has-risen-nownow-gaming-slot-review/",
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/10/Queen-has-Risen-slot-feat.jpg",
-      "description": "16 Dec 2026 | Max Win: 10,000x | RTP: 96% | Pulse: 92"
-    },
+      "description": "16 Dec 2026 | Max Win: 10,000x | RTP: 96% | Pulse: 92",
+      "committed_at_utc": "2026-12-17T17:42:49+00:00"
+    }
+  ],
+  "remaining": [
     {
       "title": "Chicken Xmas Run (PoggiPlay)",
       "link": "https://www.bigwinboard.com/chicken-xmas-run-poggiplay-slot-review-demo/",
@@ -266,5 +267,5 @@
     }
   ],
   "interval_seconds": 1500,
-  "last_posted_at_utc": "2026-12-17T17:17:49+00:00"
+  "last_posted_at_utc": "2026-12-17T17:42:49+00:00"
 }
