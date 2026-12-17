@@ -5,8 +5,17 @@
     <link>https://www.bigwinboard.com/new-slots/</link>
     <description>RSS feed for Bigwinboard new slots - always the newest 15 slots</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 00:46:35 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 01:11:35 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/bigwinboard-new-slots-source.rss" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Man vs Ape (Pragmatic Play)</title>
+      <link>https://www.bigwinboard.com/man-vs-ape-pragmatic-play-slot-review/</link>
+      <guid>https://www.bigwinboard.com/man-vs-ape-pragmatic-play-slot-review/</guid>
+      <pubDate>Thu, 17 Dec 2026 01:11:35 +0000</pubDate>
+      <description>17 Dec 2026 | Max Win: 10,000x | RTP: 96.52% | Pulse: 99</description>
+      <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/09/Man-vs-Ape-slot-feat.jpg" type="image/jpeg" />
+      <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/09/Man-vs-Ape-slot-feat.jpg" type="image/jpeg" medium="image" />
+    </item>
     <item>
       <title>Huff N’ Even More Puff Lunar New Year (Light &amp; Wonder)</title>
       <link>https://www.bigwinboard.com/huff-n-even-more-puff-lunar-new-year-light-wonder-slot-review-demo/</link>
@@ -132,15 +141,6 @@
       <description>Release: 14 Dec 2026 | Provider: Tada Gaming | Max Win: 10,000x | RTP: N/A | Pulse: 92</description>
       <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/12/royal-link-featured-Spvfot.webp" type="image/webp" />
       <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/12/royal-link-featured-Spvfot.webp" type="image/webp" medium="image" />
-    </item>
-    <item>
-      <title>Jingle King Jackpot (TaDa Gaming)</title>
-      <link>https://www.bigwinboard.com/jingle-king-jackpot-tada-gaming-slot-review-demo/</link>
-      <guid>https://www.bigwinboard.com/jingle-king-jackpot-tada-gaming-slot-review-demo/</guid>
-      <pubDate>Tue, 15 Dec 2026 10:30:01 +0000</pubDate>
-      <description>Release: 15 Dec 2026 | Provider: TaDa Gaming | Max Win: 3,400x | RTP: N/A | Pulse: —</description>
-      <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/12/jingle-king-jackpot-featured-ZtqjVG.webp" type="image/webp" />
-      <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/12/jingle-king-jackpot-featured-ZtqjVG.webp" type="image/webp" medium="image" />
     </item>
   </channel>
 </rss>
