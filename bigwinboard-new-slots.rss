@@ -5,8 +5,17 @@
     <link>https://www.bigwinboard.com/new-slots/</link>
     <description>RSS feed for Bigwinboard new slots - always the newest 15 slots</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 17:42:49 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 18:07:49 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/bigwinboard-new-slots-source.rss" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Chicken Xmas Run (PoggiPlay)</title>
+      <link>https://www.bigwinboard.com/chicken-xmas-run-poggiplay-slot-review-demo/</link>
+      <guid>https://www.bigwinboard.com/chicken-xmas-run-poggiplay-slot-review-demo/</guid>
+      <pubDate>Thu, 17 Dec 2026 18:07:49 +0000</pubDate>
+      <description>17 Dec 2026 | Max Win: 5,000x | RTP: 96% | Pulse: —</description>
+      <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/chicken-xmas-run-poggiplay-slot-review-demo.jpg" type="image/jpeg" length="34538" />
+      <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/chicken-xmas-run-poggiplay-slot-review-demo.jpg" type="image/jpeg" medium="image" />
+    </item>
     <item>
       <title>Queen has Risen (Hacksaw Gaming)</title>
       <link>https://www.bigwinboard.com/queen-has-risen-nownow-gaming-slot-review/</link>
@@ -132,15 +141,6 @@
       <description>16 Dec 2026 | Max Win: 10,000x | RTP: 96.93% | Pulse: —</description>
       <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/pinata-2000-jackpot-5g-games-slot-review.jpg" type="image/jpeg" length="42871" />
       <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/pinata-2000-jackpot-5g-games-slot-review.jpg" type="image/jpeg" medium="image" />
-    </item>
-    <item>
-      <title>Trail of Death (Red Tiger)</title>
-      <link>https://www.bigwinboard.com/trail-of-death-red-tiger-slot-review-demo/</link>
-      <guid>https://www.bigwinboard.com/trail-of-death-red-tiger-slot-review-demo/</guid>
-      <pubDate>Wed, 16 Dec 2026 08:32:52 +0000</pubDate>
-      <description>16 Dec 2026 | Max Win: 25,000x | RTP: 96.04% | Pulse: 99</description>
-      <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/trail-of-death-red-tiger-slot-review-demo.jpg" type="image/jpeg" length="35871" />
-      <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/trail-of-death-red-tiger-slot-review-demo.jpg" type="image/jpeg" medium="image" />
     </item>
   </channel>
 </rss>
