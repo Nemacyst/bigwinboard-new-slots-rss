@@ -5,8 +5,17 @@
     <link>https://www.bigwinboard.com/new-slots/</link>
     <description>RSS feed for Bigwinboard new slots - always the newest 15 slots</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 16:52:49 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 17:17:49 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/bigwinboard-new-slots-source.rss" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Lokum Land (AbraCadabra)</title>
+      <link>https://www.bigwinboard.com/lokum-land-abracadabra-slot-review/</link>
+      <guid>https://www.bigwinboard.com/lokum-land-abracadabra-slot-review/</guid>
+      <pubDate>Thu, 17 Dec 2026 17:17:49 +0000</pubDate>
+      <description>16 Dec 2026 | Max Win: 5,000x | RTP: 96.00% | Pulse: —</description>
+      <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/lokum-land-abracadabra-slot-review.jpg" type="image/jpeg" length="38354" />
+      <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/lokum-land-abracadabra-slot-review.jpg" type="image/jpeg" medium="image" />
+    </item>
     <item>
       <title>Capy’s Xmas (Delulu Gaming)</title>
       <link>https://www.bigwinboard.com/capys-xmas-delulu-gaming-slot-review/</link>
@@ -132,15 +141,6 @@
       <description>16 Dec 2026 | Max Win: 12,500x | RTP: 96.01% | Pulse: 93</description>
       <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/sleigh-showdown-backseat-gaming-slot-review-demo.jpg" type="image/jpeg" length="42164" />
       <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/sleigh-showdown-backseat-gaming-slot-review-demo.jpg" type="image/jpeg" medium="image" />
-    </item>
-    <item>
-      <title>Pigs on the Run (Popiplay)</title>
-      <link>https://www.bigwinboard.com/pigs-on-the-run-popiplay-slot-review-demo/</link>
-      <guid>https://www.bigwinboard.com/pigs-on-the-run-popiplay-slot-review-demo/</guid>
-      <pubDate>Wed, 16 Dec 2026 07:42:52 +0000</pubDate>
-      <description>16 Dec 2026 | Max Win: 30,000x | RTP: 97.03% | Pulse: 45</description>
-      <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/pigs-on-the-run-popiplay-slot-review-demo.jpg" type="image/jpeg" length="44449" />
-      <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/pigs-on-the-run-popiplay-slot-review-demo.jpg" type="image/jpeg" medium="image" />
     </item>
   </channel>
 </rss>

@@ -242,15 +242,16 @@
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/12/CAPYS_XMAS_banner.jpg",
       "description": "16 Dec 2026 | Max Win: 20,000x | RTP: 96.00% | Pulse: 76",
       "committed_at_utc": "2026-12-17T16:52:49+00:00"
-    }
-  ],
-  "remaining": [
+    },
     {
       "title": "Lokum Land (AbraCadabra)",
       "link": "https://www.bigwinboard.com/lokum-land-abracadabra-slot-review/",
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/12/lokum-land.webp",
-      "description": "16 Dec 2026 | Max Win: 5,000x | RTP: 96.00% | Pulse: —"
-    },
+      "description": "16 Dec 2026 | Max Win: 5,000x | RTP: 96.00% | Pulse: —",
+      "committed_at_utc": "2026-12-17T17:17:49+00:00"
+    }
+  ],
+  "remaining": [
     {
       "title": "Queen has Risen (Hacksaw Gaming)",
       "link": "https://www.bigwinboard.com/queen-has-risen-nownow-gaming-slot-review/",
@@ -265,5 +266,5 @@
     }
   ],
   "interval_seconds": 1500,
-  "last_posted_at_utc": "2026-12-17T16:52:49+00:00"
+  "last_posted_at_utc": "2026-12-17T17:17:49+00:00"
 }
