@@ -207,15 +207,16 @@
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/09/Man-vs-Ape-slot-feat.jpg",
       "description": "17 Dec 2026 | Max Win: 10,000x | RTP: 96.52% | Pulse: 99",
       "committed_at_utc": "2026-12-17T01:11:35+00:00"
-    }
-  ],
-  "remaining": [
+    },
     {
       "title": "Chill ‘n Burn: Hold n’ Win (Playnetic)",
       "link": "https://www.bigwinboard.com/chill-n-burn-hold-n-win-playnetic-slot-review/",
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/11/chill-n-burn_thumb.jpg",
-      "description": "17 Dec 2026 | Max Win: 1,300x | RTP: 96.51% | Pulse: 61"
-    },
+      "description": "17 Dec 2026 | Max Win: 1,300x | RTP: 96.51% | Pulse: 61",
+      "committed_at_utc": "2026-12-17T01:36:35+00:00"
+    }
+  ],
+  "remaining": [
     {
       "title": "777 Turbo Gold (Yggdrasil Gaming)",
       "link": "https://www.bigwinboard.com/777-turbo-gold-yggdrasil-gaming-slot-review-demo/",
@@ -236,5 +237,5 @@
     }
   ],
   "interval_seconds": 1500,
-  "last_posted_at_utc": "2026-12-17T01:11:35+00:00"
+  "last_posted_at_utc": "2026-12-17T01:36:35+00:00"
 }
