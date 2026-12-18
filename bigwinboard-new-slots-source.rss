@@ -5,8 +5,17 @@
     <link>https://www.bigwinboard.com/new-slots/</link>
     <description>RSS feed for Bigwinboard new slots - always the newest 15 slots</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 06:40:19 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 07:05:19 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/bigwinboard-new-slots-source.rss" rel="self" type="application/rss+xml" />
+    <item>
+      <title>KillKin Hold &amp; Respin (Exco)</title>
+      <link>https://www.bigwinboard.com/killkin-hold-respin-exco-slot-review-demo/</link>
+      <guid>https://www.bigwinboard.com/killkin-hold-respin-exco-slot-review-demo/</guid>
+      <pubDate>Fri, 18 Dec 2026 07:05:19 +0000</pubDate>
+      <description>18 Dec 2026 | Max Win: 25,000x | RTP: 96.13% | Pulse: 71</description>
+      <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/12/killkin-hold-respin-featured-L0VQCW.webp" type="image/webp" />
+      <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/12/killkin-hold-respin-featured-L0VQCW.webp" type="image/webp" medium="image" />
+    </item>
     <item>
       <title>African Thunder King (TaDa Gaming)</title>
       <link>https://www.bigwinboard.com/african-thunder-king-tada-gaming-slot-review-demo/</link>
@@ -132,15 +141,6 @@
       <description>17 Dec 2026 | Max Win: 7,750x | RTP: 96% | Pulse: 97</description>
       <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/11/huff-n-even-more-puff-lunar-new-year-featured-A0Ttnr.webp" type="image/webp" />
       <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/11/huff-n-even-more-puff-lunar-new-year-featured-A0Ttnr.webp" type="image/webp" medium="image" />
-    </item>
-    <item>
-      <title>Gold Blitz Infinite (Fortune Factory Studios)</title>
-      <link>https://www.bigwinboard.com/gold-blitz-infinite-fortune-factory-studios-slot-review-demo/</link>
-      <guid>https://www.bigwinboard.com/gold-blitz-infinite-fortune-factory-studios-slot-review-demo/</guid>
-      <pubDate>Thu, 17 Dec 2026 00:21:35 +0000</pubDate>
-      <description>17 Dec 2026 | Max Win: 5,000x | RTP: 96.19% | Pulse: 90</description>
-      <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/11/Gold-Blitz-Infinite-slot-feat.jpg" type="image/jpeg" />
-      <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/11/Gold-Blitz-Infinite-slot-feat.jpg" type="image/jpeg" medium="image" />
     </item>
   </channel>
 </rss>
