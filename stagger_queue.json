@@ -284,15 +284,16 @@
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/11/professor-nudge-featured-065Cho.webp",
       "description": "18 Dec 2026 | Max Win: 15,000x | RTP: 96.02% | Pulse: 60",
       "committed_at_utc": "2026-12-18T06:15:19+00:00"
-    }
-  ],
-  "remaining": [
+    },
     {
       "title": "African Thunder King (TaDa Gaming)",
       "link": "https://www.bigwinboard.com/african-thunder-king-tada-gaming-slot-review-demo/",
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/12/african-thunder-king-featured-5wicnf.webp",
-      "description": "18 Dec 2026 | Max Win: 20,000x | RTP: N/A | Pulse: 82"
-    },
+      "description": "18 Dec 2026 | Max Win: 20,000x | RTP: N/A | Pulse: 82",
+      "committed_at_utc": "2026-12-18T06:40:19+00:00"
+    }
+  ],
+  "remaining": [
     {
       "title": "KillKin Hold & Respin (Exco)",
       "link": "https://www.bigwinboard.com/killkin-hold-respin-exco-slot-review-demo/",
@@ -307,5 +308,5 @@
     }
   ],
   "interval_seconds": 1500,
-  "last_posted_at_utc": "2026-12-18T06:15:19+00:00"
+  "last_posted_at_utc": "2026-12-18T06:40:19+00:00"
 }
