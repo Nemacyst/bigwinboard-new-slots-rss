@@ -298,16 +298,16 @@
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/12/killkin-hold-respin-featured-L0VQCW.webp",
       "description": "18 Dec 2026 | Max Win: 25,000x | RTP: 96.13% | Pulse: 71",
       "committed_at_utc": "2026-12-18T07:05:19+00:00"
-    }
-  ],
-  "remaining": [
+    },
     {
       "title": "Return to Santa (Happy Duck)",
       "link": "https://www.bigwinboard.com/return-to-santa-happyduck-slot-review/",
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/12/Return-to-Santa.jpg",
-      "description": "18 Dec 2026 | Max Win: 10,000x | RTP: 96.09% | Pulse: 89"
+      "description": "18 Dec 2026 | Max Win: 10,000x | RTP: 96.09% | Pulse: 89",
+      "committed_at_utc": "2026-12-18T07:30:19+00:00"
     }
   ],
+  "remaining": [],
   "interval_seconds": 1500,
-  "last_posted_at_utc": "2026-12-18T07:05:19+00:00"
+  "last_posted_at_utc": "2026-12-18T07:30:19+00:00"
 }
