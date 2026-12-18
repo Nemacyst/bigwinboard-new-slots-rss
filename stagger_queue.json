@@ -272,7 +272,38 @@
       "committed_at_utc": "2026-12-17T21:06:44+00:00"
     }
   ],
-  "remaining": [],
+  "remaining": [
+    {
+      "title": "Diner 51 (Bullshark Games)",
+      "link": "https://www.bigwinboard.com/diner-51-bullshark-games-slot-review-demo/",
+      "image": "https://www.bigwinboard.com/wp-content/uploads/2026/10/Diner-51-slot-feat.jpg",
+      "description": "18 Dec 2026 | Max Win: 25,000x | RTP: 96.28% | Pulse: 80"
+    },
+    {
+      "title": "Professor Nudge (AvatarUX)",
+      "link": "https://www.bigwinboard.com/professor-nudge-avatarux-slot-review-demo/",
+      "image": "https://www.bigwinboard.com/wp-content/uploads/2026/11/professor-nudge-featured-065Cho.webp",
+      "description": "18 Dec 2026 | Max Win: 15,000x | RTP: 96.02% | Pulse: 60"
+    },
+    {
+      "title": "African Thunder King (TaDa Gaming)",
+      "link": "https://www.bigwinboard.com/african-thunder-king-tada-gaming-slot-review-demo/",
+      "image": "https://www.bigwinboard.com/wp-content/uploads/2026/12/african-thunder-king-featured-5wicnf.webp",
+      "description": "18 Dec 2026 | Max Win: 20,000x | RTP: N/A | Pulse: 82"
+    },
+    {
+      "title": "KillKin Hold & Respin (Exco)",
+      "link": "https://www.bigwinboard.com/killkin-hold-respin-exco-slot-review-demo/",
+      "image": "https://www.bigwinboard.com/wp-content/uploads/2026/12/killkin-hold-respin-featured-L0VQCW.webp",
+      "description": "18 Dec 2026 | Max Win: 25,000x | RTP: 96.13% | Pulse: 71"
+    },
+    {
+      "title": "Return to Santa (Happy Duck)",
+      "link": "https://www.bigwinboard.com/return-to-santa-happyduck-slot-review/",
+      "image": "https://www.bigwinboard.com/wp-content/uploads/2026/12/Return-to-Santa.jpg",
+      "description": "18 Dec 2026 | Max Win: 10,000x | RTP: 96.09% | Pulse: 89"
+    }
+  ],
   "interval_seconds": 1500,
   "last_posted_at_utc": "2026-12-17T21:06:44+00:00"
 }
