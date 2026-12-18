@@ -5,8 +5,17 @@
     <link>https://www.bigwinboard.com/new-slots/</link>
     <description>RSS feed for Bigwinboard new slots - always the newest 15 slots</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 21:06:44 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 05:50:19 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/bigwinboard-new-slots-source.rss" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Diner 51 (Bullshark Games)</title>
+      <link>https://www.bigwinboard.com/diner-51-bullshark-games-slot-review-demo/</link>
+      <guid>https://www.bigwinboard.com/diner-51-bullshark-games-slot-review-demo/</guid>
+      <pubDate>Fri, 18 Dec 2026 05:50:19 +0000</pubDate>
+      <description>18 Dec 2026 | Max Win: 25,000x | RTP: 96.28% | Pulse: 80</description>
+      <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/10/Diner-51-slot-feat.jpg" type="image/jpeg" />
+      <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/10/Diner-51-slot-feat.jpg" type="image/jpeg" medium="image" />
+    </item>
     <item>
       <title>School of Magic (True Labs)</title>
       <link>https://www.bigwinboard.com/school-of-magic-truelab-slot-review/</link>
@@ -132,15 +141,6 @@
       <description>17 Dec 2026 | Max Win: 30,000x | RTP: 96.22% | Pulse: 56</description>
       <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/09/Piggy-Heist-2-slot-feat.jpg" type="image/jpeg" />
       <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/09/Piggy-Heist-2-slot-feat.jpg" type="image/jpeg" medium="image" />
-    </item>
-    <item>
-      <title>Capy’s Christmas (Delulu Gaming)</title>
-      <link>https://www.bigwinboard.com/capys-christmas-delulu-gaming-slot-review/</link>
-      <guid>https://www.bigwinboard.com/capys-christmas-delulu-gaming-slot-review/</guid>
-      <pubDate>Wed, 16 Dec 2026 17:56:27 +0000</pubDate>
-      <description>16 Dec 2026 | Max Win: 20,000x | RTP: 96.00% | Pulse: —</description>
-      <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/12/1920x1080-38.jpg" type="image/jpeg" />
-      <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/12/1920x1080-38.jpg" type="image/jpeg" medium="image" />
     </item>
   </channel>
 </rss>

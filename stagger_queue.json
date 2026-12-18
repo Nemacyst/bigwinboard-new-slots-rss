@@ -270,15 +270,16 @@
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/12/800x450-1-2.jpg",
       "description": "17 Dec 2026 | Max Win: 25,000x | RTP: 96.00% | Pulse: —",
       "committed_at_utc": "2026-12-17T21:06:44+00:00"
-    }
-  ],
-  "remaining": [
+    },
     {
       "title": "Diner 51 (Bullshark Games)",
       "link": "https://www.bigwinboard.com/diner-51-bullshark-games-slot-review-demo/",
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/10/Diner-51-slot-feat.jpg",
-      "description": "18 Dec 2026 | Max Win: 25,000x | RTP: 96.28% | Pulse: 80"
-    },
+      "description": "18 Dec 2026 | Max Win: 25,000x | RTP: 96.28% | Pulse: 80",
+      "committed_at_utc": "2026-12-18T05:50:19+00:00"
+    }
+  ],
+  "remaining": [
     {
       "title": "Professor Nudge (AvatarUX)",
       "link": "https://www.bigwinboard.com/professor-nudge-avatarux-slot-review-demo/",
@@ -305,5 +306,5 @@
     }
   ],
   "interval_seconds": 1500,
-  "last_posted_at_utc": "2026-12-17T21:06:44+00:00"
+  "last_posted_at_utc": "2026-12-18T05:50:19+00:00"
 }
