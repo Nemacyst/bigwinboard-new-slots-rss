@@ -312,16 +312,16 @@
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/12/frozen-wilds-featured-knpnsM.webp",
       "description": "20 Dec 2026 | Max Win: 10,000x | RTP: 96.05% | Pulse: 74",
       "committed_at_utc": "2026-12-19T23:25:01+00:00"
-    }
-  ],
-  "remaining": [
+    },
     {
       "title": "Godly Ways (Light & Wonder)",
       "link": "https://www.bigwinboard.com/godly-ways-light-wonder-slot-review-demo/",
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/12/godly-ways-featured-7T6lFh.webp",
-      "description": "20 Dec 2026 | Max Win: N/A | RTP: 94.08% | Pulse: 82"
+      "description": "20 Dec 2026 | Max Win: N/A | RTP: 94.08% | Pulse: 82",
+      "committed_at_utc": "2026-12-19T23:50:01+00:00"
     }
   ],
+  "remaining": [],
   "interval_seconds": 1500,
-  "last_posted_at_utc": "2026-12-19T23:25:01+00:00"
+  "last_posted_at_utc": "2026-12-19T23:50:01+00:00"
 }

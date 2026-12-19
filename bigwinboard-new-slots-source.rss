@@ -5,8 +5,17 @@
     <link>https://www.bigwinboard.com/new-slots/</link>
     <description>RSS feed for Bigwinboard new slots - always the newest 15 slots</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 23:25:01 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 23:50:01 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/bigwinboard-new-slots-source.rss" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Godly Ways (Light &amp; Wonder)</title>
+      <link>https://www.bigwinboard.com/godly-ways-light-wonder-slot-review-demo/</link>
+      <guid>https://www.bigwinboard.com/godly-ways-light-wonder-slot-review-demo/</guid>
+      <pubDate>Sat, 19 Dec 2026 23:50:01 +0000</pubDate>
+      <description>20 Dec 2026 | Max Win: N/A | RTP: 94.08% | Pulse: 82</description>
+      <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/12/godly-ways-featured-7T6lFh.webp" type="image/webp" />
+      <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/12/godly-ways-featured-7T6lFh.webp" type="image/webp" medium="image" />
+    </item>
     <item>
       <title>Frozen Wilds (Croco Gaming)</title>
       <link>https://www.bigwinboard.com/frozen-wilds-croco-gaming-slot-review-demo/</link>
@@ -132,15 +141,6 @@
       <description>17 Dec 2026 | Max Win: 9,999x | RTP: 96% | Pulse: 82</description>
       <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/12/777-turbo-gold-featured-0v1RWy.webp" type="image/webp" />
       <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/12/777-turbo-gold-featured-0v1RWy.webp" type="image/webp" medium="image" />
-    </item>
-    <item>
-      <title>Chill ‘n Burn: Hold n’ Win (Playnetic)</title>
-      <link>https://www.bigwinboard.com/chill-n-burn-hold-n-win-playnetic-slot-review/</link>
-      <guid>https://www.bigwinboard.com/chill-n-burn-hold-n-win-playnetic-slot-review/</guid>
-      <pubDate>Thu, 17 Dec 2026 01:36:35 +0000</pubDate>
-      <description>17 Dec 2026 | Max Win: 1,300x | RTP: 96.51% | Pulse: 61</description>
-      <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/11/chill-n-burn_thumb.jpg" type="image/jpeg" />
-      <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/11/chill-n-burn_thumb.jpg" type="image/jpeg" medium="image" />
     </item>
   </channel>
 </rss>
