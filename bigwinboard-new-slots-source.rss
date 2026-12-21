@@ -5,8 +5,17 @@
     <link>https://www.bigwinboard.com/new-slots/</link>
     <description>RSS feed for Bigwinboard new slots - always the newest 15 slots</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 23:50:01 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 08:44:29 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/bigwinboard-new-slots-source.rss" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Frozen Legions (GoodTimes Studios)</title>
+      <link>https://www.bigwinboard.com/frozen-legions-goodtimes-studios-slot-review-demo/</link>
+      <guid>https://www.bigwinboard.com/frozen-legions-goodtimes-studios-slot-review-demo/</guid>
+      <pubDate>Mon, 21 Dec 2026 08:44:29 +0000</pubDate>
+      <description>21 Dec 2026 | Max Win: 10,000x | RTP: 96.29% | Pulse: 96</description>
+      <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/11/frozen-legions-featured-Xy2PMb.webp" type="image/webp" />
+      <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/11/frozen-legions-featured-Xy2PMb.webp" type="image/webp" medium="image" />
+    </item>
     <item>
       <title>Godly Ways (Light &amp; Wonder)</title>
       <link>https://www.bigwinboard.com/godly-ways-light-wonder-slot-review-demo/</link>
@@ -132,15 +141,6 @@
       <description>17 Dec 2026 | Max Win: 10,000x | RTP: 95.02% | Pulse: 87</description>
       <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/12/poster_1920x1080-1.webp" type="image/webp" />
       <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/12/poster_1920x1080-1.webp" type="image/webp" medium="image" />
-    </item>
-    <item>
-      <title>777 Turbo Gold (Yggdrasil Gaming)</title>
-      <link>https://www.bigwinboard.com/777-turbo-gold-yggdrasil-gaming-slot-review-demo/</link>
-      <guid>https://www.bigwinboard.com/777-turbo-gold-yggdrasil-gaming-slot-review-demo/</guid>
-      <pubDate>Thu, 17 Dec 2026 02:01:35 +0000</pubDate>
-      <description>17 Dec 2026 | Max Win: 9,999x | RTP: 96% | Pulse: 82</description>
-      <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/12/777-turbo-gold-featured-0v1RWy.webp" type="image/webp" />
-      <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/12/777-turbo-gold-featured-0v1RWy.webp" type="image/webp" medium="image" />
     </item>
   </channel>
 </rss>
