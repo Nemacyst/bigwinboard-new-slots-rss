@@ -321,7 +321,14 @@
       "committed_at_utc": "2026-12-19T23:50:01+00:00"
     }
   ],
-  "remaining": [],
+  "remaining": [
+    {
+      "title": "Frozen Legions (GoodTimes Studios)",
+      "link": "https://www.bigwinboard.com/frozen-legions-goodtimes-studios-slot-review-demo/",
+      "image": "https://www.bigwinboard.com/wp-content/uploads/2026/11/frozen-legions-featured-Xy2PMb.webp",
+      "description": "21 Dec 2026 | Max Win: 10,000x | RTP: 96.29% | Pulse: 96"
+    }
+  ],
   "interval_seconds": 1500,
   "last_posted_at_utc": "2026-12-19T23:50:01+00:00"
 }
