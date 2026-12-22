@@ -328,7 +328,20 @@
       "committed_at_utc": "2026-12-21T08:44:29+00:00"
     }
   ],
-  "remaining": [],
+  "remaining": [
+    {
+      "title": "Throne of Gold Hold & Win (Hacksaw Gaming)",
+      "link": "https://www.bigwinboard.com/throne-of-gold-hold-win-hacksaw-gaming-slot-review-demo/",
+      "image": "https://www.bigwinboard.com/wp-content/uploads/2026/11/throne-of-gold-hold-win-featured-Oo3Ihl.webp",
+      "description": "22 Dec 2026 | Max Win: 10,000x | RTP: 96.38% | Pulse: 95"
+    },
+    {
+      "title": "Sweet Bonanza Xmas 2500 (Pragmatic Play)",
+      "link": "https://www.bigwinboard.com/sweet-bonanza-xmas-2500-pragmatic-play-slot-review/",
+      "image": "https://www.bigwinboard.com/wp-content/uploads/2026/10/Sweet-Bonanza-Xmas-2500-slot-feat.jpg",
+      "description": "3 Dec 2026 | Max Win: 25,000x | RTP: 96.52% | Pulse: 100"
+    }
+  ],
   "interval_seconds": 1500,
   "last_posted_at_utc": "2026-12-21T08:44:29+00:00"
 }
