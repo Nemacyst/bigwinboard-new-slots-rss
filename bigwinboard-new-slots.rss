@@ -5,8 +5,17 @@
     <link>https://www.bigwinboard.com/new-slots/</link>
     <description>RSS feed for Bigwinboard new slots - always the newest 15 slots</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 08:44:29 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 07:54:33 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/bigwinboard-new-slots-source.rss" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Throne of Gold Hold &amp; Win (Hacksaw Gaming)</title>
+      <link>https://www.bigwinboard.com/throne-of-gold-hold-win-hacksaw-gaming-slot-review-demo/</link>
+      <guid>https://www.bigwinboard.com/throne-of-gold-hold-win-hacksaw-gaming-slot-review-demo/</guid>
+      <pubDate>Tue, 22 Dec 2026 07:54:33 +0000</pubDate>
+      <description>22 Dec 2026 | Max Win: 10,000x | RTP: 96.38% | Pulse: 95</description>
+      <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/throne-of-gold-hold-win-hacksaw-gaming-slot-review-demo.jpg" type="image/jpeg" length="22855" />
+      <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/throne-of-gold-hold-win-hacksaw-gaming-slot-review-demo.jpg" type="image/jpeg" medium="image" />
+    </item>
     <item>
       <title>Frozen Legions (GoodTimes Studios)</title>
       <link>https://www.bigwinboard.com/frozen-legions-goodtimes-studios-slot-review-demo/</link>
@@ -132,15 +141,6 @@
       <description>17 Dec 2026 | Max Win: 10,000x | RTP: 96.00% | Pulse: 79</description>
       <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/jackpot-bandit-7rings-slot-review.jpg" type="image/jpeg" length="35090" />
       <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/jackpot-bandit-7rings-slot-review.jpg" type="image/jpeg" medium="image" />
-    </item>
-    <item>
-      <title>3 Pots of Kalyady (Riddec Games)</title>
-      <link>https://www.bigwinboard.com/3-pots-of-kalyady-riddec-games-slot-review/</link>
-      <guid>https://www.bigwinboard.com/3-pots-of-kalyady-riddec-games-slot-review/</guid>
-      <pubDate>Thu, 17 Dec 2026 02:26:35 +0000</pubDate>
-      <description>17 Dec 2026 | Max Win: 10,000x | RTP: 95.02% | Pulse: 87</description>
-      <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/3-pots-of-kalyady-riddec-games-slot-review.jpg" type="image/jpeg" length="29165" />
-      <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/3-pots-of-kalyady-riddec-games-slot-review.jpg" type="image/jpeg" medium="image" />
     </item>
   </channel>
 </rss>
