@@ -5,8 +5,17 @@
     <link>https://www.bigwinboard.com/new-slots/</link>
     <description>RSS feed for Bigwinboard new slots - always the newest 15 slots</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 07:54:33 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 08:19:33 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/bigwinboard-new-slots-source.rss" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Sweet Bonanza Xmas 2500 (Pragmatic Play)</title>
+      <link>https://www.bigwinboard.com/sweet-bonanza-xmas-2500-pragmatic-play-slot-review/</link>
+      <guid>https://www.bigwinboard.com/sweet-bonanza-xmas-2500-pragmatic-play-slot-review/</guid>
+      <pubDate>Tue, 22 Dec 2026 08:19:33 +0000</pubDate>
+      <description>3 Dec 2026 | Max Win: 25,000x | RTP: 96.52% | Pulse: 100</description>
+      <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/sweet-bonanza-xmas-2500-pragmatic-play-slot-review.jpg" type="image/jpeg" length="46562" />
+      <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/sweet-bonanza-xmas-2500-pragmatic-play-slot-review.jpg" type="image/jpeg" medium="image" />
+    </item>
     <item>
       <title>Throne of Gold Hold &amp; Win (Hacksaw Gaming)</title>
       <link>https://www.bigwinboard.com/throne-of-gold-hold-win-hacksaw-gaming-slot-review-demo/</link>
@@ -132,15 +141,6 @@
       <description>16 Dec 2026 | Max Win: 20,000x | RTP: 96.00% | Pulse: 76</description>
       <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/capys-xmas-delulu-gaming-slot-review.jpg" type="image/jpeg" length="29461" />
       <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/capys-xmas-delulu-gaming-slot-review.jpg" type="image/jpeg" medium="image" />
-    </item>
-    <item>
-      <title>Jackpot Bandit (7Rings)</title>
-      <link>https://www.bigwinboard.com/jackpot-bandit-7rings-slot-review/</link>
-      <guid>https://www.bigwinboard.com/jackpot-bandit-7rings-slot-review/</guid>
-      <pubDate>Thu, 17 Dec 2026 02:51:35 +0000</pubDate>
-      <description>17 Dec 2026 | Max Win: 10,000x | RTP: 96.00% | Pulse: 79</description>
-      <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/jackpot-bandit-7rings-slot-review.jpg" type="image/jpeg" length="35090" />
-      <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/jackpot-bandit-7rings-slot-review.jpg" type="image/jpeg" medium="image" />
     </item>
   </channel>
 </rss>
