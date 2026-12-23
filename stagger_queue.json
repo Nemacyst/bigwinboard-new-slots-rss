@@ -347,15 +347,16 @@
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/12/bison-bowl-featured-AsogTd.webp",
       "description": "23 Dec 2026 | Max Win: 5,624x | RTP: 96.14% | Pulse: 84",
       "committed_at_utc": "2026-12-23T01:41:27+00:00"
-    }
-  ],
-  "remaining": [
+    },
     {
       "title": "Grand Bounty Open Waters Power Combo (Just For The Win)",
       "link": "https://www.bigwinboard.com/grand-bounty-open-waters-power-combo-just-for-the-win-slot-review-demo/",
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/12/grand-bounty-open-waters-power-combo-featured-BwKT0w.webp",
-      "description": "23 Dec 2026 | Max Win: 5,000x | RTP: 96% | Pulse: 86"
-    },
+      "description": "23 Dec 2026 | Max Win: 5,000x | RTP: 96% | Pulse: 86",
+      "committed_at_utc": "2026-12-23T02:06:27+00:00"
+    }
+  ],
+  "remaining": [
     {
       "title": "Pyramid Rising (PG Soft)",
       "link": "https://www.bigwinboard.com/pyramid-rising-pg-soft-slot-review-demo/",
@@ -364,5 +365,5 @@
     }
   ],
   "interval_seconds": 1500,
-  "last_posted_at_utc": "2026-12-23T01:41:27+00:00"
+  "last_posted_at_utc": "2026-12-23T02:06:27+00:00"
 }
