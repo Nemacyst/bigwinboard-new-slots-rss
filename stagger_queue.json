@@ -340,15 +340,16 @@
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/10/Sweet-Bonanza-Xmas-2500-slot-feat.jpg",
       "description": "3 Dec 2026 | Max Win: 25,000x | RTP: 96.52% | Pulse: 100",
       "committed_at_utc": "2026-12-22T08:19:33+00:00"
-    }
-  ],
-  "remaining": [
+    },
     {
       "title": "Bison Bowl (Popiplay)",
       "link": "https://www.bigwinboard.com/bison-bowl-popiplay-slot-review-demo/",
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/12/bison-bowl-featured-AsogTd.webp",
-      "description": "23 Dec 2026 | Max Win: 5,624x | RTP: 96.14% | Pulse: 84"
-    },
+      "description": "23 Dec 2026 | Max Win: 5,624x | RTP: 96.14% | Pulse: 84",
+      "committed_at_utc": "2026-12-23T01:41:27+00:00"
+    }
+  ],
+  "remaining": [
     {
       "title": "Grand Bounty Open Waters Power Combo (Just For The Win)",
       "link": "https://www.bigwinboard.com/grand-bounty-open-waters-power-combo-just-for-the-win-slot-review-demo/",
@@ -363,5 +364,5 @@
     }
   ],
   "interval_seconds": 1500,
-  "last_posted_at_utc": "2026-12-22T08:19:33+00:00"
+  "last_posted_at_utc": "2026-12-23T01:41:27+00:00"
 }
