@@ -5,8 +5,17 @@
     <link>https://www.bigwinboard.com/new-slots/</link>
     <description>RSS feed for Bigwinboard new slots - always the newest 15 slots</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 02:06:27 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 02:31:27 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/bigwinboard-new-slots-source.rss" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Pyramid Rising (PG Soft)</title>
+      <link>https://www.bigwinboard.com/pyramid-rising-pg-soft-slot-review-demo/</link>
+      <guid>https://www.bigwinboard.com/pyramid-rising-pg-soft-slot-review-demo/</guid>
+      <pubDate>Wed, 23 Dec 2026 02:31:27 +0000</pubDate>
+      <description>23 Dec 2026 | Max Win: 10,000x | RTP: 96.75% | Pulse: 91</description>
+      <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/pyramid-rising-pg-soft-slot-review-demo.jpg" type="image/jpeg" length="31121" />
+      <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/pyramid-rising-pg-soft-slot-review-demo.jpg" type="image/jpeg" medium="image" />
+    </item>
     <item>
       <title>Grand Bounty Open Waters Power Combo (Just For The Win)</title>
       <link>https://www.bigwinboard.com/grand-bounty-open-waters-power-combo-just-for-the-win-slot-review-demo/</link>
@@ -132,15 +141,6 @@
       <description>17 Dec 2026 | Max Win: 5,000x | RTP: 96% | Pulse: —</description>
       <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/chicken-xmas-run-poggiplay-slot-review-demo.jpg" type="image/jpeg" length="34538" />
       <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/chicken-xmas-run-poggiplay-slot-review-demo.jpg" type="image/jpeg" medium="image" />
-    </item>
-    <item>
-      <title>Queen has Risen (Hacksaw Gaming)</title>
-      <link>https://www.bigwinboard.com/queen-has-risen-nownow-gaming-slot-review/</link>
-      <guid>https://www.bigwinboard.com/queen-has-risen-nownow-gaming-slot-review/</guid>
-      <pubDate>Thu, 17 Dec 2026 17:42:49 +0000</pubDate>
-      <description>16 Dec 2026 | Max Win: 10,000x | RTP: 96% | Pulse: 92</description>
-      <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/queen-has-risen-nownow-gaming-slot-review.jpg" type="image/jpeg" length="28068" />
-      <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/queen-has-risen-nownow-gaming-slot-review.jpg" type="image/jpeg" medium="image" />
     </item>
   </channel>
 </rss>
