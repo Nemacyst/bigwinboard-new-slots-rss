@@ -382,16 +382,16 @@
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/12/super-psycho-joker-thumb-800x450-1.jpg",
       "description": "21 Dec 2026 | Max Win: 1,000x | RTP: 96.00% | Pulse: —",
       "committed_at_utc": "2026-12-24T16:21:43+00:00"
-    }
-  ],
-  "remaining": [
+    },
     {
       "title": "Get The Diamond! (Hip Durian Games)",
       "link": "https://www.bigwinboard.com/get-the-diamond-hip-durian-games-slot-review/",
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/12/get-the-diamond-thumb-800x450-1.jpg",
-      "description": "22 Dec 2026 | Max Win: 10,000x | RTP: 96.00% | Pulse: —"
+      "description": "22 Dec 2026 | Max Win: 10,000x | RTP: 96.00% | Pulse: —",
+      "committed_at_utc": "2026-12-24T16:46:43+00:00"
     }
   ],
+  "remaining": [],
   "interval_seconds": 1500,
-  "last_posted_at_utc": "2026-12-24T16:21:43+00:00"
+  "last_posted_at_utc": "2026-12-24T16:46:43+00:00"
 }

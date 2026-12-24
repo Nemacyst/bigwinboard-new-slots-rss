@@ -5,8 +5,17 @@
     <link>https://www.bigwinboard.com/new-slots/</link>
     <description>RSS feed for Bigwinboard new slots - always the newest 15 slots</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 16:21:43 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 16:46:43 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/bigwinboard-new-slots-source.rss" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Get The Diamond! (Hip Durian Games)</title>
+      <link>https://www.bigwinboard.com/get-the-diamond-hip-durian-games-slot-review/</link>
+      <guid>https://www.bigwinboard.com/get-the-diamond-hip-durian-games-slot-review/</guid>
+      <pubDate>Thu, 24 Dec 2026 16:46:43 +0000</pubDate>
+      <description>22 Dec 2026 | Max Win: 10,000x | RTP: 96.00% | Pulse: —</description>
+      <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/get-the-diamond-hip-durian-games-slot-review.jpg" type="image/jpeg" length="49084" />
+      <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/get-the-diamond-hip-durian-games-slot-review.jpg" type="image/jpeg" medium="image" />
+    </item>
     <item>
       <title>Super Psycho Joker Hold &amp; Win 3×3 (Hip Durian Games)</title>
       <link>https://www.bigwinboard.com/super-psycho-joker-hold-win-3x3-hip-durian-games-slot-review/</link>
@@ -132,15 +141,6 @@
       <description>18 Dec 2026 | Max Win: 20,000x | RTP: N/A | Pulse: 82</description>
       <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/african-thunder-king-tada-gaming-slot-review-demo.jpg" type="image/jpeg" length="43932" />
       <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/african-thunder-king-tada-gaming-slot-review-demo.jpg" type="image/jpeg" medium="image" />
-    </item>
-    <item>
-      <title>Professor Nudge (AvatarUX)</title>
-      <link>https://www.bigwinboard.com/professor-nudge-avatarux-slot-review-demo/</link>
-      <guid>https://www.bigwinboard.com/professor-nudge-avatarux-slot-review-demo/</guid>
-      <pubDate>Fri, 18 Dec 2026 06:15:19 +0000</pubDate>
-      <description>18 Dec 2026 | Max Win: 15,000x | RTP: 96.02% | Pulse: 60</description>
-      <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/professor-nudge-avatarux-slot-review-demo.jpg" type="image/jpeg" length="31543" />
-      <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/professor-nudge-avatarux-slot-review-demo.jpg" type="image/jpeg" medium="image" />
     </item>
   </channel>
 </rss>
