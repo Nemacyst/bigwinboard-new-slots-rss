@@ -361,15 +361,16 @@
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/12/pyramid-rising-featured-sTTw6w.webp",
       "description": "23 Dec 2026 | Max Win: 10,000x | RTP: 96.75% | Pulse: 91",
       "committed_at_utc": "2026-12-23T02:31:27+00:00"
-    }
-  ],
-  "remaining": [
+    },
     {
       "title": "Transformers: Xmas Special (Wicked Games)",
       "link": "https://www.bigwinboard.com/transformers-xmas-special-wicked-games-slot-review-demo/",
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/12/transformers-xmas-special-featured-miEn2W.webp",
-      "description": "24 Dec 2026 | Max Win: 5,050x | RTP: 96.29% | Pulse: 82"
-    },
+      "description": "24 Dec 2026 | Max Win: 5,050x | RTP: 96.29% | Pulse: 82",
+      "committed_at_utc": "2026-12-24T01:47:17+00:00"
+    }
+  ],
+  "remaining": [
     {
       "title": "Jingle Smash (7Rings)",
       "link": "https://www.bigwinboard.com/jingle-smash-7rings-slot-review/",
@@ -378,5 +379,5 @@
     }
   ],
   "interval_seconds": 1500,
-  "last_posted_at_utc": "2026-12-23T02:31:27+00:00"
+  "last_posted_at_utc": "2026-12-24T01:47:17+00:00"
 }
