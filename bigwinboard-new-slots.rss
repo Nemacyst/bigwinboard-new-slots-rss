@@ -5,8 +5,17 @@
     <link>https://www.bigwinboard.com/new-slots/</link>
     <description>RSS feed for Bigwinboard new slots - always the newest 15 slots</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 01:47:17 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 02:12:17 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/bigwinboard-new-slots-source.rss" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Jingle Smash (7Rings)</title>
+      <link>https://www.bigwinboard.com/jingle-smash-7rings-slot-review/</link>
+      <guid>https://www.bigwinboard.com/jingle-smash-7rings-slot-review/</guid>
+      <pubDate>Thu, 24 Dec 2026 02:12:17 +0000</pubDate>
+      <description>24 Dec 2026 | Max Win: 10,000x | RTP: 96.00% | Pulse: 88</description>
+      <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/jingle-smash-7rings-slot-review.jpg" type="image/jpeg" length="44868" />
+      <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/jingle-smash-7rings-slot-review.jpg" type="image/jpeg" medium="image" />
+    </item>
     <item>
       <title>Transformers: Xmas Special (Wicked Games)</title>
       <link>https://www.bigwinboard.com/transformers-xmas-special-wicked-games-slot-review-demo/</link>
@@ -132,15 +141,6 @@
       <description>18 Dec 2026 | Max Win: 25,000x | RTP: 96.28% | Pulse: 80</description>
       <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/diner-51-bullshark-games-slot-review-demo.jpg" type="image/jpeg" length="38380" />
       <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/diner-51-bullshark-games-slot-review-demo.jpg" type="image/jpeg" medium="image" />
-    </item>
-    <item>
-      <title>School of Magic (True Labs)</title>
-      <link>https://www.bigwinboard.com/school-of-magic-truelab-slot-review/</link>
-      <guid>https://www.bigwinboard.com/school-of-magic-truelab-slot-review/</guid>
-      <pubDate>Thu, 17 Dec 2026 21:06:44 +0000</pubDate>
-      <description>17 Dec 2026 | Max Win: 25,000x | RTP: 96.00% | Pulse: —</description>
-      <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/school-of-magic-truelab-slot-review.jpg" type="image/jpeg" length="25351" />
-      <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/school-of-magic-truelab-slot-review.jpg" type="image/jpeg" medium="image" />
     </item>
   </channel>
 </rss>
