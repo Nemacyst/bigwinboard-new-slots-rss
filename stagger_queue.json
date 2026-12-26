@@ -389,15 +389,16 @@
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/12/get-the-diamond-thumb-800x450-1.jpg",
       "description": "22 Dec 2026 | Max Win: 10,000x | RTP: 96.00% | Pulse: —",
       "committed_at_utc": "2026-12-24T16:46:43+00:00"
-    }
-  ],
-  "remaining": [
+    },
     {
       "title": "Elite Christmas Coin (PoggiPlay)",
       "link": "https://www.bigwinboard.com/elite-christmas-coin-poggiplay-slot-review-demo/",
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/12/elite-christmas-coin-featured-Jlxl2j.webp",
-      "description": "25 Dec 2026 | Max Win: 5,000x | RTP: 96.25% | Pulse: —"
-    },
+      "description": "25 Dec 2026 | Max Win: 5,000x | RTP: 96.25% | Pulse: —",
+      "committed_at_utc": "2026-12-26T01:38:12+00:00"
+    }
+  ],
+  "remaining": [
     {
       "title": "Fat Sacks (Backseat Gaming)",
       "link": "https://www.bigwinboard.com/fat-sacks-backseat-gaming-slot-review-demo/",
@@ -412,5 +413,5 @@
     }
   ],
   "interval_seconds": 1500,
-  "last_posted_at_utc": "2026-12-24T16:46:43+00:00"
+  "last_posted_at_utc": "2026-12-26T01:38:12+00:00"
 }

@@ -5,8 +5,17 @@
     <link>https://www.bigwinboard.com/new-slots/</link>
     <description>RSS feed for Bigwinboard new slots - always the newest 15 slots</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 16:46:43 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 01:38:12 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/bigwinboard-new-slots-source.rss" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Elite Christmas Coin (PoggiPlay)</title>
+      <link>https://www.bigwinboard.com/elite-christmas-coin-poggiplay-slot-review-demo/</link>
+      <guid>https://www.bigwinboard.com/elite-christmas-coin-poggiplay-slot-review-demo/</guid>
+      <pubDate>Sat, 26 Dec 2026 01:38:12 +0000</pubDate>
+      <description>25 Dec 2026 | Max Win: 5,000x | RTP: 96.25% | Pulse: —</description>
+      <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/12/elite-christmas-coin-featured-Jlxl2j.webp" type="image/webp" />
+      <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/12/elite-christmas-coin-featured-Jlxl2j.webp" type="image/webp" medium="image" />
+    </item>
     <item>
       <title>Get The Diamond! (Hip Durian Games)</title>
       <link>https://www.bigwinboard.com/get-the-diamond-hip-durian-games-slot-review/</link>
@@ -132,15 +141,6 @@
       <description>18 Dec 2026 | Max Win: 25,000x | RTP: 96.13% | Pulse: 71</description>
       <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/12/killkin-hold-respin-featured-L0VQCW.webp" type="image/webp" />
       <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/12/killkin-hold-respin-featured-L0VQCW.webp" type="image/webp" medium="image" />
-    </item>
-    <item>
-      <title>African Thunder King (TaDa Gaming)</title>
-      <link>https://www.bigwinboard.com/african-thunder-king-tada-gaming-slot-review-demo/</link>
-      <guid>https://www.bigwinboard.com/african-thunder-king-tada-gaming-slot-review-demo/</guid>
-      <pubDate>Fri, 18 Dec 2026 06:40:19 +0000</pubDate>
-      <description>18 Dec 2026 | Max Win: 20,000x | RTP: N/A | Pulse: 82</description>
-      <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/12/african-thunder-king-featured-5wicnf.webp" type="image/webp" />
-      <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/12/african-thunder-king-featured-5wicnf.webp" type="image/webp" medium="image" />
     </item>
   </channel>
 </rss>
