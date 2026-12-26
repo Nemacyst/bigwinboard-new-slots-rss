@@ -5,8 +5,17 @@
     <link>https://www.bigwinboard.com/new-slots/</link>
     <description>RSS feed for Bigwinboard new slots - always the newest 15 slots</description>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Dec 2026 02:03:12 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 02:28:12 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/bigwinboard-new-slots-source.rss" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Happy Money Hogs: Triple Hit Combo (Inspired Gaming)</title>
+      <link>https://www.bigwinboard.com/happy-money-hogs-triple-hit-combo-inspired-gaming-slot-review-demo/</link>
+      <guid>https://www.bigwinboard.com/happy-money-hogs-triple-hit-combo-inspired-gaming-slot-review-demo/</guid>
+      <pubDate>Sat, 26 Dec 2026 02:28:12 +0000</pubDate>
+      <description>26 Dec 2026 | Max Win: N/A | RTP: 94.50% | Pulse: 79</description>
+      <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/happy-money-hogs-triple-hit-combo-inspired-gaming-slot-review-demo.jpg" type="image/jpeg" length="39648" />
+      <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/happy-money-hogs-triple-hit-combo-inspired-gaming-slot-review-demo.jpg" type="image/jpeg" medium="image" />
+    </item>
     <item>
       <title>Fat Sacks (Backseat Gaming)</title>
       <link>https://www.bigwinboard.com/fat-sacks-backseat-gaming-slot-review-demo/</link>
@@ -132,15 +141,6 @@
       <description>20 Dec 2026 | Max Win: 10,000x | RTP: 96.05% | Pulse: 74</description>
       <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/frozen-wilds-croco-gaming-slot-review-demo.jpg" type="image/jpeg" length="37702" />
       <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/frozen-wilds-croco-gaming-slot-review-demo.jpg" type="image/jpeg" medium="image" />
-    </item>
-    <item>
-      <title>Return to Santa (Happy Duck)</title>
-      <link>https://www.bigwinboard.com/return-to-santa-happyduck-slot-review/</link>
-      <guid>https://www.bigwinboard.com/return-to-santa-happyduck-slot-review/</guid>
-      <pubDate>Fri, 18 Dec 2026 07:30:19 +0000</pubDate>
-      <description>18 Dec 2026 | Max Win: 10,000x | RTP: 96.09% | Pulse: 89</description>
-      <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/return-to-santa-happyduck-slot-review.jpg" type="image/jpeg" length="40327" />
-      <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/return-to-santa-happyduck-slot-review.jpg" type="image/jpeg" medium="image" />
     </item>
   </channel>
 </rss>

@@ -403,16 +403,16 @@
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/12/fat-sacks-featured-lb9a2C.webp",
       "description": "26 Dec 2026 | Max Win: 5,000x | RTP: N/A | Pulse: 88",
       "committed_at_utc": "2026-12-26T02:03:12+00:00"
-    }
-  ],
-  "remaining": [
+    },
     {
       "title": "Happy Money Hogs: Triple Hit Combo (Inspired Gaming)",
       "link": "https://www.bigwinboard.com/happy-money-hogs-triple-hit-combo-inspired-gaming-slot-review-demo/",
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/12/happy-money-hogs-triple-hit-combo-featured-2mKCVP.webp",
-      "description": "26 Dec 2026 | Max Win: N/A | RTP: 94.50% | Pulse: 79"
+      "description": "26 Dec 2026 | Max Win: N/A | RTP: 94.50% | Pulse: 79",
+      "committed_at_utc": "2026-12-26T02:28:12+00:00"
     }
   ],
+  "remaining": [],
   "interval_seconds": 1500,
-  "last_posted_at_utc": "2026-12-26T02:03:12+00:00"
+  "last_posted_at_utc": "2026-12-26T02:28:12+00:00"
 }
