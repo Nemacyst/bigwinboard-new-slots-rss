@@ -412,7 +412,32 @@
       "committed_at_utc": "2026-12-26T02:28:12+00:00"
     }
   ],
-  "remaining": [],
+  "remaining": [
+    {
+      "title": "Gargoyles (N/A)",
+      "link": "https://www.bigwinboard.com/gargoyles-creative-city-slot-review-demo/",
+      "image": "https://www.bigwinboard.com/wp-content/uploads/2026/12/gargoyles-featured-BJbFEh.webp",
+      "description": "N/A | Max Win: N/A | RTP: N/A | Pulse: N/A"
+    },
+    {
+      "title": "Max Ways (N/A)",
+      "link": "https://www.bigwinboard.com/max-ways-colorful-play-slot-review-demo/",
+      "image": "https://www.bigwinboard.com/wp-content/uploads/2026/12/max-ways-featured-xA7XSV.webp",
+      "description": "N/A | Max Win: N/A | RTP: N/A | Pulse: N/A"
+    },
+    {
+      "title": "Pharaoh’s Curse (N/A)",
+      "link": "https://www.bigwinboard.com/pharaohs-curse-paperclip-gaming-slot-review-demo/",
+      "image": "https://www.bigwinboard.com/wp-content/uploads/2026/12/pharaohs-curse-featured-9iuF77.webp",
+      "description": "N/A | Max Win: N/A | RTP: N/A | Pulse: N/A"
+    },
+    {
+      "title": "Bigger Piggy Bank Football (N/A)",
+      "link": "https://www.bigwinboard.com/bigger-piggy-bank-football-inspired-gaming-slot-review-demo/",
+      "image": "https://www.bigwinboard.com/wp-content/uploads/2026/12/bigger-piggy-bank-football-featured-1rQ7Go.webp",
+      "description": "N/A | Max Win: N/A | RTP: N/A | Pulse: N/A"
+    }
+  ],
   "interval_seconds": 1500,
   "last_posted_at_utc": "2026-12-26T02:28:12+00:00"
 }
