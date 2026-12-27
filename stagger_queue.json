@@ -410,15 +410,16 @@
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/12/happy-money-hogs-triple-hit-combo-featured-2mKCVP.webp",
       "description": "26 Dec 2026 | Max Win: N/A | RTP: 94.50% | Pulse: 79",
       "committed_at_utc": "2026-12-26T02:28:12+00:00"
-    }
-  ],
-  "remaining": [
+    },
     {
       "title": "Gargoyles (N/A)",
       "link": "https://www.bigwinboard.com/gargoyles-creative-city-slot-review-demo/",
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/12/gargoyles-featured-BJbFEh.webp",
-      "description": "N/A | Max Win: N/A | RTP: N/A | Pulse: N/A"
-    },
+      "description": "N/A | Max Win: N/A | RTP: N/A | Pulse: N/A",
+      "committed_at_utc": "2026-12-27T02:26:43+00:00"
+    }
+  ],
+  "remaining": [
     {
       "title": "Max Ways (N/A)",
       "link": "https://www.bigwinboard.com/max-ways-colorful-play-slot-review-demo/",
@@ -439,5 +440,5 @@
     }
   ],
   "interval_seconds": 1500,
-  "last_posted_at_utc": "2026-12-26T02:28:12+00:00"
+  "last_posted_at_utc": "2026-12-27T02:26:43+00:00"
 }
