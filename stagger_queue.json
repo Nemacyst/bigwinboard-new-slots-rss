@@ -424,15 +424,16 @@
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/12/max-ways-featured-xA7XSV.webp",
       "description": "N/A | Max Win: N/A | RTP: N/A | Pulse: N/A",
       "committed_at_utc": "2026-12-27T02:51:43+00:00"
-    }
-  ],
-  "remaining": [
+    },
     {
       "title": "Pharaoh’s Curse (N/A)",
       "link": "https://www.bigwinboard.com/pharaohs-curse-paperclip-gaming-slot-review-demo/",
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/12/pharaohs-curse-featured-9iuF77.webp",
-      "description": "N/A | Max Win: N/A | RTP: N/A | Pulse: N/A"
-    },
+      "description": "N/A | Max Win: N/A | RTP: N/A | Pulse: N/A",
+      "committed_at_utc": "2026-12-27T03:16:43+00:00"
+    }
+  ],
+  "remaining": [
     {
       "title": "Bigger Piggy Bank Football (N/A)",
       "link": "https://www.bigwinboard.com/bigger-piggy-bank-football-inspired-gaming-slot-review-demo/",
@@ -441,5 +442,5 @@
     }
   ],
   "interval_seconds": 1500,
-  "last_posted_at_utc": "2026-12-27T02:51:43+00:00"
+  "last_posted_at_utc": "2026-12-27T03:16:43+00:00"
 }
