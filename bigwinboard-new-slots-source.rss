@@ -5,8 +5,17 @@
     <link>https://www.bigwinboard.com/new-slots/</link>
     <description>RSS feed for Bigwinboard new slots - always the newest 15 slots</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 07:57:27 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 08:22:27 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/bigwinboard-new-slots-source.rss" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Gold of Anubis (N/A)</title>
+      <link>https://www.bigwinboard.com/gold-of-anubis-hacksaw-gaming-slot-review-demo/</link>
+      <guid>https://www.bigwinboard.com/gold-of-anubis-hacksaw-gaming-slot-review-demo/</guid>
+      <pubDate>Mon, 28 Dec 2026 08:22:27 +0000</pubDate>
+      <description>N/A | Max Win: N/A | RTP: N/A | Pulse: N/A</description>
+      <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/11/gold-of-anubis-featured-pdcxxt.webp" type="image/webp" />
+      <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/11/gold-of-anubis-featured-pdcxxt.webp" type="image/webp" medium="image" />
+    </item>
     <item>
       <title>Gold of Anubis (N/A)</title>
       <link>https://www.bigwinboard.com/gold-of-anubis-nownow-gaming-slot-review-demo/</link>
@@ -132,15 +141,6 @@
       <description>23 Dec 2026 | Max Win: 5,000x | RTP: 96% | Pulse: 86</description>
       <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/12/grand-bounty-open-waters-power-combo-featured-BwKT0w.webp" type="image/webp" />
       <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/12/grand-bounty-open-waters-power-combo-featured-BwKT0w.webp" type="image/webp" medium="image" />
-    </item>
-    <item>
-      <title>Bison Bowl (Popiplay)</title>
-      <link>https://www.bigwinboard.com/bison-bowl-popiplay-slot-review-demo/</link>
-      <guid>https://www.bigwinboard.com/bison-bowl-popiplay-slot-review-demo/</guid>
-      <pubDate>Wed, 23 Dec 2026 01:41:27 +0000</pubDate>
-      <description>23 Dec 2026 | Max Win: 5,624x | RTP: 96.14% | Pulse: 84</description>
-      <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/12/bison-bowl-featured-AsogTd.webp" type="image/webp" />
-      <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/12/bison-bowl-featured-AsogTd.webp" type="image/webp" medium="image" />
     </item>
   </channel>
 </rss>

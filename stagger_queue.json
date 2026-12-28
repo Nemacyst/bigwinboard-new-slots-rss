@@ -445,15 +445,16 @@
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/09/Gold-of-Anubis-slot-feat.jpg",
       "description": "N/A | Max Win: N/A | RTP: N/A | Pulse: N/A",
       "committed_at_utc": "2026-12-28T07:57:27+00:00"
-    }
-  ],
-  "remaining": [
+    },
     {
       "title": "Gold of Anubis (N/A)",
       "link": "https://www.bigwinboard.com/gold-of-anubis-hacksaw-gaming-slot-review-demo/",
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/11/gold-of-anubis-featured-pdcxxt.webp",
-      "description": "N/A | Max Win: N/A | RTP: N/A | Pulse: N/A"
-    },
+      "description": "N/A | Max Win: N/A | RTP: N/A | Pulse: N/A",
+      "committed_at_utc": "2026-12-28T08:22:27+00:00"
+    }
+  ],
+  "remaining": [
     {
       "title": "Kong It Up! Large Football (N/A)",
       "link": "https://www.bigwinboard.com/kong-it-up-large-football-inspired-gaming-slot-review-demo/",
@@ -462,5 +463,5 @@
     }
   ],
   "interval_seconds": 1500,
-  "last_posted_at_utc": "2026-12-28T07:57:27+00:00"
+  "last_posted_at_utc": "2026-12-28T08:22:27+00:00"
 }
