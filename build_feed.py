@@ -354,15 +354,16 @@ def _fetch_review_stats(link):
     """Max win / RTP from the review page's Game overview box.
 
     Label-based on the stripped text (first RTP / MAX WIN occurrence is
-    the info box near the top). Returns (max_win, rtp), either may be
-    None if the fetch or parse fails.
+    the info box near the top). Returns (max_win, rtp, ok): ok is True
+    only if the page loaded and both labels were found (a genuine "N/A"
+    value from BigWinBoard still counts as ok).
     """
     try:
         resp = requests.get(link, headers=_BROWSER_HEADERS, timeout=30)
         print(f"review fetch {link} -> {resp.status_code} "
               f"({len(resp.content)} bytes)", flush=True)
         if resp.status_code != 200:
-            return None, None
+            return None, None, False
         text = _clean(_re.sub(
             r"<(script|style)[^>]*>.*?</\1>", " ", resp.text,
             flags=_re.S | _re.I))
@@ -371,10 +372,11 @@ def _fetch_review_stats(link):
         max_m = _re.search(
             r"\bMAX WIN\s+(?!CHANCE)([\d,]+x|N/A)", text)
         return (max_m.group(1) if max_m else None,
-                rtp_m.group(1) if rtp_m else None)
+                rtp_m.group(1) if rtp_m else None,
+                bool(max_m and rtp_m))
     except Exception as e:
         print("review fetch error:", e, flush=True)
-        return None, None
+        return None, None, False
 
 
 def _release_text(date_text):
@@ -432,10 +434,90 @@ def _fetch_new_slot_cards():
     return []
 
 
+# --- Discovery health gate (added 28 Dec 2026) -----------------------------
+# BigWinBoard changed its card markup around 27 Dec 2026 and the parser
+# silently posted N/A tiles for two days. Now: a slot is only queued when
+# provider, date, image and the review-page Max Win/RTP labels are all
+# found (genuine "N/A" values are fine). Otherwise it is held (not queued,
+# not marked seen) and retried next run. After ALERT_AFTER consecutive
+# failed runs the workflow run fails once, so GitHub notifies Denis, and
+# discovery_health.json in the repo shows the state for Muse's daily check.
+HEALTH_FILE = "discovery_health.json"
+ALERT_AFTER = 4
+_health_dirty = False
+_alert_pending = False
+
+
+def _load_health():
+    try:
+        with open(HEALTH_FILE) as f:
+            return json.load(f)
+    except Exception:
+        return {"consecutive_failures": 0, "alerted": False,
+                "last_error": None, "last_failure_utc": None,
+                "held_slots": []}
+
+
+def _save_health(health):
+    global _health_dirty
+    with open(HEALTH_FILE, "w") as f:
+        json.dump(health, f, indent=2)
+        f.write("\n")
+    _health_dirty = True
+
+
+def _record_discovery_failure(error, held):
+    global _alert_pending
+    health = _load_health()
+    if health.get("alerted"):
+        print(f"discovery health: still failing ({error}); "
+              "already alerted, holding slots", flush=True)
+        return
+    health["consecutive_failures"] = health.get("consecutive_failures", 0) + 1
+    health["last_error"] = error
+    health["last_failure_utc"] = datetime.now(timezone.utc).isoformat()
+    health["held_slots"] = held
+    if health["consecutive_failures"] >= ALERT_AFTER:
+        health["alerted"] = True
+        _alert_pending = True
+    _save_health(health)
+    print(f"discovery health: failure "
+          f"{health['consecutive_failures']}/{ALERT_AFTER}: {error}",
+          flush=True)
+
+
+def _record_discovery_success():
+    health = _load_health()
+    if health.get("consecutive_failures") or health.get("alerted"):
+        _save_health({"consecutive_failures": 0, "alerted": False,
+                      "last_error": None, "last_failure_utc": None,
+                      "held_slots": []})
+        print("discovery health: recovered, counter reset", flush=True)
+
+
+def _card_problems(c):
+    problems = []
+    if not c["provider"] or c["provider"] == "N/A":
+        problems.append("provider missing")
+    if _release_text(c["date_text"]) == "N/A":
+        problems.append("date missing")
+    if not c["image"]:
+        problems.append("image missing")
+    return problems
+
+
 def discover_new_slots(queue):
     """Queue unseen slots from the new-slots list. Returns count queued."""
     cards = _fetch_new_slot_cards()
     if not cards:
+        _record_discovery_failure("no slot cards parsed "
+                                  "(fetch blocked or markup changed)", [])
+        return 0
+    broken = [c for c in cards if _card_problems(c)]
+    if len(broken) > len(cards) / 2:
+        _record_discovery_failure(
+            f"{len(broken)}/{len(cards)} cards missing provider/date/image "
+            "(markup changed?)", [c["title"] for c in broken])
         return 0
     seen = set()
     if os.path.exists(SEEN_FILE):
@@ -454,13 +536,34 @@ def discover_new_slots(queue):
     fresh = [c for c in cards if c["link"] not in seen]
     if not fresh:
         print("discovery: no new slots", flush=True)
+        _record_discovery_success()
         return 0
     fresh = list(reversed(fresh[:12]))  # oldest first
+    held = []
+    ready = []
     for c in fresh:
+        problems = _card_problems(c)
         if not c["max_win"] or not c["rtp"]:
-            max_win, rtp = _fetch_review_stats(c["link"])
+            max_win, rtp, stats_ok = _fetch_review_stats(c["link"])
             c["max_win"] = c["max_win"] or max_win
             c["rtp"] = c["rtp"] or rtp
+            if not stats_ok:
+                problems.append("review Max Win/RTP labels not found")
+        if problems:
+            held.append(c["title"])
+            print(f"discovery: holding {c['title']} "
+                  f"({'; '.join(problems)})", flush=True)
+        else:
+            ready.append(c)
+    if held:
+        _record_discovery_failure(
+            f"held {len(held)} slot(s) with incomplete data", held)
+    else:
+        _record_discovery_success()
+    fresh = ready
+    if not fresh:
+        return 0
+    for c in fresh:
         queue["remaining"].append({
             "title": f"{c['title']} ({c['provider']})",
             "link": c["link"],
@@ -485,9 +588,11 @@ if __name__ == "__main__":
     queue = _load_queue()
     try:
         queued = discover_new_slots(queue)
-        if queued:
+        if queued or _health_dirty:
             _save_queue(queue)
-            _commit_and_push(f"Queue {queued} new Bigwinboard slot(s)")
+            _commit_and_push(
+                f"Queue {queued} new Bigwinboard slot(s)" if queued
+                else "Discovery health update")
     except Exception as e:
         print("discovery error:", e, flush=True)
     try:
@@ -497,3 +602,7 @@ if __name__ == "__main__":
         handled = False
     if not handled:
         build_feed()
+    if _alert_pending:
+        raise SystemExit(
+            "Discovery has failed repeatedly (see discovery_health.json); "
+            "slots are held instead of posting incomplete N/A tiles.")
