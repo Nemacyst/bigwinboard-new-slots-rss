@@ -315,9 +315,20 @@ def _parse_cards(page_html):
         if not title_m:
             continue
         link, title = title_m.group(1), _clean(title_m.group(2))
-        prov_m = _re.search(
-            r'<span class="ldx-prov-name">(.*?)</span>', part, _re.S)
-        date_m = _re.search(r'<span class="ldx-date">(.*?)</span>', part, _re.S)
+        # Markup changed ~27 Dec 2026: provider is div.ldx-sub (was
+        # span.ldx-prov-name), date is div.ldx-date "Dec 28, 2026" (was
+        # span.ldx-date "28 Dec"), and the Max win/RTP/Pulse stats were
+        # removed from the cards entirely. Max win/RTP now come from the
+        # review page (see _fetch_review_stats); Pulse no longer exists
+        # on the site, the card's critic-score ring replaces it.
+        prov_m = (_re.search(r'<div class="ldx-sub">(.*?)</div>', part, _re.S)
+                  or _re.search(r'<span class="ldx-prov-name">(.*?)</span>',
+                                part, _re.S))
+        date_m = (_re.search(r'<div class="ldx-date">(.*?)</div>', part, _re.S)
+                  or _re.search(r'<span class="ldx-date">(.*?)</span>',
+                                part, _re.S))
+        score_m = _re.search(
+            r'class="ldx-score[^"]*".*?<text[^>]*>(.*?)</text>', part, _re.S)
         img_m = _re.search(r'<img src="([^"]+)"', part)
         stats = {}
         for k, v in _re.findall(
@@ -332,16 +343,53 @@ def _parse_cards(page_html):
             "date_text": _clean(date_m.group(1)) if date_m else "",
             "link": link,
             "image": image,
-            "max_win": stats.get("Max win", "N/A"),
-            "rtp": stats.get("RTP", "N/A"),
-            "pulse": stats.get("Pulse", "N/A"),
+            "max_win": stats.get("Max win"),
+            "rtp": stats.get("RTP"),
+            "score": _clean(score_m.group(1)) if score_m else "N/A",
         })
     return cards
 
 
+def _fetch_review_stats(link):
+    """Max win / RTP from the review page's Game overview box.
+
+    Label-based on the stripped text (first RTP / MAX WIN occurrence is
+    the info box near the top). Returns (max_win, rtp), either may be
+    None if the fetch or parse fails.
+    """
+    try:
+        resp = requests.get(link, headers=_BROWSER_HEADERS, timeout=30)
+        print(f"review fetch {link} -> {resp.status_code} "
+              f"({len(resp.content)} bytes)", flush=True)
+        if resp.status_code != 200:
+            return None, None
+        text = _clean(_re.sub(
+            r"<(script|style)[^>]*>.*?</\1>", " ", resp.text,
+            flags=_re.S | _re.I))
+        text = _re.sub(r"\s+", " ", text)
+        rtp_m = _re.search(r"\bRTP\s+(\d+(?:\.\d+)?%|N/A)", text)
+        max_m = _re.search(
+            r"\bMAX WIN\s+(?!CHANCE)([\d,]+x|N/A)", text)
+        return (max_m.group(1) if max_m else None,
+                rtp_m.group(1) if rtp_m else None)
+    except Exception as e:
+        print("review fetch error:", e, flush=True)
+        return None, None
+
+
 def _release_text(date_text):
-    """Card dates look like '7 Dec' (no year). Infer the year."""
-    m = _re.match(r"(\d{1,2})\s+([A-Za-z]{3})", date_text or "")
+    """Card dates: 'Dec 28, 2026' (current) or '7 Dec' (old, no year)."""
+    date_text = (date_text or "").strip()
+    m = _re.match(r"([A-Za-z]{3})\w*\s+(\d{1,2}),\s*(\d{4})", date_text)
+    if m:
+        try:
+            candidate = datetime.strptime(
+                f"{m.group(2)} {m.group(1).title()} {m.group(3)}",
+                "%d %b %Y").date()
+            return candidate.strftime("%d %b %Y").lstrip("0")
+        except ValueError:
+            return date_text
+    m = _re.match(r"(\d{1,2})\s+([A-Za-z]{3})", date_text)
     if not m:
         return date_text or "N/A"
     day, mon = int(m.group(1)), m.group(2).title()
@@ -409,16 +457,22 @@ def discover_new_slots(queue):
         return 0
     fresh = list(reversed(fresh[:12]))  # oldest first
     for c in fresh:
+        if not c["max_win"] or not c["rtp"]:
+            max_win, rtp = _fetch_review_stats(c["link"])
+            c["max_win"] = c["max_win"] or max_win
+            c["rtp"] = c["rtp"] or rtp
         queue["remaining"].append({
             "title": f"{c['title']} ({c['provider']})",
             "link": c["link"],
             "image": c["image"],
             # Provider steht schon im Titel; kurze Zeile, damit die
             # Discord-Kachel schmal bleibt (wie Jingle King Jackpot).
+            # Pulse gibt es auf BigWinBoard nicht mehr (seit ~27.12.2026),
+            # stattdessen der Critic Score aus der Karte.
             "description": (
                 f"{_release_text(c['date_text'])} | "
-                f"Max Win: {c['max_win']} | "
-                f"RTP: {c['rtp']} | Pulse: {c['pulse']}"),
+                f"Max Win: {c['max_win'] or 'N/A'} | "
+                f"RTP: {c['rtp'] or 'N/A'} | Score: {c['score']}"),
         })
         seen.add(c["link"])
         print(f"discovery: queued {c['title']}", flush=True)
