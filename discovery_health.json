@@ -1,0 +1,14 @@
+{
+  "consecutive_failures": 1,
+  "alerted": false,
+  "last_error": "held 6 slot(s) with incomplete data",
+  "last_failure_utc": "2026-12-29T02:18:51.851407+00:00",
+  "held_slots": [
+    "Horns of Prosperity",
+    "Soft Paws, Sharp Blades",
+    "Midnight Heist",
+    "Crowlings Clusters",
+    "Massive Gold X-Boost",
+    "Shockwave CashZorb"
+  ]
+}
