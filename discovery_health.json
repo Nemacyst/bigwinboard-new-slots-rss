@@ -1,20 +1,20 @@
 {
-  "consecutive_failures": 3,
-  "alerted": false,
+  "consecutive_failures": 4,
+  "alerted": true,
   "last_error": "held 12 slot(s) with incomplete data",
-  "last_failure_utc": "2026-12-29T17:52:44.958631+00:00",
+  "last_failure_utc": "2026-12-29T23:25:59.372326+00:00",
   "held_slots": [
-    "Slither",
-    "Spooked",
-    "Hell\u2019s Degens",
-    "Charged Up",
-    "Bean Fiend",
-    "Lokis New Vault",
-    "Horns of Prosperity",
-    "Soft Paws, Sharp Blades",
-    "Midnight Heist",
-    "Crowlings Clusters",
-    "Massive Gold X-Boost",
-    "Shockwave CashZorb"
+    "Lucky Ling: Golden Treasures",
+    "Ground Control to Major Win",
+    "Pension Punks",
+    "Hardhat Redemption",
+    "Everwynn",
+    "Hell From Above",
+    "Lava Lord",
+    "Fury Origin Dragons Unleashed",
+    "Crownling Clusters Power Play",
+    "Mahjong Doubles",
+    "Hyper Strike Power 10000x",
+    "Slow Motion Hero"
   ]
 }
