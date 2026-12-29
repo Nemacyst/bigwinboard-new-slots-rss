@@ -368,12 +368,19 @@ def _fetch_review_stats(link):
             r"<(script|style)[^>]*>.*?</\1>", " ", resp.text,
             flags=_re.S | _re.I))
         text = _re.sub(r"\s+", " ", text)
-        rtp_m = _re.search(r"\bRTP\s+(\d+(?:\.\d+)?%|N/A)", text)
+        # Labels are title case in the HTML ("Max win", verified
+        # 29 Dec 2026 on the held slots' review pages); the uppercase
+        # rendering is CSS only, so match case-insensitively. The
+        # negative lookahead keeps "Max win chance" from matching.
+        rtp_m = _re.search(r"\bRTP\s+(\d+(?:\.\d+)?%|N/A)", text, _re.I)
         max_m = _re.search(
-            r"\bMAX WIN\s+(?!CHANCE)([\d,]+x|N/A)", text)
-        return (max_m.group(1) if max_m else None,
-                rtp_m.group(1) if rtp_m else None,
-                bool(max_m and rtp_m))
+            r"\bMAX WIN\s+(?!CHANCE)([\d,]+(?:\.\d+)?x|N/A)", text, _re.I)
+        def _norm(m):
+            if not m:
+                return None
+            value = m.group(1)
+            return "N/A" if value.upper() == "N/A" else value
+        return (_norm(max_m), _norm(rtp_m), bool(max_m and rtp_m))
     except Exception as e:
         print("review fetch error:", e, flush=True)
         return None, None, False
