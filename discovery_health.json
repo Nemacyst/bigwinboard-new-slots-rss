@@ -1,8 +1,8 @@
 {
-  "consecutive_failures": 1,
+  "consecutive_failures": 2,
   "alerted": false,
   "last_error": "held 6 slot(s) with incomplete data",
-  "last_failure_utc": "2026-12-29T02:18:51.851407+00:00",
+  "last_failure_utc": "2026-12-29T09:56:49.059123+00:00",
   "held_slots": [
     "Horns of Prosperity",
     "Soft Paws, Sharp Blades",
