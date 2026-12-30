@@ -648,12 +648,12 @@ def discover_new_slots(queue):
             "image": c["image"],
             # Provider steht schon im Titel; kurze Zeile, damit die
             # Discord-Kachel schmal bleibt (wie Jingle King Jackpot).
-            # Pulse gibt es auf BigWinBoard nicht mehr (seit ~27.12.2026),
-            # stattdessen der Critic Score aus der Karte.
+            # Pulse gibt es auf BigWinBoard nicht mehr (seit ~27.12.2026);
+            # Denis will auch keinen Score in der Zeile (31.12.2026).
             "description": (
                 f"{_release_text(c['date_text'])} | "
                 f"Max Win: {c['max_win'] or 'N/A'} | "
-                f"RTP: {c['rtp'] or 'N/A'} | Score: {c['score']}"),
+                f"RTP: {c['rtp'] or 'N/A'}"),
         })
         seen.add(c["link"])
         print(f"discovery: queued {c['title']}", flush=True)
