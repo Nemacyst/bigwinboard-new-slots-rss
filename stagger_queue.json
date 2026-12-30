@@ -529,15 +529,16 @@
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/12/slow-motion-hero-featured-hGK8hp.webp",
       "description": "30 Dec 2026 | Max Win: 12,000x | RTP: 96.32% | Score: N/A",
       "committed_at_utc": "2026-12-30T23:05:02+00:00"
-    }
-  ],
-  "remaining": [
+    },
     {
       "title": "Hardhat Redemption (Bullshark Games)",
       "link": "https://www.bigwinboard.com/hardhat-redemption-bullshark-games-slot-review-demo/",
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/12/hardhat-redemption-featured-Z5aKWz.webp",
-      "description": "30 Dec 2026 | Max Win: 10,000x | RTP: 96.36% | Score: N/A"
-    },
+      "description": "30 Dec 2026 | Max Win: 10,000x | RTP: 96.36% | Score: N/A",
+      "committed_at_utc": "2026-12-30T23:30:02+00:00"
+    }
+  ],
+  "remaining": [
     {
       "title": "Hell From Above (Foxhound Games)",
       "link": "https://www.bigwinboard.com/hell-from-above-foxhound-games-slot-review-demo/",
@@ -546,5 +547,5 @@
     }
   ],
   "interval_seconds": 1500,
-  "last_posted_at_utc": "2026-12-30T23:05:02+00:00"
+  "last_posted_at_utc": "2026-12-30T23:30:02+00:00"
 }
