@@ -480,15 +480,16 @@
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/12/pension-punks-featured-hDAUre.webp",
       "description": "30 Dec 2026 | Max Win: 12,500x | RTP: 96.24% | Score: N/A",
       "committed_at_utc": "2026-12-30T20:10:02+00:00"
-    }
-  ],
-  "remaining": [
+    },
     {
       "title": "Everwynn (Jinx Gaming)",
       "link": "https://www.bigwinboard.com/everwynn-jinx-gaming-slot-review-demo/",
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/04/jinx-gaming-slots.gif",
-      "description": "30 Dec 2026 | Max Win: 10,000x | RTP: 96.34% | Score: N/A"
-    },
+      "description": "30 Dec 2026 | Max Win: 10,000x | RTP: 96.34% | Score: N/A",
+      "committed_at_utc": "2026-12-30T20:35:02+00:00"
+    }
+  ],
+  "remaining": [
     {
       "title": "Lava Lord (GoodTimes Studios)",
       "link": "https://www.bigwinboard.com/lava-lord-goodtimes-studios-slot-review-demo/",
@@ -539,5 +540,5 @@
     }
   ],
   "interval_seconds": 1500,
-  "last_posted_at_utc": "2026-12-30T20:10:02+00:00"
+  "last_posted_at_utc": "2026-12-30T20:35:02+00:00"
 }

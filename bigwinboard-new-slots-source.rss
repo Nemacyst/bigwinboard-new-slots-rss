@@ -5,8 +5,17 @@
     <link>https://www.bigwinboard.com/new-slots/</link>
     <description>RSS feed for Bigwinboard new slots - always the newest 15 slots</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 20:10:02 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 20:35:02 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/bigwinboard-new-slots-source.rss" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Everwynn (Jinx Gaming)</title>
+      <link>https://www.bigwinboard.com/everwynn-jinx-gaming-slot-review-demo/</link>
+      <guid>https://www.bigwinboard.com/everwynn-jinx-gaming-slot-review-demo/</guid>
+      <pubDate>Wed, 30 Dec 2026 20:35:02 +0000</pubDate>
+      <description>30 Dec 2026 | Max Win: 10,000x | RTP: 96.34% | Score: N/A</description>
+      <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/04/jinx-gaming-slots.gif" type="image/jpeg" />
+      <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/04/jinx-gaming-slots.gif" type="image/jpeg" medium="image" />
+    </item>
     <item>
       <title>Pension Punks (Edamame Studios)</title>
       <link>https://www.bigwinboard.com/pension-punks-edamame-studios-slot-review-demo/</link>
@@ -132,15 +141,6 @@
       <description>22 Dec 2026 | Max Win: 10,000x | RTP: 96.00% | Pulse: —</description>
       <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/12/get-the-diamond-thumb-800x450-1.jpg" type="image/jpeg" />
       <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/12/get-the-diamond-thumb-800x450-1.jpg" type="image/jpeg" medium="image" />
-    </item>
-    <item>
-      <title>Super Psycho Joker Hold &amp; Win 3×3 (Hip Durian Games)</title>
-      <link>https://www.bigwinboard.com/super-psycho-joker-hold-win-3x3-hip-durian-games-slot-review/</link>
-      <guid>https://www.bigwinboard.com/super-psycho-joker-hold-win-3x3-hip-durian-games-slot-review/</guid>
-      <pubDate>Thu, 24 Dec 2026 16:21:43 +0000</pubDate>
-      <description>21 Dec 2026 | Max Win: 1,000x | RTP: 96.00% | Pulse: —</description>
-      <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/12/super-psycho-joker-thumb-800x450-1.jpg" type="image/jpeg" />
-      <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/12/super-psycho-joker-thumb-800x450-1.jpg" type="image/jpeg" medium="image" />
     </item>
   </channel>
 </rss>
