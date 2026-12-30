@@ -5,8 +5,17 @@
     <link>https://www.bigwinboard.com/new-slots/</link>
     <description>RSS feed for Bigwinboard new slots - always the newest 15 slots</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 21:00:02 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 21:25:02 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/bigwinboard-new-slots-source.rss" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Fury Origin Dragons Unleashed (Hacksaw Gaming)</title>
+      <link>https://www.bigwinboard.com/fury-origin-dragons-unleashed-trusty-gaming-slot-review/</link>
+      <guid>https://www.bigwinboard.com/fury-origin-dragons-unleashed-trusty-gaming-slot-review/</guid>
+      <pubDate>Wed, 30 Dec 2026 21:25:02 +0000</pubDate>
+      <description>30 Dec 2026 | Max Win: 5,000x | RTP: 96.30% | Score: 4</description>
+      <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/fury-origin-dragons-unleashed-trusty-gaming-slot-review.jpg" type="image/jpeg" length="34709" />
+      <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/fury-origin-dragons-unleashed-trusty-gaming-slot-review.jpg" type="image/jpeg" medium="image" />
+    </item>
     <item>
       <title>Lava Lord (GoodTimes Studios)</title>
       <link>https://www.bigwinboard.com/lava-lord-goodtimes-studios-slot-review-demo/</link>
@@ -132,15 +141,6 @@
       <description>26 Dec 2026 | Max Win: 5,000x | RTP: N/A | Pulse: 88</description>
       <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/fat-sacks-backseat-gaming-slot-review-demo.jpg" type="image/jpeg" length="31560" />
       <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/fat-sacks-backseat-gaming-slot-review-demo.jpg" type="image/jpeg" medium="image" />
-    </item>
-    <item>
-      <title>Elite Christmas Coin (PoggiPlay)</title>
-      <link>https://www.bigwinboard.com/elite-christmas-coin-poggiplay-slot-review-demo/</link>
-      <guid>https://www.bigwinboard.com/elite-christmas-coin-poggiplay-slot-review-demo/</guid>
-      <pubDate>Sat, 26 Dec 2026 01:38:12 +0000</pubDate>
-      <description>25 Dec 2026 | Max Win: 5,000x | RTP: 96.25% | Pulse: —</description>
-      <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/elite-christmas-coin-poggiplay-slot-review-demo.jpg" type="image/jpeg" length="41337" />
-      <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/elite-christmas-coin-poggiplay-slot-review-demo.jpg" type="image/jpeg" medium="image" />
     </item>
   </channel>
 </rss>
