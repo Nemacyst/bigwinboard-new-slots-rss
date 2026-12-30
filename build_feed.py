@@ -350,40 +350,95 @@ def _parse_cards(page_html):
     return cards
 
 
+_last_review_status = None
+
+
+def _parse_review_stats(page_html):
+    """Extract (max_win, rtp) from review-page HTML, or (None, None).
+
+    Tags are replaced with a space, not removed: if label and value sit
+    in adjacent elements without whitespace between them
+    ("<span>RTP</span><strong>96.37%</strong>"), removing the tags would
+    glue them into "RTP96.37%" and no label pattern would match. After
+    the 29 Dec 2026 case fix every new slot was still held (the same
+    six on the next run, then twelve), so the extraction must not
+    depend on whitespace existing between label and value.
+    """
+    text = _re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", page_html,
+                   flags=_re.S | _re.I)
+    text = _html.unescape(_re.sub(r"<[^>]+>", " ", text))
+    text = _re.sub(r"\s+", " ", text)
+    # Labels are title case in the HTML ("Max win", verified
+    # 29 Dec 2026 on the held slots' review pages); the uppercase
+    # rendering is CSS only, so match case-insensitively. An optional
+    # colon between label and value is allowed. The negative lookahead
+    # keeps "Max win chance" from matching.
+    rtp_m = _re.search(
+        r"\bRTP\s*:?\s*(\d+(?:\.\d+)?\s*%|N/A)", text, _re.I)
+    max_m = _re.search(
+        r"\bMAX WIN\s*:?\s*(?!CHANCE\b)([\d,]+(?:\.\d+)?\s*x|N/A)",
+        text, _re.I)
+
+    def _norm(m):
+        if not m:
+            return None
+        value = _re.sub(r"\s+", "", m.group(1))
+        return "N/A" if value.upper() == "N/A" else value
+
+    return _norm(max_m), _norm(rtp_m)
+
+
 def _fetch_review_stats(link):
     """Max win / RTP from the review page's Game overview box.
 
     Label-based on the stripped text (first RTP / MAX WIN occurrence is
     the info box near the top). Returns (max_win, rtp, ok): ok is True
     only if the page loaded and both labels were found (a genuine "N/A"
-    value from BigWinBoard still counts as ok).
+    value from BigWinBoard still counts as ok). The HTTP status (or
+    error) of the last fetch is kept in _last_review_status so the
+    health file can say why a slot was held.
     """
+    global _last_review_status
+    statuses = []
     try:
         resp = requests.get(link, headers=_BROWSER_HEADERS, timeout=30)
         print(f"review fetch {link} -> {resp.status_code} "
               f"({len(resp.content)} bytes)", flush=True)
-        if resp.status_code != 200:
-            return None, None, False
-        text = _clean(_re.sub(
-            r"<(script|style)[^>]*>.*?</\1>", " ", resp.text,
-            flags=_re.S | _re.I))
-        text = _re.sub(r"\s+", " ", text)
-        # Labels are title case in the HTML ("Max win", verified
-        # 29 Dec 2026 on the held slots' review pages); the uppercase
-        # rendering is CSS only, so match case-insensitively. The
-        # negative lookahead keeps "Max win chance" from matching.
-        rtp_m = _re.search(r"\bRTP\s+(\d+(?:\.\d+)?%|N/A)", text, _re.I)
-        max_m = _re.search(
-            r"\bMAX WIN\s+(?!CHANCE)([\d,]+(?:\.\d+)?x|N/A)", text, _re.I)
-        def _norm(m):
-            if not m:
-                return None
-            value = m.group(1)
-            return "N/A" if value.upper() == "N/A" else value
-        return (_norm(max_m), _norm(rtp_m), bool(max_m and rtp_m))
+        statuses.append(f"html {resp.status_code}")
+        if resp.status_code == 200:
+            max_win, rtp = _parse_review_stats(resp.text)
+            if max_win and rtp:
+                _last_review_status = "; ".join(statuses)
+                return max_win, rtp, True
     except Exception as e:
         print("review fetch error:", e, flush=True)
-        return None, None, False
+        statuses.append(f"html error: {e}")
+    # Fallback: the WordPress JSON API. The card list already comes
+    # from wp-json (pages endpoint), so that route is reachable from
+    # the workflow runner even when Cloudflare challenges the review
+    # HTML (403 "Just a moment..." seen 30 Dec 2026). The posts
+    # endpoint was anonymous-blocked (401) on 15 Dec 2026, so this may
+    # not help; the status is recorded either way.
+    slug = urlparse(link).path.strip("/").split("/")[-1]
+    if slug:
+        api_url = ("https://www.bigwinboard.com/wp-json/wp/v2/posts"
+                   f"?slug={slug}")
+        try:
+            resp = requests.get(api_url, headers=_BROWSER_HEADERS,
+                                timeout=30)
+            print(f"review wp-json fetch {slug} -> {resp.status_code} "
+                  f"({len(resp.content)} bytes)", flush=True)
+            statuses.append(f"wp-json {resp.status_code}")
+            if resp.status_code == 200:
+                max_win, rtp = _parse_review_stats(resp.text)
+                if max_win and rtp:
+                    _last_review_status = "; ".join(statuses)
+                    return max_win, rtp, True
+        except Exception as e:
+            print("review wp-json fetch error:", e, flush=True)
+            statuses.append(f"wp-json error: {e}")
+    _last_review_status = "; ".join(statuses)
+    return None, None, False
 
 
 def _release_text(date_text):
@@ -477,6 +532,17 @@ def _record_discovery_failure(error, held):
     global _alert_pending
     health = _load_health()
     if health.get("alerted"):
+        # Already alerted once; do not fail the workflow again. Still
+        # refresh the health file when the held set or the reason
+        # changes, so the daily check sees the current state instead
+        # of the stale list from the first alert.
+        if health.get("held_slots") != held or \
+                health.get("last_error") != error:
+            health["last_error"] = error
+            health["last_failure_utc"] = \
+                datetime.now(timezone.utc).isoformat()
+            health["held_slots"] = held
+            _save_health(health)
         print(f"discovery health: still failing ({error}); "
               "already alerted, holding slots", flush=True)
         return
@@ -547,6 +613,7 @@ def discover_new_slots(queue):
         return 0
     fresh = list(reversed(fresh[:12]))  # oldest first
     held = []
+    held_reasons = []
     ready = []
     for c in fresh:
         problems = _card_problems(c)
@@ -555,16 +622,20 @@ def discover_new_slots(queue):
             c["max_win"] = c["max_win"] or max_win
             c["rtp"] = c["rtp"] or rtp
             if not stats_ok:
-                problems.append("review Max Win/RTP labels not found")
+                problems.append(
+                    "review Max Win/RTP not found "
+                    f"(fetch status: {_last_review_status})")
         if problems:
             held.append(c["title"])
+            held_reasons.append("; ".join(problems))
             print(f"discovery: holding {c['title']} "
                   f"({'; '.join(problems)})", flush=True)
         else:
             ready.append(c)
     if held:
         _record_discovery_failure(
-            f"held {len(held)} slot(s) with incomplete data", held)
+            f"held {len(held)} slot(s) with incomplete data "
+            f"({held_reasons[0]})", held)
     else:
         _record_discovery_success()
     fresh = ready
