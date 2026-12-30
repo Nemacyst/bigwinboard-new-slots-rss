@@ -5,8 +5,17 @@
     <link>https://www.bigwinboard.com/new-slots/</link>
     <description>RSS feed for Bigwinboard new slots - always the newest 15 slots</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 22:40:02 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 23:05:02 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/bigwinboard-new-slots-source.rss" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Slow Motion Hero (Bullshark Games)</title>
+      <link>https://www.bigwinboard.com/slow-motion-hero-bullshark-games-slot-review-demo/</link>
+      <guid>https://www.bigwinboard.com/slow-motion-hero-bullshark-games-slot-review-demo/</guid>
+      <pubDate>Wed, 30 Dec 2026 23:05:02 +0000</pubDate>
+      <description>30 Dec 2026 | Max Win: 12,000x | RTP: 96.32% | Score: N/A</description>
+      <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/slow-motion-hero-bullshark-games-slot-review-demo.jpg" type="image/jpeg" length="36402" />
+      <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/slow-motion-hero-bullshark-games-slot-review-demo.jpg" type="image/jpeg" medium="image" />
+    </item>
     <item>
       <title>Hyper Strike Power 10000x (Gameburger Studios)</title>
       <link>https://www.bigwinboard.com/hyper-strike-power-10000x-gameburger-studios-slot-review-demo/</link>
@@ -132,15 +141,6 @@
       <description>N/A | Max Win: N/A | RTP: N/A | Pulse: N/A</description>
       <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/pharaohs-curse-paperclip-gaming-slot-review-demo.jpg" type="image/jpeg" length="28022" />
       <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/pharaohs-curse-paperclip-gaming-slot-review-demo.jpg" type="image/jpeg" medium="image" />
-    </item>
-    <item>
-      <title>Max Ways (N/A)</title>
-      <link>https://www.bigwinboard.com/max-ways-colorful-play-slot-review-demo/</link>
-      <guid>https://www.bigwinboard.com/max-ways-colorful-play-slot-review-demo/</guid>
-      <pubDate>Sun, 27 Dec 2026 02:51:43 +0000</pubDate>
-      <description>N/A | Max Win: N/A | RTP: N/A | Pulse: N/A</description>
-      <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/max-ways-colorful-play-slot-review-demo.jpg" type="image/jpeg" length="30145" />
-      <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/max-ways-colorful-play-slot-review-demo.jpg" type="image/jpeg" medium="image" />
     </item>
   </channel>
 </rss>
