@@ -1,7 +1,7 @@
 {
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "alerted": false,
-  "last_error": null,
-  "last_failure_utc": null,
+  "last_error": "no slot cards parsed (fetch blocked or markup changed)",
+  "last_failure_utc": "2026-12-30T23:55:21.706156+00:00",
   "held_slots": []
 }
