@@ -459,15 +459,16 @@
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/12/kong-it-up-large-football-featured-VVNRVG.webp",
       "description": "N/A | Max Win: N/A | RTP: N/A | Pulse: N/A",
       "committed_at_utc": "2026-12-28T08:47:27+00:00"
-    }
-  ],
-  "remaining": [
+    },
     {
       "title": "Lucky Ling: Golden Treasures (Hacksaw Gaming)",
       "link": "https://www.bigwinboard.com/lucky-ling-golden-treasures-hacksaw-gaming-slot-review-demo/",
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/10/Lucky-Lings-Golden-Treasure-slot-feat.jpg",
-      "description": "30 Dec 2026 | Max Win: 2,500x | RTP: 96.30% | Score: 4"
-    },
+      "description": "30 Dec 2026 | Max Win: 2,500x | RTP: 96.30% | Score: 4",
+      "committed_at_utc": "2026-12-30T19:20:02+00:00"
+    }
+  ],
+  "remaining": [
     {
       "title": "Ground Control to Major Win (GoodTimes Studios)",
       "link": "https://www.bigwinboard.com/ground-control-to-major-win-goodtimes-studios-slot-review-demo/",
@@ -536,5 +537,5 @@
     }
   ],
   "interval_seconds": 1500,
-  "last_posted_at_utc": "2026-12-28T08:47:27+00:00"
+  "last_posted_at_utc": "2026-12-30T19:20:02+00:00"
 }
