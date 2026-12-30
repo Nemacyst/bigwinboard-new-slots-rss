@@ -466,15 +466,16 @@
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/10/Lucky-Lings-Golden-Treasure-slot-feat.jpg",
       "description": "30 Dec 2026 | Max Win: 2,500x | RTP: 96.30% | Score: 4",
       "committed_at_utc": "2026-12-30T19:20:02+00:00"
-    }
-  ],
-  "remaining": [
+    },
     {
       "title": "Ground Control to Major Win (GoodTimes Studios)",
       "link": "https://www.bigwinboard.com/ground-control-to-major-win-goodtimes-studios-slot-review-demo/",
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/12/ground-control-to-major-win-featured-t2SHbI.webp",
-      "description": "30 Dec 2026 | Max Win: 10,000x | RTP: 96.29% | Score: N/A"
-    },
+      "description": "30 Dec 2026 | Max Win: 10,000x | RTP: 96.29% | Score: N/A",
+      "committed_at_utc": "2026-12-30T19:45:02+00:00"
+    }
+  ],
+  "remaining": [
     {
       "title": "Pension Punks (Edamame Studios)",
       "link": "https://www.bigwinboard.com/pension-punks-edamame-studios-slot-review-demo/",
@@ -537,5 +538,5 @@
     }
   ],
   "interval_seconds": 1500,
-  "last_posted_at_utc": "2026-12-30T19:20:02+00:00"
+  "last_posted_at_utc": "2026-12-30T19:45:02+00:00"
 }
