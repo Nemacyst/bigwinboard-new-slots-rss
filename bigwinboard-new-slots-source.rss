@@ -5,8 +5,17 @@
     <link>https://www.bigwinboard.com/new-slots/</link>
     <description>RSS feed for Bigwinboard new slots - always the newest 15 slots</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 20:35:02 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 21:00:02 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/bigwinboard-new-slots-source.rss" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Lava Lord (GoodTimes Studios)</title>
+      <link>https://www.bigwinboard.com/lava-lord-goodtimes-studios-slot-review-demo/</link>
+      <guid>https://www.bigwinboard.com/lava-lord-goodtimes-studios-slot-review-demo/</guid>
+      <pubDate>Wed, 30 Dec 2026 21:00:02 +0000</pubDate>
+      <description>30 Dec 2026 | Max Win: 15,000x | RTP: 96.29% | Score: N/A</description>
+      <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/12/game-featured-f7oQR7.webp" type="image/webp" />
+      <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/12/game-featured-f7oQR7.webp" type="image/webp" medium="image" />
+    </item>
     <item>
       <title>Everwynn (Jinx Gaming)</title>
       <link>https://www.bigwinboard.com/everwynn-jinx-gaming-slot-review-demo/</link>
@@ -132,15 +141,6 @@
       <description>25 Dec 2026 | Max Win: 5,000x | RTP: 96.25% | Pulse: —</description>
       <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/12/elite-christmas-coin-featured-Jlxl2j.webp" type="image/webp" />
       <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/12/elite-christmas-coin-featured-Jlxl2j.webp" type="image/webp" medium="image" />
-    </item>
-    <item>
-      <title>Get The Diamond! (Hip Durian Games)</title>
-      <link>https://www.bigwinboard.com/get-the-diamond-hip-durian-games-slot-review/</link>
-      <guid>https://www.bigwinboard.com/get-the-diamond-hip-durian-games-slot-review/</guid>
-      <pubDate>Thu, 24 Dec 2026 16:46:43 +0000</pubDate>
-      <description>22 Dec 2026 | Max Win: 10,000x | RTP: 96.00% | Pulse: —</description>
-      <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/12/get-the-diamond-thumb-800x450-1.jpg" type="image/jpeg" />
-      <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/12/get-the-diamond-thumb-800x450-1.jpg" type="image/jpeg" medium="image" />
     </item>
   </channel>
 </rss>
