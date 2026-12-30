@@ -1,20 +1,7 @@
 {
-  "consecutive_failures": 4,
-  "alerted": true,
-  "last_error": "held 12 slot(s) with incomplete data",
-  "last_failure_utc": "2026-12-29T23:25:59.372326+00:00",
-  "held_slots": [
-    "Lucky Ling: Golden Treasures",
-    "Ground Control to Major Win",
-    "Pension Punks",
-    "Hardhat Redemption",
-    "Everwynn",
-    "Hell From Above",
-    "Lava Lord",
-    "Fury Origin Dragons Unleashed",
-    "Crownling Clusters Power Play",
-    "Mahjong Doubles",
-    "Hyper Strike Power 10000x",
-    "Slow Motion Hero"
-  ]
+  "consecutive_failures": 0,
+  "alerted": false,
+  "last_error": null,
+  "last_failure_utc": null,
+  "held_slots": []
 }
