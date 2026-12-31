@@ -5,8 +5,17 @@
     <link>https://www.bigwinboard.com/new-slots/</link>
     <description>RSS feed for Bigwinboard new slots - always the newest 15 slots</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 06:10:24 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 06:35:24 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/bigwinboard-new-slots-source.rss" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Shockwave CashZorb (Northern Lights Gaming)</title>
+      <link>https://www.bigwinboard.com/shockwave-cashzorb-northern-lights-gaming-slot-review-demo/</link>
+      <guid>https://www.bigwinboard.com/shockwave-cashzorb-northern-lights-gaming-slot-review-demo/</guid>
+      <pubDate>Thu, 31 Dec 2026 06:35:24 +0000</pubDate>
+      <description>29 Dec 2026 | Max Win: 8,000x | RTP: 96.05%</description>
+      <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/12/shockwave-cashzorb-featured-Nv1X00.webp" type="image/webp" />
+      <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/12/shockwave-cashzorb-featured-Nv1X00.webp" type="image/webp" medium="image" />
+    </item>
     <item>
       <title>Massive Gold X-Boost (Snowborn Games)</title>
       <link>https://www.bigwinboard.com/massive-gold-x-boost-snowborn-games-slot-review-demo/</link>
@@ -132,15 +141,6 @@
       <description>30 Dec 2026 | Max Win: 10,000x | RTP: 96.34% | Score: N/A</description>
       <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/04/jinx-gaming-slots.gif" type="image/jpeg" />
       <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/04/jinx-gaming-slots.gif" type="image/jpeg" medium="image" />
-    </item>
-    <item>
-      <title>Pension Punks (Edamame Studios)</title>
-      <link>https://www.bigwinboard.com/pension-punks-edamame-studios-slot-review-demo/</link>
-      <guid>https://www.bigwinboard.com/pension-punks-edamame-studios-slot-review-demo/</guid>
-      <pubDate>Wed, 30 Dec 2026 20:10:02 +0000</pubDate>
-      <description>30 Dec 2026 | Max Win: 12,500x | RTP: 96.24% | Score: N/A</description>
-      <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/12/pension-punks-featured-hDAUre.webp" type="image/webp" />
-      <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/12/pension-punks-featured-hDAUre.webp" type="image/webp" medium="image" />
     </item>
   </channel>
 </rss>

@@ -5,8 +5,17 @@
     <link>https://www.bigwinboard.com/new-slots/</link>
     <description>RSS feed for Bigwinboard new slots - always the newest 15 slots</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 06:10:24 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 06:35:24 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/bigwinboard-new-slots-source.rss" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Shockwave CashZorb (Northern Lights Gaming)</title>
+      <link>https://www.bigwinboard.com/shockwave-cashzorb-northern-lights-gaming-slot-review-demo/</link>
+      <guid>https://www.bigwinboard.com/shockwave-cashzorb-northern-lights-gaming-slot-review-demo/</guid>
+      <pubDate>Thu, 31 Dec 2026 06:35:24 +0000</pubDate>
+      <description>29 Dec 2026 | Max Win: 8,000x | RTP: 96.05%</description>
+      <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/shockwave-cashzorb-northern-lights-gaming-slot-review-demo.jpg" type="image/jpeg" length="29121" />
+      <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/shockwave-cashzorb-northern-lights-gaming-slot-review-demo.jpg" type="image/jpeg" medium="image" />
+    </item>
     <item>
       <title>Massive Gold X-Boost (Snowborn Games)</title>
       <link>https://www.bigwinboard.com/massive-gold-x-boost-snowborn-games-slot-review-demo/</link>
@@ -132,15 +141,6 @@
       <description>30 Dec 2026 | Max Win: 10,000x | RTP: 96.34% | Score: N/A</description>
       <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/everwynn-jinx-gaming-slot-review-demo.jpg" type="image/jpeg" length="14006" />
       <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/everwynn-jinx-gaming-slot-review-demo.jpg" type="image/jpeg" medium="image" />
-    </item>
-    <item>
-      <title>Pension Punks (Edamame Studios)</title>
-      <link>https://www.bigwinboard.com/pension-punks-edamame-studios-slot-review-demo/</link>
-      <guid>https://www.bigwinboard.com/pension-punks-edamame-studios-slot-review-demo/</guid>
-      <pubDate>Wed, 30 Dec 2026 20:10:02 +0000</pubDate>
-      <description>30 Dec 2026 | Max Win: 12,500x | RTP: 96.24% | Score: N/A</description>
-      <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/pension-punks-edamame-studios-slot-review-demo.jpg" type="image/jpeg" length="40677" />
-      <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/pension-punks-edamame-studios-slot-review-demo.jpg" type="image/jpeg" medium="image" />
     </item>
   </channel>
 </rss>

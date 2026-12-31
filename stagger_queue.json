@@ -578,16 +578,16 @@
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/12/massive-gold-x-boost-featured-hgb8pe.webp",
       "description": "29 Dec 2026 | Max Win: N/A | RTP: 96%",
       "committed_at_utc": "2026-12-31T06:10:24+00:00"
-    }
-  ],
-  "remaining": [
+    },
     {
       "title": "Shockwave CashZorb (Northern Lights Gaming)",
       "link": "https://www.bigwinboard.com/shockwave-cashzorb-northern-lights-gaming-slot-review-demo/",
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/12/shockwave-cashzorb-featured-Nv1X00.webp",
-      "description": "29 Dec 2026 | Max Win: 8,000x | RTP: 96.05%"
+      "description": "29 Dec 2026 | Max Win: 8,000x | RTP: 96.05%",
+      "committed_at_utc": "2026-12-31T06:35:24+00:00"
     }
   ],
+  "remaining": [],
   "interval_seconds": 1500,
-  "last_posted_at_utc": "2026-12-31T06:10:24+00:00"
+  "last_posted_at_utc": "2026-12-31T06:35:24+00:00"
 }
