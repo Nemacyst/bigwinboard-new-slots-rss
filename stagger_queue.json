@@ -564,15 +564,16 @@
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/12/game-featured-f7oQR7.webp",
       "description": "29 Dec 2026 | Max Win: 10,000x | RTP: 96.3%",
       "committed_at_utc": "2026-12-31T05:20:24+00:00"
-    }
-  ],
-  "remaining": [
+    },
     {
       "title": "Crowlings Clusters (Trusty Gaming)",
       "link": "https://www.bigwinboard.com/crowlings-clusters-trusty-gaming-slot-review-demo/",
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/12/game-featured-f7oQR7.webp",
-      "description": "29 Dec 2026 | Max Win: 50,000x | RTP: 96.38%"
-    },
+      "description": "29 Dec 2026 | Max Win: 50,000x | RTP: 96.38%",
+      "committed_at_utc": "2026-12-31T05:45:24+00:00"
+    }
+  ],
+  "remaining": [
     {
       "title": "Massive Gold X-Boost (Snowborn Games)",
       "link": "https://www.bigwinboard.com/massive-gold-x-boost-snowborn-games-slot-review-demo/",
@@ -587,5 +588,5 @@
     }
   ],
   "interval_seconds": 1500,
-  "last_posted_at_utc": "2026-12-31T05:20:24+00:00"
+  "last_posted_at_utc": "2026-12-31T05:45:24+00:00"
 }
