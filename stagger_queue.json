@@ -487,15 +487,16 @@
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/04/jinx-gaming-slots.gif",
       "description": "30 Dec 2026 | Max Win: 10,000x | RTP: 96.34% | Score: N/A",
       "committed_at_utc": "2026-12-31T00:45:24+00:00"
-    }
-  ],
-  "remaining": [
+    },
     {
       "title": "Lava Lord (GoodTimes Studios)",
       "link": "https://www.bigwinboard.com/lava-lord-goodtimes-studios-slot-review-demo/",
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/12/game-featured-f7oQR7.webp",
-      "description": "30 Dec 2026 | Max Win: 15,000x | RTP: 96.29% | Score: N/A"
-    },
+      "description": "30 Dec 2026 | Max Win: 15,000x | RTP: 96.29% | Score: N/A",
+      "committed_at_utc": "2026-12-31T01:10:24+00:00"
+    }
+  ],
+  "remaining": [
     {
       "title": "Fury Origin Dragons Unleashed (Hacksaw Gaming)",
       "link": "https://www.bigwinboard.com/fury-origin-dragons-unleashed-trusty-gaming-slot-review/",
@@ -540,5 +541,5 @@
     }
   ],
   "interval_seconds": 1500,
-  "last_posted_at_utc": "2026-12-31T00:45:24+00:00"
+  "last_posted_at_utc": "2026-12-31T01:10:24+00:00"
 }
