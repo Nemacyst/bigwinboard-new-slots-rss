@@ -508,15 +508,16 @@
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/12/crownling-clusters-power-play-featured-GQNkHT.webp",
       "description": "30 Dec 2026 | Max Win: 50,000x | RTP: 96.38% | Score: N/A",
       "committed_at_utc": "2026-12-31T02:00:24+00:00"
-    }
-  ],
-  "remaining": [
+    },
     {
       "title": "Mahjong Doubles (Backseat Gaming)",
       "link": "https://www.bigwinboard.com/mahjong-doubles-backseat-gaming-slot-review-demo/",
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/12/mahjong-doubles-featured-PZg2Ud.webp",
-      "description": "30 Dec 2026 | Max Win: 168,888x | RTP: N/A | Score: N/A"
-    },
+      "description": "30 Dec 2026 | Max Win: 168,888x | RTP: N/A | Score: N/A",
+      "committed_at_utc": "2026-12-31T02:25:24+00:00"
+    }
+  ],
+  "remaining": [
     {
       "title": "Hyper Strike Power 10000x (Gameburger Studios)",
       "link": "https://www.bigwinboard.com/hyper-strike-power-10000x-gameburger-studios-slot-review-demo/",
@@ -543,5 +544,5 @@
     }
   ],
   "interval_seconds": 1500,
-  "last_posted_at_utc": "2026-12-31T02:00:24+00:00"
+  "last_posted_at_utc": "2026-12-31T02:25:24+00:00"
 }
