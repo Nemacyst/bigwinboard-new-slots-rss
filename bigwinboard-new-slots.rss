@@ -5,8 +5,17 @@
     <link>https://www.bigwinboard.com/new-slots/</link>
     <description>RSS feed for Bigwinboard new slots - always the newest 15 slots</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 05:45:24 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 06:10:24 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/bigwinboard-new-slots-source.rss" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Massive Gold X-Boost (Snowborn Games)</title>
+      <link>https://www.bigwinboard.com/massive-gold-x-boost-snowborn-games-slot-review-demo/</link>
+      <guid>https://www.bigwinboard.com/massive-gold-x-boost-snowborn-games-slot-review-demo/</guid>
+      <pubDate>Thu, 31 Dec 2026 06:10:24 +0000</pubDate>
+      <description>29 Dec 2026 | Max Win: N/A | RTP: 96%</description>
+      <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/massive-gold-x-boost-snowborn-games-slot-review-demo.jpg" type="image/jpeg" length="23161" />
+      <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/massive-gold-x-boost-snowborn-games-slot-review-demo.jpg" type="image/jpeg" medium="image" />
+    </item>
     <item>
       <title>Crowlings Clusters (Trusty Gaming)</title>
       <link>https://www.bigwinboard.com/crowlings-clusters-trusty-gaming-slot-review-demo/</link>
@@ -132,15 +141,6 @@
       <description>30 Dec 2026 | Max Win: 12,500x | RTP: 96.24% | Score: N/A</description>
       <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/pension-punks-edamame-studios-slot-review-demo.jpg" type="image/jpeg" length="40677" />
       <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/pension-punks-edamame-studios-slot-review-demo.jpg" type="image/jpeg" medium="image" />
-    </item>
-    <item>
-      <title>Ground Control to Major Win (GoodTimes Studios)</title>
-      <link>https://www.bigwinboard.com/ground-control-to-major-win-goodtimes-studios-slot-review-demo/</link>
-      <guid>https://www.bigwinboard.com/ground-control-to-major-win-goodtimes-studios-slot-review-demo/</guid>
-      <pubDate>Wed, 30 Dec 2026 19:45:02 +0000</pubDate>
-      <description>30 Dec 2026 | Max Win: 10,000x | RTP: 96.29% | Score: N/A</description>
-      <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/ground-control-to-major-win-goodtimes-studios-slot-review-demo.jpg" type="image/jpeg" length="32383" />
-      <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/ground-control-to-major-win-goodtimes-studios-slot-review-demo.jpg" type="image/jpeg" medium="image" />
     </item>
   </channel>
 </rss>
