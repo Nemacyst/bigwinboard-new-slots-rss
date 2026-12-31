@@ -5,8 +5,17 @@
     <link>https://www.bigwinboard.com/new-slots/</link>
     <description>RSS feed for Bigwinboard new slots - always the newest 15 slots</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 04:55:24 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 05:20:24 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/bigwinboard-new-slots-source.rss" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Midnight Heist (Hacksaw Gaming)</title>
+      <link>https://www.bigwinboard.com/midnight-heist-nownow-gaming-slot-review-demo/</link>
+      <guid>https://www.bigwinboard.com/midnight-heist-nownow-gaming-slot-review-demo/</guid>
+      <pubDate>Thu, 31 Dec 2026 05:20:24 +0000</pubDate>
+      <description>29 Dec 2026 | Max Win: 10,000x | RTP: 96.3%</description>
+      <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/12/game-featured-f7oQR7.webp" type="image/webp" />
+      <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/12/game-featured-f7oQR7.webp" type="image/webp" medium="image" />
+    </item>
     <item>
       <title>Soft Paws, Sharp Blades (Trusty Gaming)</title>
       <link>https://www.bigwinboard.com/soft-paws-sharp-blades-trusty-gaming-slot-review-demo/</link>
@@ -132,15 +141,6 @@
       <description>30 Dec 2026 | Max Win: 2,500x | RTP: 96.30% | Score: 4</description>
       <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/10/Lucky-Lings-Golden-Treasure-slot-feat.jpg" type="image/jpeg" />
       <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/10/Lucky-Lings-Golden-Treasure-slot-feat.jpg" type="image/jpeg" medium="image" />
-    </item>
-    <item>
-      <title>Kong It Up! Large Football (N/A)</title>
-      <link>https://www.bigwinboard.com/kong-it-up-large-football-inspired-gaming-slot-review-demo/</link>
-      <guid>https://www.bigwinboard.com/kong-it-up-large-football-inspired-gaming-slot-review-demo/</guid>
-      <pubDate>Mon, 28 Dec 2026 08:47:27 +0000</pubDate>
-      <description>N/A | Max Win: N/A | RTP: N/A | Pulse: N/A</description>
-      <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/12/kong-it-up-large-football-featured-VVNRVG.webp" type="image/webp" />
-      <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/12/kong-it-up-large-football-featured-VVNRVG.webp" type="image/webp" medium="image" />
     </item>
   </channel>
 </rss>
