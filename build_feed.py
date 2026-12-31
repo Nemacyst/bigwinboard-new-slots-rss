@@ -197,6 +197,43 @@ def _commit_and_push(message):
     raise RuntimeError("git push failed after retries")
 
 
+def _another_run_active():
+    """True if an older workflow run is still active (added 31 Dec 2026).
+
+    A long stagger run (one slot every 25 min) overlaps the :10/:40
+    schedule; without this check parallel runs processed the same queue
+    and posted slots twice. The workflow file cannot be edited from
+    Muse (403), so the lock lives here: the oldest active run wins,
+    younger runs exit immediately. Fails open if the API is unreachable.
+    """
+    token = os.environ.get("GITHUB_TOKEN")
+    repo = os.environ.get("GITHUB_REPOSITORY")
+    run_id = os.environ.get("GITHUB_RUN_ID")
+    if not (token and repo and run_id):
+        return False
+    try:
+        resp = requests.get(
+            f"https://api.github.com/repos/{repo}/actions/runs",
+            params={"per_page": 10},
+            headers={"Authorization": f"Bearer {token}",
+                     "Accept": "application/vnd.github+json"},
+            timeout=20)
+        if resp.status_code != 200:
+            print(f"run lock check: API {resp.status_code}, proceeding",
+                  flush=True)
+            return False
+        for run in resp.json().get("workflow_runs", []):
+            if (run["id"] < int(run_id)
+                    and run["status"] in ("in_progress", "queued",
+                                          "waiting", "pending")):
+                print(f"run lock: older run {run['id']} is "
+                      f"{run['status']}, exiting", flush=True)
+                return True
+    except Exception as e:
+        print("run lock check error, proceeding:", e, flush=True)
+    return False
+
+
 def _add_slot_to_source(slot, now):
     tree = ET.parse(SOURCE_FILE)
     ch = tree.getroot().find("channel")
@@ -259,6 +296,12 @@ def process_queue(queue=None):
                 print(f"waiting {wait:.0f}s before next slot", flush=True)
                 time.sleep(wait)
         slot = queue["remaining"][0]
+        if slot["link"] in [s["link"] for s in queue.get("posted", [])]:
+            print(f"already posted, dropping duplicate {slot['title']}",
+                  flush=True)
+            queue["remaining"].pop(0)
+            _save_queue(queue)
+            continue
         now = datetime.now(timezone.utc).replace(microsecond=0)
         print(f"posting {slot['title']} at {now.isoformat()}", flush=True)
         _add_slot_to_source(slot, now)
@@ -663,6 +706,8 @@ def discover_new_slots(queue):
     return len(fresh)
 
 if __name__ == "__main__":
+    if _another_run_active():
+        raise SystemExit(0)
     queue = _load_queue()
     try:
         queued = discover_new_slots(queue)
