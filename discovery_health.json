@@ -1,9 +1,12 @@
 {
-  "consecutive_failures": 2,
+  "consecutive_failures": 3,
   "alerted": false,
   "last_error": "held 1 slot(s) with incomplete data (review Max Win/RTP not found (fetch status: html 200; wp-json 401))",
-  "last_failure_utc": "2026-12-31T04:16:17.043311+00:00",
+  "last_failure_utc": "2026-12-31T07:15:28.448610+00:00",
   "held_slots": [
     "Milo\u2019s Fun Park"
-  ]
+  ],
+  "held_since": {
+    "https://www.bigwinboard.com/milos-fun-park-zerplaay-games-slot-review-demo/": "2026-12-31T07:15:27.240868+00:00"
+  }
 }
