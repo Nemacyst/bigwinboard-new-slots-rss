@@ -494,15 +494,16 @@
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/12/game-featured-f7oQR7.webp",
       "description": "30 Dec 2026 | Max Win: 15,000x | RTP: 96.29% | Score: N/A",
       "committed_at_utc": "2026-12-31T01:10:24+00:00"
-    }
-  ],
-  "remaining": [
+    },
     {
       "title": "Fury Origin Dragons Unleashed (Hacksaw Gaming)",
       "link": "https://www.bigwinboard.com/fury-origin-dragons-unleashed-trusty-gaming-slot-review/",
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/07/Fury-Origin-Dragons-Unleashed-slot-feat.jpg",
-      "description": "30 Dec 2026 | Max Win: 5,000x | RTP: 96.30% | Score: 4"
-    },
+      "description": "30 Dec 2026 | Max Win: 5,000x | RTP: 96.30% | Score: 4",
+      "committed_at_utc": "2026-12-31T01:35:24+00:00"
+    }
+  ],
+  "remaining": [
     {
       "title": "Crownling Clusters Power Play (Trusty Gaming)",
       "link": "https://www.bigwinboard.com/crownling-clusters-power-play-trusty-gaming-slot-review-demo/",
@@ -541,5 +542,5 @@
     }
   ],
   "interval_seconds": 1500,
-  "last_posted_at_utc": "2026-12-31T01:10:24+00:00"
+  "last_posted_at_utc": "2026-12-31T01:35:24+00:00"
 }
