@@ -658,16 +658,37 @@ def discover_new_slots(queue):
     held = []
     held_reasons = []
     ready = []
+    # Denis, 31 Dec 2026: a slot whose review page has no Max Win/RTP yet
+    # (not reviewed by BigWinBoard) is held for 2 days, then queued with
+    # N/A values so it is not lost. Markup problems (provider/date/image
+    # missing) never expire this way.
+    health = _load_health()
+    held_since = health.get("held_since") or {}
+    now = datetime.now(timezone.utc)
+    held_since_dirty = False
     for c in fresh:
         problems = _card_problems(c)
+        stats_missing = False
         if not c["max_win"] or not c["rtp"]:
             max_win, rtp, stats_ok = _fetch_review_stats(c["link"])
             c["max_win"] = c["max_win"] or max_win
             c["rtp"] = c["rtp"] or rtp
             if not stats_ok:
+                stats_missing = True
                 problems.append(
                     "review Max Win/RTP not found "
                     f"(fetch status: {_last_review_status})")
+        if problems and stats_missing and not _card_problems(c):
+            first = held_since.get(c["link"])
+            if not first:
+                held_since[c["link"]] = now.isoformat()
+                held_since_dirty = True
+            elif now - datetime.fromisoformat(first) >= timedelta(days=2):
+                print(f"discovery: {c['title']} held since {first}, "
+                      "queueing with N/A after 2 days", flush=True)
+                problems = []
+                del held_since[c["link"]]
+                held_since_dirty = True
         if problems:
             held.append(c["title"])
             held_reasons.append("; ".join(problems))
@@ -675,6 +696,12 @@ def discover_new_slots(queue):
                   f"({'; '.join(problems)})", flush=True)
         else:
             ready.append(c)
+            if c["link"] in held_since:
+                del held_since[c["link"]]
+                held_since_dirty = True
+    if held_since_dirty:
+        health["held_since"] = held_since
+        _save_health(health)
     if held:
         _record_discovery_failure(
             f"held {len(held)} slot(s) with incomplete data "
