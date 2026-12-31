@@ -5,8 +5,17 @@
     <link>https://www.bigwinboard.com/new-slots/</link>
     <description>RSS feed for Bigwinboard new slots - always the newest 15 slots</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 04:15:50 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 04:30:24 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/bigwinboard-new-slots-source.rss" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Horns of Prosperity (AvatarUX)</title>
+      <link>https://www.bigwinboard.com/horns-of-prosperity-avatarux-slot-review-demo/</link>
+      <guid>https://www.bigwinboard.com/horns-of-prosperity-avatarux-slot-review-demo/</guid>
+      <pubDate>Thu, 31 Dec 2026 04:30:24 +0000</pubDate>
+      <description>29 Dec 2026 | Max Win: 10,000x | RTP: 95.96%</description>
+      <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/11/horns-of-prosperity-featured-U7K1i3.webp" type="image/webp" />
+      <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/11/horns-of-prosperity-featured-U7K1i3.webp" type="image/webp" medium="image" />
+    </item>
     <item>
       <title>Hell From Above (Foxhound Games)</title>
       <link>https://www.bigwinboard.com/hell-from-above-foxhound-games-slot-review-demo/</link>
@@ -132,15 +141,6 @@
       <description>N/A | Max Win: N/A | RTP: N/A | Pulse: N/A</description>
       <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/11/gold-of-anubis-featured-pdcxxt.webp" type="image/webp" />
       <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/11/gold-of-anubis-featured-pdcxxt.webp" type="image/webp" medium="image" />
-    </item>
-    <item>
-      <title>Gold of Anubis (N/A)</title>
-      <link>https://www.bigwinboard.com/gold-of-anubis-nownow-gaming-slot-review-demo/</link>
-      <guid>https://www.bigwinboard.com/gold-of-anubis-nownow-gaming-slot-review-demo/</guid>
-      <pubDate>Mon, 28 Dec 2026 07:57:27 +0000</pubDate>
-      <description>N/A | Max Win: N/A | RTP: N/A | Pulse: N/A</description>
-      <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/09/Gold-of-Anubis-slot-feat.jpg" type="image/jpeg" />
-      <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/09/Gold-of-Anubis-slot-feat.jpg" type="image/jpeg" medium="image" />
     </item>
   </channel>
 </rss>

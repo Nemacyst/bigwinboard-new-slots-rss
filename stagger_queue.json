@@ -543,15 +543,16 @@
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/12/hell-from-above-featured-QvP1U3.webp",
       "description": "30 Dec 2026 | Max Win: 10,000x | RTP: 96.37% | Score: N/A",
       "committed_at_utc": "2026-12-31T04:05:24+00:00"
-    }
-  ],
-  "remaining": [
+    },
     {
       "title": "Horns of Prosperity (AvatarUX)",
       "link": "https://www.bigwinboard.com/horns-of-prosperity-avatarux-slot-review-demo/",
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/11/horns-of-prosperity-featured-U7K1i3.webp",
-      "description": "29 Dec 2026 | Max Win: 10,000x | RTP: 95.96%"
-    },
+      "description": "29 Dec 2026 | Max Win: 10,000x | RTP: 95.96%",
+      "committed_at_utc": "2026-12-31T04:30:24+00:00"
+    }
+  ],
+  "remaining": [
     {
       "title": "Soft Paws, Sharp Blades (Trusty Gaming)",
       "link": "https://www.bigwinboard.com/soft-paws-sharp-blades-trusty-gaming-slot-review-demo/",
@@ -584,5 +585,5 @@
     }
   ],
   "interval_seconds": 1500,
-  "last_posted_at_utc": "2026-12-31T04:05:24+00:00"
+  "last_posted_at_utc": "2026-12-31T04:30:24+00:00"
 }

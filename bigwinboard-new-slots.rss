@@ -5,8 +5,17 @@
     <link>https://www.bigwinboard.com/new-slots/</link>
     <description>RSS feed for Bigwinboard new slots - always the newest 15 slots</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 23:55:02 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 04:30:24 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/bigwinboard-new-slots-source.rss" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Horns of Prosperity (AvatarUX)</title>
+      <link>https://www.bigwinboard.com/horns-of-prosperity-avatarux-slot-review-demo/</link>
+      <guid>https://www.bigwinboard.com/horns-of-prosperity-avatarux-slot-review-demo/</guid>
+      <pubDate>Thu, 31 Dec 2026 04:30:24 +0000</pubDate>
+      <description>29 Dec 2026 | Max Win: 10,000x | RTP: 95.96%</description>
+      <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/horns-of-prosperity-avatarux-slot-review-demo.jpg" type="image/jpeg" length="40577" />
+      <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/horns-of-prosperity-avatarux-slot-review-demo.jpg" type="image/jpeg" medium="image" />
+    </item>
     <item>
       <title>Hell From Above (Foxhound Games)</title>
       <link>https://www.bigwinboard.com/hell-from-above-foxhound-games-slot-review-demo/</link>
@@ -132,15 +141,6 @@
       <description>N/A | Max Win: N/A | RTP: N/A | Pulse: N/A</description>
       <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/gold-of-anubis-hacksaw-gaming-slot-review-demo.jpg" type="image/jpeg" length="30368" />
       <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/gold-of-anubis-hacksaw-gaming-slot-review-demo.jpg" type="image/jpeg" medium="image" />
-    </item>
-    <item>
-      <title>Gold of Anubis (N/A)</title>
-      <link>https://www.bigwinboard.com/gold-of-anubis-nownow-gaming-slot-review-demo/</link>
-      <guid>https://www.bigwinboard.com/gold-of-anubis-nownow-gaming-slot-review-demo/</guid>
-      <pubDate>Mon, 28 Dec 2026 07:57:27 +0000</pubDate>
-      <description>N/A | Max Win: N/A | RTP: N/A | Pulse: N/A</description>
-      <enclosure url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/gold-of-anubis-nownow-gaming-slot-review-demo.jpg" type="image/jpeg" length="49365" />
-      <media:content url="https://cdn.jsdelivr.net/gh/Nemacyst/bigwinboard-new-slots-rss@main/images/gold-of-anubis-nownow-gaming-slot-review-demo.jpg" type="image/jpeg" medium="image" />
     </item>
   </channel>
 </rss>
