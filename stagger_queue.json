@@ -592,16 +592,16 @@
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/12/gorilla-jewels-charge-up-featured-PDX9kU.webp",
       "description": "29 Dec 2026 | Max Win: N/A | RTP: N/A",
       "committed_at_utc": "2026-12-31T21:31:29+00:00"
-    }
-  ],
-  "remaining": [
+    },
     {
       "title": "Dive Hard (Shady Lady)",
       "link": "https://www.bigwinboard.com/dive-hard-shady-lady-slot-review-demo/",
       "image": "https://www.bigwinboard.com/wp-content/uploads/2026/12/dive-hard-featured-PHaAvP.webp",
-      "description": "1 Jan 2027 | Max Win: 20,000x | RTP: 96.35%"
+      "description": "1 Jan 2027 | Max Win: 20,000x | RTP: 96.35%",
+      "committed_at_utc": "2027-01-01T02:04:03+00:00"
     }
   ],
+  "remaining": [],
   "interval_seconds": 1500,
-  "last_posted_at_utc": "2026-12-31T21:31:29+00:00"
+  "last_posted_at_utc": "2027-01-01T02:04:03+00:00"
 }

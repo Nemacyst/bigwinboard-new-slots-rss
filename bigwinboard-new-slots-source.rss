@@ -5,8 +5,17 @@
     <link>https://www.bigwinboard.com/new-slots/</link>
     <description>RSS feed for Bigwinboard new slots - always the newest 15 slots</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 21:31:29 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 02:04:03 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/Nemacyst/bigwinboard-new-slots-rss/main/bigwinboard-new-slots-source.rss" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Dive Hard (Shady Lady)</title>
+      <link>https://www.bigwinboard.com/dive-hard-shady-lady-slot-review-demo/</link>
+      <guid>https://www.bigwinboard.com/dive-hard-shady-lady-slot-review-demo/</guid>
+      <pubDate>Fri, 01 Jan 2027 02:04:03 +0000</pubDate>
+      <description>1 Jan 2027 | Max Win: 20,000x | RTP: 96.35%</description>
+      <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/12/dive-hard-featured-PHaAvP.webp" type="image/webp" />
+      <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/12/dive-hard-featured-PHaAvP.webp" type="image/webp" medium="image" />
+    </item>
     <item>
       <title>Gorilla Jewels Charge Up (ReelPlay)</title>
       <link>https://www.bigwinboard.com/gorilla-jewels-charge-up-reelplay-slot-review-demo/</link>
@@ -132,15 +141,6 @@
       <description>30 Dec 2026 | Max Win: 5,000x | RTP: 96.30% | Score: 4</description>
       <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/07/Fury-Origin-Dragons-Unleashed-slot-feat.jpg" type="image/jpeg" />
       <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/07/Fury-Origin-Dragons-Unleashed-slot-feat.jpg" type="image/jpeg" medium="image" />
-    </item>
-    <item>
-      <title>Lava Lord (GoodTimes Studios)</title>
-      <link>https://www.bigwinboard.com/lava-lord-goodtimes-studios-slot-review-demo/</link>
-      <guid>https://www.bigwinboard.com/lava-lord-goodtimes-studios-slot-review-demo/</guid>
-      <pubDate>Wed, 30 Dec 2026 21:00:02 +0000</pubDate>
-      <description>30 Dec 2026 | Max Win: 15,000x | RTP: 96.29% | Score: N/A</description>
-      <enclosure url="https://www.bigwinboard.com/wp-content/uploads/2026/12/game-featured-f7oQR7.webp" type="image/webp" />
-      <media:content url="https://www.bigwinboard.com/wp-content/uploads/2026/12/game-featured-f7oQR7.webp" type="image/webp" medium="image" />
     </item>
   </channel>
 </rss>
