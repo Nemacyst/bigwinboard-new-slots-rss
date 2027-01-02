@@ -511,31 +511,46 @@ def _release_text(date_text):
     return candidate.strftime("%d %b %Y").lstrip("0")
 
 
+_last_cards_status = None
+
+
 def _fetch_new_slot_cards():
+    global _last_cards_status
+    statuses = []
     for url in NEW_SLOTS_URLS:
-        try:
-            resp = requests.get(url, headers=_BROWSER_HEADERS, timeout=30)
-            print(f"discovery fetch {url} -> {resp.status_code} "
-                  f"({len(resp.content)} bytes)", flush=True)
-            if resp.status_code != 200:
-                continue
-            text = resp.text
-            if "ldx-card" not in text:
-                print("discovery: no slot cards in response "
-                      "(possibly Cloudflare challenge)", flush=True)
-                continue
-            if url.endswith("_fields=content"):
-                try:
-                    text = resp.json()[0]["content"]["rendered"]
-                except Exception as e:
-                    print("discovery: pages JSON parse failed:", e, flush=True)
+        for attempt in range(2):
+            try:
+                resp = requests.get(url, headers=_BROWSER_HEADERS,
+                                    timeout=30)
+                label = "wp-json" if "wp-json" in url else "html"
+                statuses.append(f"{label} {resp.status_code}")
+                print(f"discovery fetch {url} -> {resp.status_code} "
+                      f"({len(resp.content)} bytes)", flush=True)
+                if resp.status_code != 200:
                     continue
-            cards = _parse_cards(text)
-            print(f"discovery: parsed {len(cards)} cards", flush=True)
-            if cards:
-                return cards
-        except Exception as e:
-            print("discovery fetch error:", e, flush=True)
+                text = resp.text
+                if "ldx-card" not in text:
+                    statuses.append(f"{label} no-cards")
+                    print("discovery: no slot cards in response "
+                          "(possibly Cloudflare challenge)", flush=True)
+                    continue
+                if "_fields=content" in url:
+                    try:
+                        text = resp.json()[0]["content"]["rendered"]
+                    except Exception as e:
+                        print("discovery: pages JSON parse failed:", e,
+                              flush=True)
+                        continue
+                cards = _parse_cards(text)
+                print(f"discovery: parsed {len(cards)} cards", flush=True)
+                if cards:
+                    _last_cards_status = "; ".join(statuses)
+                    return cards
+            except Exception as e:
+                statuses.append(f"error: {e}")
+                print("discovery fetch error:", e, flush=True)
+            time.sleep(15)
+    _last_cards_status = "; ".join(statuses)
     return []
 
 
@@ -626,8 +641,9 @@ def discover_new_slots(queue):
     """Queue unseen slots from the new-slots list. Returns count queued."""
     cards = _fetch_new_slot_cards()
     if not cards:
-        _record_discovery_failure("no slot cards parsed "
-                                  "(fetch blocked or markup changed)", [])
+        _record_discovery_failure(
+            "no slot cards parsed (fetch blocked or markup changed; "
+            f"fetch status: {_last_cards_status})", [])
         return 0
     broken = [c for c in cards if _card_problems(c)]
     if len(broken) > len(cards) / 2:
