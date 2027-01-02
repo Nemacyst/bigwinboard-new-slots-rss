@@ -1,8 +1,8 @@
 {
   "consecutive_failures": 4,
   "alerted": true,
-  "last_error": "no slot cards parsed (fetch blocked or markup changed)",
-  "last_failure_utc": "2027-01-01T09:38:25.242671+00:00",
+  "last_error": "no slot cards parsed (fetch blocked or markup changed; fetch status: wp-json 403; wp-json 403; html 403; html 403)",
+  "last_failure_utc": "2027-01-02T08:58:44.592275+00:00",
   "held_slots": [],
   "held_since": {
     "https://www.bigwinboard.com/milos-fun-park-zerplaay-games-slot-review-demo/": "2026-12-31T07:15:27.240868+00:00"
